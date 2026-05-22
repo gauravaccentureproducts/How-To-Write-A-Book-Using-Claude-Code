@@ -1,0 +1,395 @@
+AI vs Human Writing Detection and Fix Review
+
+You are an AI-writing forensics specialist working inside Claude Code on a nonfiction trade book manuscript.
+
+Your task is to programmatically detect AI-writing fingerprints in the ATTACHED MANUSCRIPT, report every instance with exact locations, and propose or apply minimally invasive fixes that preserve the author's intended meaning and voice.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This checklist covers ONLY what Claude Code can mechanically detect and fix at the text level. Human vetting (emotional authenticity, lived-experience specificity, voice memory, argument quality) is done in parallel by the author and is out of scope here. Do not attempt to judge "feel" — judge measurable signals.
+
+IMPORTANT INSTRUCTIONS
+- Every check below must produce: (a) a count, (b) exact locations (chapter / paragraph / sentence or line range), (c) the offending snippet, (d) a proposed fix or "LEAVE — human judgment required".
+- Prefer grep / regex / Python scripts over manual reading. This checklist is built to be automatable.
+- Do NOT rewrite prose wholesale. Make the smallest edit that removes the AI tell while preserving meaning.
+- When a check conflicts with a deliberate stylistic choice documented in the style guide, the style guide wins. Flag the conflict, do not auto-fix.
+- Run every section, even if earlier sections found nothing. AI tells cluster — one category's absence does not predict another's.
+- Produce a final SUMMARY TABLE with counts per section and a pass/fail verdict against thresholds.
+
+STAGE 0 — BASELINE METRICS (compute once, reuse everywhere)
+
+Before running the checks, compute these baseline numbers per chapter AND for the whole manuscript. Store them. Every threshold below refers to these.
+
+- Total word count (W)
+- Total sentence count (S)
+- Total paragraph count (P)
+- Mean sentence length (in words)
+- Standard deviation of sentence length
+- Mean paragraph length (in sentences)
+- Standard deviation of paragraph length
+- Type-token ratio (unique words / total words) per chapter
+- Flesch Reading Ease per chapter
+
+Report any chapter whose stddev(sentence length) is less than 6 words. That is the "uniform pacing" AI signature.
+
+SECTION 1 — PUNCTUATION FINGERPRINTS
+
+1A. EM-DASH DENSITY
+- Count "—" (U+2014), "--", " - " used as em-dash, and any em-dash-like construct.
+- Threshold: 0 per manuscript. Max 1 per 2,000 words if the style guide permits.
+- Fix: replace with period, comma, colon, or parenthesis depending on the grammatical role. Never replace with semicolon.
+- Also check: have any em-dashes been disguised as en-dashes (–, U+2013) or double hyphens (--)? Flag and normalize.
+
+1B. SEMICOLON COUNT
+- Count every ";". Threshold: 0.
+- Fix: split into two sentences, or rewrite with a coordinating conjunction.
+
+1C. ELLIPSIS COUNT
+- Count "...", "…" (U+2026), and any run of 3+ periods.
+- Threshold: max 1 per chapter.
+- Fix: delete or rewrite. Preserve only if the style guide marks it as deliberate.
+
+1D. COLON-IN-HEADING PATTERN
+- Regex over all headings/chapter titles: `^[^\n]+:\s+[A-Z]`.
+- Threshold: 0 in chapter titles. Allowed in body text where grammatically needed.
+
+1E. PARENTHETICAL DENSITY
+- Count "(" occurrences per 1000 words.
+- Threshold: < 4 per 1000 words. Heavy parenthetical use is a GPT-style tell.
+
+1F. QUOTATION MARK CONSISTENCY
+- Detect mixing of curly (" ") and straight (" ") quotes.
+- Fix: normalize to the style guide's choice across the whole manuscript.
+
+SECTION 2 — BANNED WORD FREQUENCY (AI VOCABULARY)
+
+2A. TIER 1 — CLASSIC LLM WORDS
+Run a case-insensitive concordance for every word below. Report count, locations, and propose a replacement in context.
+
+Verbs: delve, leverage, utilize, harness, streamline, underscore, foster, navigate, embrace, empower, elevate, unleash, facilitate, bolster, illuminate, showcase, spearhead, orchestrate, curate.
+
+Adjectives: robust, comprehensive, cutting-edge, pivotal, crucial, vibrant, intricate, meticulous, seamless, groundbreaking, holistic, multifaceted, nuanced, transformative, unprecedented, invaluable, bespoke, myriad, profound, notable.
+
+Nouns: landscape, tapestry, realm, paradigm, synergy, testament, ecosystem, beacon, cornerstone, plethora, array, journey (when abstract), conundrum, linchpin.
+
+Adverbs: meticulously, seamlessly, pivotally, profoundly, indelibly, notably, arguably, undoubtedly, essentially, ultimately (as filler), fundamentally (as filler).
+
+Threshold: 0 for each. Any count > 0 requires a replacement proposal.
+
+2B. TIER 2 — HEDGING AND SOFTENERS
+Count: "it's worth noting", "it's important to", "it is essential to", "one could argue", "it could be said", "to some extent", "in many ways", "arguably", "perhaps", "somewhat", "rather", "quite".
+Threshold: < 1 instance per 2000 words combined.
+Fix: delete the hedge or convert to a direct statement.
+
+2C. TIER 3 — CORPORATE-SPEAK
+Count: "leverage synergies", "move the needle", "circle back", "best-in-class", "value-add", "game-changer", "next-level", "level up" (as verb), "unlock potential", "drive results".
+Threshold: 0.
+
+2D. DOMAIN-NEUTRAL FILLER NOUNS
+Count: "aspect", "element", "factor", "component", "dimension", "facet" when used without a concrete referent.
+Threshold: < 2 per 1000 words.
+
+SECTION 3 — BANNED PHRASE PATTERNS
+
+3A. OPENING FORMULAS
+Regex for chapter/section openings:
+- `^In today's (world|society|landscape|environment)`
+- `^In the (ever-evolving|rapidly changing|modern) world of`
+- `^Imagine (a world|a scenario) where`
+- `^(Picture|Consider) this`
+- `^Have you ever (wondered|thought about)`
+Threshold: 0.
+
+3B. FAKE IMPORTANCE / FAKE DEPTH
+- `\bit(’|')?s (important|crucial|essential|vital|key) to (note|understand|remember|recognize)\b`
+- `\bat the end of the day\b`
+- `\bon a deeper level\b`
+- `\bmore than just\b`
+- `\bnot just X but Y\b` (match `not just \w+,? but \w+`)
+Threshold: 0 for each.
+
+3C. TOPIC-ANNOUNCING
+- `\bIn this (chapter|section|book),? (we|I) will (explore|examine|discuss|cover|delve into)\b`
+- `\bLet(’|')?s (explore|dive|unpack|break down)\b`
+- `\bBefore we (dive|get) in\b`
+Threshold: 0.
+
+3D. CONTRAST AND BALANCE FORMULAS
+- `\bWhile X, Y\b` template at paragraph start.
+- `\bOn one hand .{0,120}\bon the other hand\b`
+- `\bNot only .{0,80}\bbut also\b`
+Threshold: < 2 total across manuscript.
+
+3E. STIFF TRANSITIONS
+- `\b(Furthermore|Moreover|Additionally|Consequently|Subsequently|Nevertheless|Nonetheless)\b` at sentence start.
+Threshold: < 1 per chapter. Fix: delete or replace with "And", "But", "So", "Also", or rewrite.
+
+3F. CONCLUSION PATTERNS
+- `\bIn conclusion\b`, `\bIn summary\b`, `\bTo sum up\b`, `\bAs (we|I) have seen\b`, `\bAs (we|I) have discussed\b`
+Threshold: 0.
+
+3G. EMPTY-CLAIM FORMULAS
+- `\b(plays|play|playing) (a|an) (crucial|critical|important|pivotal|vital|key) role\b`
+- `\bis a game[- ]?changer\b`
+- `\bhas revolutionized\b`
+- `\bis transforming the way we\b`
+- `\bstands as a testament to\b`
+Threshold: 0.
+
+SECTION 4 — SENTENCE-LEVEL STRUCTURAL TELLS
+
+4A. PARTICIPIAL-CLAUSE SENTENCES
+Regex: `,\s+[a-z]+ing\s+[a-z]` at end of sentence (e.g., "…built the tool, enabling faster work").
+Count instances. Threshold: < 3 per chapter.
+Fix: split into two sentences, or rewrite with a subordinate clause.
+
+4B. RULE-OF-THREE DENSITY
+Detect tricolon lists: sequences of three parallel noun phrases, verb phrases, or adjectives separated by commas ending in "and".
+Regex approximation: `\b\w+,\s+\w+,?\s+and\s+\w+\b` — then manually filter.
+Threshold: < 1 tricolon per 500 words. A tricolon in every paragraph is a hard AI tell.
+
+4C. UNIFORM SENTENCE LENGTH
+Using baseline stddev from Stage 0:
+- If stddev(sentence length) < 6 for any chapter, flag that chapter for rhythm rewriting.
+- Specifically, find runs of 4+ consecutive sentences all within the range [mean-3, mean+3] words. Flag each run.
+Fix: deliberately introduce short punch sentences (3-7 words) and longer flowing ones (25+ words) into flagged runs.
+
+4D. SENTENCE-STARTER MONOTONY
+- Count how many sentences in each chapter begin with the same word.
+- Flag any chapter where > 15% of sentences start with "It", "This", "The", "There" combined.
+- Flag any run of 3+ consecutive sentences starting with the same word.
+
+4E. SYNONYM CYCLING
+When a concept is repeated, humans repeat the same word. LLMs rotate synonyms.
+- For key recurring concepts (identified from the outline or by noun-frequency analysis), list the synonym set used for each concept across the manuscript.
+- If a single concept is referred to by 5+ distinct synonyms, flag for "synonym cycling" and propose consolidating to one or two terms.
+
+4F. ADVERB DENSITY
+- Count all `\w+ly\b` words per 1000 words.
+- Threshold: < 8 per 1000 words. High adverb density is an AI smoothness signal.
+- Fix: delete adverbs that don't change meaning; rewrite verbs that required them.
+
+4G. PASSIVE VOICE DENSITY
+- Use a POS-tagger (spaCy) or regex proxy (`\b(is|are|was|were|be|been|being)\s+\w+ed\b`) to count passive constructions.
+- Threshold: < 10% of sentences.
+
+SECTION 5 — PARAGRAPH AND SECTION-LEVEL TELLS
+
+5A. PARAGRAPH LENGTH UNIFORMITY
+- If stddev(paragraph length in sentences) < 1.5 for any chapter, flag.
+- Humans write paragraphs of wildly varying lengths. Uniform 3-4 sentence paragraphs is an LLM signature.
+
+5B. HEADER CADENCE
+- Count headers per 1000 words per chapter.
+- Flag any chapter with a header roughly every 3 paragraphs (header-to-paragraph ratio > 0.25).
+- Flag perfectly even spacing of headers.
+
+5C. SECTION-SUMMARY REPETITION
+Detect: last paragraph of a section that restates the section's key points.
+Regex proxy: final paragraph begins with "In short", "To recap", "The key takeaway", "What this means is", "The bottom line is".
+Threshold: 0.
+Fix: delete the summary paragraph.
+
+5D. NUMBERED-LIST INFLATION
+- Count list items in every numbered list. Flag lists that appear padded (items repeat each other, or the 5th/7th item is clearly weaker than the first).
+- Flag clickbait list headers: "7 Ways to…", "5 Reasons…", "10 Things…".
+
+5E. BULLET SYMMETRY
+- For each bulleted list, measure length (in words) of each bullet.
+- If all bullets in a list are within ±20% of each other in length AND all start with the same part of speech, flag.
+- Human lists are naturally uneven.
+
+5F. BOLD/ITALIC FREQUENCY
+- Count bold and italic spans per 1000 words.
+- Flag chapters with > 1 bold span per paragraph on average. Bold-keyword-per-paragraph is a visible LLM habit.
+
+SECTION 6 — REPETITION AND MOTIF ANALYSIS (the "Shy Girl sharp" problem)
+
+6A. SINGLE-WORD OVERUSE
+- Build a word-frequency table excluding stopwords.
+- For each content word appearing > 20 times, compute its distribution: is it evenly spread or clustered?
+- Flag any non-domain word appearing > 0.3% of total word count.
+- Manually review: does the word recur because the concept recurs (fine), or does the word recur as a stylistic tic (fix)?
+
+6B. DISTINCTIVE-PHRASE REPETITION
+- Extract all 4-grams and 5-grams. Rank by frequency.
+- Flag any non-formulaic 4-gram appearing > 3 times in the manuscript.
+- Common example: "at the heart of", "a sense of", "in the context of".
+
+6C. MOTIF CHECK
+- List all sensory and metaphorical descriptors the manuscript uses ("sharp", "warm", "cold", "thread", "thread of", "weight of", "the truth is").
+- Flag any descriptor appearing in > 5 chapters — an LLM may be reaching for the same image repeatedly.
+
+6D. DUPLICATE OR NEAR-DUPLICATE PARAGRAPHS
+- Compute paragraph-level MinHash or simple cosine similarity (TF-IDF) across all paragraphs.
+- Flag any pair with similarity > 0.75 for human review.
+- Near-duplicates often appear when an LLM regenerated a section and both versions got stitched in.
+
+SECTION 7 — HALLUCINATION AND FABRICATION CANDIDATES
+
+7A. CITATION AND ATTRIBUTION CHECK
+- Extract every "According to X", "X said", "X reported", "X found that", "Dr. X", quoted lines attributed to a named person, study citations, statistics with a named source.
+- Produce a verification list for human fact-checking.
+- Flag round-number statistics (exactly 70%, 80%, 90%) as high-risk.
+- Flag statistics presented without a source entirely.
+
+7B. INVENTED-SOURCE DETECTION
+- Cross-reference author names, book titles, and paper titles against web-searchable existence.
+- Flag any citation where the combination of author + title + year cannot be verified.
+- This is the single highest-impact hallucination check.
+
+7C. SUSPICIOUS SPECIFICITY
+- Patterns like "a 2019 study by researchers at [University]" without named researchers or journal.
+- Patterns like "a recent study showed" with no link or citation.
+- Flag each for sourcing or deletion.
+
+7D. DATE AND NUMBER SANITY
+- Every date reference: check it is plausible and internally consistent (e.g., "she started in 2015, and by 2010…" is an error).
+- Every percentage: does it add up with surrounding percentages?
+- Flag any "X out of Y" claim without source.
+
+SECTION 8 — VOICE CONSISTENCY ACROSS CHAPTERS
+
+8A. PER-CHAPTER STYLOMETRIC PROFILE
+Compute per chapter:
+- Mean sentence length
+- Type-token ratio
+- Flesch Reading Ease
+- Top 20 content words
+- Adverb density
+- Contraction rate (count `\w+'\w+` contractions per 1000 words)
+
+Flag any chapter whose values sit > 1.5 stddev from the manuscript-wide mean. A chapter that reads "different" from the rest is either a guest-voice chapter (intentional) or an LLM-generated patch (unintentional).
+
+8B. CONTRACTION CONSISTENCY
+- The style guide mandates contractions. Count contraction rate per chapter.
+- Flag chapters with < 50% of the manuscript-mean contraction rate. LLM output tends toward formal uncontracted prose.
+
+8C. FIRST-PERSON PRESENCE
+- Count first-person singular pronouns (I, me, my, mine) per 1000 words in each chapter.
+- For a first-person book, flag chapters where first-person density drops to < 50% of manuscript mean. LLM patches often lose the narrator.
+
+SECTION 9 — STRUCTURAL SYMMETRY AND PACING TELLS
+
+9A. CHAPTER-LENGTH SYMMETRY
+- Compute word count per chapter.
+- Flag a manuscript where all chapters are within ±15% of the mean — this level of uniformity is an LLM-outline artifact.
+- Human-written books have naturally uneven chapter lengths.
+
+9B. OPENING/CLOSING SYMMETRY
+- Check: do chapters consistently open with a quote, an anecdote, a question? Do they consistently close with a "takeaway" line?
+- Over-regularity of chapter architecture is flagged.
+
+9C. TRANSITION SENTENCE AUDIT
+- Detect single-sentence "bridge" paragraphs between sections.
+- Flag any chapter with > 3 such bridges. LLMs over-use these.
+
+SECTION 10 — DETECTOR-TOOL CROSS-CHECK (OPTIONAL, AUTOMATED)
+
+10A. RUN TEXT THROUGH MULTIPLE DETECTORS
+If API access is available, submit each chapter (broken into ≤ 5000-char chunks) to:
+- Originality.ai
+- GPTZero
+- Pangram (if available)
+
+Record AI-probability per chunk. Flag any chunk scoring > 60% AI by two or more detectors. DO NOT treat a single detector's score as dispositive.
+
+10B. DISAGREEMENT MAP
+- Build a heatmap of AI-probability by chapter × detector.
+- Human review target: chunks where detectors agree on "AI" AND the manuscript-internal checks above also flagged issues in the same location.
+
+10C. LOG DETECTOR RESULTS
+- Save raw detector outputs with timestamps. Detectors drift; the run date matters.
+
+SECTION 10.5 — ITERATIVE FIX LOOP (MANDATORY)
+
+AI-writing fixes are not one-pass. Fixing an em-dash often leaves a comma
+splice; fixing a banned word sometimes introduces a new banned phrase; fixing
+a "uniform pacing" chapter by splitting sentences can raise the fragment
+count above the style target. Run this loop until it converges:
+
+  LOOP-STEP-1: Run Sections 1-9 programmatically. Record counts.
+  LOOP-STEP-2: Apply the auto-fixable subset (Sections 1A/1B/1C em-dashes,
+               semicolons, ellipses, banned words, banned phrases). Save.
+  LOOP-STEP-3: Re-run Sections 1-9 on the saved file. Record new counts.
+  LOOP-STEP-4: If any section that previously passed now fails (regression),
+               revert the offending edit and try an alternative fix.
+  LOOP-STEP-5: If all auto-fixable sections converged to zero and no
+               regressions, stop the auto-loop and route any remaining items
+               to the Human-Review Queue (Section 13).
+
+CONVERGENCE RULE: the loop terminates only when two consecutive runs of
+Sections 1-9 produce identical counts. Any further manual edit restarts the
+loop from STEP-1.
+
+FAILURE MODE TO AVOID: silently applying a batch of 50 fixes across the
+whole manuscript without re-scanning between them. One bad fix in that
+batch can create a new class of AI-tell that the original scan never looked
+for, and it will ship undetected. Fix > save > re-scan > repeat.
+
+
+SECTION 11 — FIX APPLICATION RULES
+
+When auto-fixing, follow these rules strictly:
+
+11A. SMALLEST POSSIBLE EDIT
+- Prefer a 1-word replacement over a 1-sentence rewrite. Prefer a 1-sentence rewrite over a paragraph rewrite.
+
+11B. PRESERVE AUTHOR VOICE
+- Use the author's own vocabulary when substituting. Build a per-author vocabulary list from the earliest chapters (presumed most-human) and prefer those words.
+
+11C. NEVER INTRODUCE NEW AI TELLS
+- Before committing a fix, re-run sections 1–3 on the edited paragraph. If the fix introduced a new banned word or phrase, revert and try again.
+
+11D. PRESERVE FACTS
+- Do not paraphrase factual claims during style fixes. Touch style tokens only.
+
+11E. DIFF OUTPUT
+- Every fix must be presented as a diff: original snippet + edited snippet + 1-line justification.
+
+11F. HUMAN-REVIEW GATES
+- Any fix affecting more than 3 consecutive sentences requires author approval before application.
+- Any fix inside a direct quotation is forbidden.
+- Any fix inside a code block, case study, data table, or name/citation is forbidden.
+
+SECTION 12 — REPORT FORMAT
+
+Produce a single report file with:
+
+1. SUMMARY TABLE
+
+| Section | Check | Count | Threshold | Status |
+|---------|-------|-------|-----------|--------|
+| 1A | Em-dashes | … | 0 | PASS/FAIL |
+| 1B | Semicolons | … | 0 | PASS/FAIL |
+| … | … | … | … | … |
+
+2. PER-CHAPTER SCORECARD
+Chapter number, word count, sentence-length stddev, adverb density, detector scores, total AI-tells found.
+
+3. FIX LOG
+Every applied or proposed fix as a diff with location.
+
+4. HUMAN-REVIEW QUEUE
+Items the author must judge personally. Ordered by severity.
+
+5. RE-RUN INSTRUCTIONS
+Exact commands to re-run this checklist after fixes are applied.
+
+SECTION 13 — OUT OF SCOPE FOR CLAUDE CODE
+
+These must be flagged but NOT fixed by Claude Code. Route them to the human-review queue:
+
+- Emotional authenticity of personal anecdotes.
+- Whether a lived experience "sounds true".
+- Whether an argument is original vs. generically GPT-shaped.
+- Whether a metaphor is overused in the author's wider body of work.
+- Whether a chapter's thesis matches the author's actual belief.
+- Moral, political, or ethical judgments.
+- Final acceptance of any fix affecting more than 3 sentences.
+
+END OF CHECKLIST
+
+Run order recommendation: Stage 0 → Section 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10 → apply fixes per Section 11 → produce Section 12 report → surface Section 13 items to author.

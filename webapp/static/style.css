@@ -1,0 +1,427 @@
+/* Waves Method Book Toolkit - Excel-inspired UI */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", Calibri, Arial, sans-serif;
+  font-size: 13px;
+  color: #1f1f1f;
+  background: #f3f2f1;
+}
+
+.excel-app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f3f2f1;
+}
+
+/* ----- Ribbon ----- */
+.ribbon {
+  background: #217346;      /* Excel green */
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  height: 44px;
+  border-bottom: 1px solid #185a36;
+}
+.ribbon-title {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+  margin-right: 28px;
+}
+.ribbon-project {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ribbon-project label {
+  font-size: 12px;
+  color: #e7f3ec;
+}
+.ribbon-project select {
+  min-width: 200px;
+  height: 24px;
+  border: 1px solid #bfbfbf;
+  background: #fff;
+  padding: 0 6px;
+  font-size: 12px;
+}
+.ribbon-status {
+  margin-left: auto;
+  font-size: 12px;
+  color: #e7f3ec;
+}
+
+/* ----- Name box + formula bar ----- */
+.name-formula {
+  display: flex;
+  align-items: stretch;
+  background: #fff;
+  border-bottom: 1px solid #d0d0d0;
+  height: 26px;
+}
+.name-box {
+  width: 120px;
+  border: none;
+  border-right: 1px solid #d0d0d0;
+  background: #fff;
+  padding: 0 8px;
+  font-size: 12px;
+  color: #1f1f1f;
+  outline: none;
+}
+.formula-bar {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding: 0 8px;
+}
+.fx {
+  font-style: italic;
+  color: #217346;
+  font-weight: 600;
+  margin-right: 10px;
+  font-size: 12px;
+}
+.formula-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 12px;
+  color: #1f1f1f;
+}
+
+/* ----- Workspace ----- */
+.workspace {
+  flex: 1;
+  overflow: auto;
+  background: #fff;
+  padding: 18px 22px 12px 22px;
+}
+.sheet { display: none; }
+.sheet.active { display: block; }
+
+.sheet h2 {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f1f1f;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #217346;
+}
+
+/* ----- Grid form ----- */
+.grid-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: 1px solid #d0d0d0;
+  background: #fff;
+  margin-bottom: 14px;
+}
+.grid-form .row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  border-bottom: 1px solid #e6e6e6;
+}
+.grid-form .row:last-child { border-bottom: none; }
+.grid-form .label {
+  background: #f7f7f7;
+  border-right: 1px solid #e6e6e6;
+  padding: 8px 12px;
+  font-weight: 600;
+  color: #333;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+}
+.grid-form .cell {
+  padding: 6px 10px;
+  display: flex;
+  align-items: center;
+}
+.grid-form input[type="text"],
+.grid-form input[type="number"],
+.grid-form input[type="password"],
+.grid-form input:not([type]),
+.grid-form select,
+.grid-form textarea {
+  width: 100%;
+  border: 1px solid #c8c8c8;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-family: inherit;
+  background: #fff;
+  outline: none;
+}
+.grid-form input:focus,
+.grid-form select:focus,
+.grid-form textarea:focus {
+  border-color: #217346;
+}
+.grid-form textarea {
+  resize: vertical;
+  min-height: 28px;
+}
+
+/* ----- Actions / buttons ----- */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 12px 0;
+}
+.btn {
+  background: #fff;
+  border: 1px solid #bfbfbf;
+  padding: 5px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #1f1f1f;
+  border-radius: 2px;
+  font-family: inherit;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn:hover { background: #eef6f0; border-color: #217346; }
+.btn:active { background: #d7ecde; }
+.btn.primary {
+  background: #217346;
+  color: #fff;
+  border-color: #185a36;
+}
+.btn.primary:hover { background: #2a8a54; }
+.btn.primary:active { background: #185a36; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* ----- Editor textarea ----- */
+.editor {
+  width: 100%;
+  border: 1px solid #c8c8c8;
+  padding: 8px 10px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 12px;
+  line-height: 1.45;
+  background: #fff;
+  outline: none;
+  resize: vertical;
+}
+.editor:focus { border-color: #217346; }
+
+/* ----- Output box ----- */
+.output {
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  padding: 8px 10px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 12px;
+  white-space: pre-wrap;
+  margin-top: 8px;
+  min-height: 20px;
+  max-height: 220px;
+  overflow: auto;
+  color: #333;
+}
+
+/* ----- Tables (Excel look) ----- */
+.scroll {
+  overflow: auto;
+  max-height: 55vh;
+  border: 1px solid #d0d0d0;
+}
+table.task-table,
+table.scan-table,
+table.review-table,
+table.qa-table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+  font-size: 12px;
+}
+table thead th {
+  position: sticky;
+  top: 0;
+  background: #f2f2f2;
+  border-right: 1px solid #d0d0d0;
+  border-bottom: 1px solid #bfbfbf;
+  padding: 6px 8px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  z-index: 1;
+}
+table tbody td {
+  border-right: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 4px 8px;
+  vertical-align: top;
+}
+table tbody tr:nth-child(even) { background: #fafafa; }
+table tbody tr:hover { background: #eef6f0; }
+
+table td input,
+table td select,
+table td textarea {
+  width: 100%;
+  border: 1px solid transparent;
+  background: transparent;
+  font-size: 12px;
+  font-family: inherit;
+  padding: 2px 4px;
+  outline: none;
+}
+table td input:focus,
+table td select:focus,
+table td textarea:focus {
+  border-color: #217346;
+  background: #fff;
+}
+
+/* ----- Chat (Interview / Draft) ----- */
+.chat {
+  border: 1px solid #d0d0d0;
+  background: #fafafa;
+  min-height: 240px;
+  max-height: 45vh;
+  overflow: auto;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+.chat .msg {
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  border-radius: 2px;
+  max-width: 85%;
+  white-space: pre-wrap;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.chat .msg.user {
+  background: #eef6f0;
+  border: 1px solid #cfe6d7;
+  margin-left: auto;
+}
+.chat .msg.assistant {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+}
+.chat .msg .who {
+  font-weight: 600;
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.chat-input {
+  display: flex;
+  gap: 6px;
+  align-items: stretch;
+}
+.chat-input textarea {
+  flex: 1;
+  border: 1px solid #c8c8c8;
+  padding: 6px 8px;
+  font-family: inherit;
+  font-size: 12.5px;
+  outline: none;
+  resize: vertical;
+}
+.chat-input textarea:focus { border-color: #217346; }
+
+/* ----- QA summary ----- */
+.qa-summary {
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  padding: 8px 10px;
+  margin: 6px 0 10px 0;
+  font-size: 12px;
+}
+.qa-summary .tag {
+  display: inline-block;
+  padding: 2px 8px;
+  margin-right: 6px;
+  background: #fff;
+  border: 1px solid #bfbfbf;
+  border-radius: 2px;
+  font-weight: 600;
+}
+.qa-summary .tag.fail { background: #fdecec; border-color: #e6a3a3; color: #8a1f1f; }
+.qa-summary .tag.pass { background: #eef6f0; border-color: #cfe6d7; color: #185a36; }
+
+/* ----- Sheet tabs ----- */
+.sheet-tabs {
+  display: flex;
+  background: #f7f7f7;
+  border-top: 1px solid #d0d0d0;
+  padding: 0 6px;
+  overflow-x: auto;
+}
+.sheet-tabs .tab {
+  border: 1px solid transparent;
+  border-top: none;
+  background: transparent;
+  padding: 6px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #333;
+  font-family: inherit;
+  border-bottom: 2px solid transparent;
+}
+.sheet-tabs .tab:hover { background: #eef6f0; }
+.sheet-tabs .tab.active {
+  background: #fff;
+  border-color: #d0d0d0;
+  border-bottom-color: #217346;
+  font-weight: 600;
+  color: #185a36;
+}
+
+/* ----- Status bar ----- */
+.status-bar {
+  background: #217346;
+  color: #fff;
+  padding: 4px 14px;
+  font-size: 11px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border-top: 1px solid #185a36;
+}
+.status-bar .sep { opacity: 0.5; }
+
+/* ----- Misc ----- */
+.note {
+  font-size: 11.5px;
+  color: #555;
+  margin-top: 6px;
+}
+code {
+  background: #f2f2f2;
+  padding: 1px 4px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 11.5px;
+  border: 1px solid #e0e0e0;
+  border-radius: 2px;
+}
+
+/* ----- Status pills in tables ----- */
+.pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid #bfbfbf;
+  background: #f7f7f7;
+}
+.pill.ok    { background: #eef6f0; border-color: #cfe6d7; color: #185a36; }
+.pill.warn  { background: #fff4e0; border-color: #ecc481; color: #8a5a10; }
+.pill.fail  { background: #fdecec; border-color: #e6a3a3; color: #8a1f1f; }
+.pill.run   { background: #e8f0fa; border-color: #a8c3e8; color: #214a8a; }

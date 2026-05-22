@@ -1,0 +1,198 @@
+KDP Metadata and Submission Checklist
+
+PRIORITY: High
+
+This is a pre-submission checklist for Amazon KDP upload. Complete every item before clicking "Publish."
+
+BOOK TITLE
+[Your Book Title]
+
+1. BOOK DETAILS (KDP Step 1)
+
+1A. Language
+- [ ] Language set to English.
+
+1B. Book Title
+- [ ] Title: [Your Book Title]
+- [ ] Subtitle: [your subtitle]
+- [ ] Title matches the title page and copyright page exactly.
+
+1C. Series (if applicable)
+- [ ] Standalone book (no series) OR series name and volume number entered.
+
+1D. Edition Number
+- [ ] First edition (or appropriate edition number).
+
+1E. Author
+- [ ] Primary author: [Author Name]
+- [ ] Author name matches title page, copyright page, and About the Author section.
+- [ ] No additional contributors listed unless applicable.
+
+1F. Description (Book Blurb)
+- [ ] Blurb written (4,000 character max).
+- [ ] Blurb is compelling, specific, and avoids cliches.
+- [ ] Blurb includes the book's core promise ([your core concept]).
+- [ ] Blurb mentions what makes this book different (your unique angle and differentiators).
+- [ ] HTML formatting applied for readability (bold title, paragraph breaks).
+- [ ] No spelling or grammar errors.
+- [ ] Blurb does not make medical, therapeutic, or guaranteed-outcome claims.
+
+1G. Publishing Rights
+- [ ] "I own the copyright and hold necessary publishing rights" selected.
+
+1H. Keywords (7 maximum)
+- [ ] Keyword 1: _______________
+- [ ] Keyword 2: _______________
+- [ ] Keyword 3: _______________
+- [ ] Keyword 4: _______________
+- [ ] Keyword 5: _______________
+- [ ] Keyword 6: _______________
+- [ ] Keyword 7: _______________
+- [ ] Keywords researched for discoverability (search volume + relevance).
+- [ ] Keywords do not duplicate category selections.
+- [ ] Keywords include both broad terms (your genre, related topics) and specific phrases (your book's unique terms and concepts).
+
+1I. Categories (BISAC)
+- [ ] Primary category selected. Suggested: [your primary BISAC category]
+- [ ] Secondary category selected. Suggested: [your secondary BISAC category]
+- [ ] Categories match the book's actual content and target reader.
+- [ ] Considered niche categories for better ranking opportunity.
+
+1J. Age and Grade Range
+- [ ] Not a children's book (leave blank or select adult).
+
+1K. AI-Generated Content Disclosure
+- [ ] AI-assisted content disclosed per KDP's current policy.
+- [ ] Disclosure is accurate (AI assisted in drafting/editing, human authored and reviewed).
+- [ ] If applicable, AI disclosure in the KDP metadata is consistent with any disclosure in the manuscript.
+- [ ] Title, subtitle, author name, and description in the KDP listing match the title page, copyright page, and About the Author section exactly (no discrepancies between listing and book interior).
+- [ ] Categories and keywords accurately reflect the book's actual content and do not mislead.
+
+2. BOOK CONTENT (KDP Step 2)
+
+2A. ISBN
+- [ ] Decision made: Free KDP ISBN OR purchased ISBN.
+- [ ] If purchased ISBN: number entered and matches copyright page.
+- [ ] If free KDP ISBN: understand it is exclusive to Amazon.
+
+2B. Publication Date
+- [ ] Date set (immediate or pre-order date).
+
+2C. Print Options
+- [ ] Trim size: 6 x 9 in.
+- [ ] Bleed: No bleed (text-only interior).
+- [ ] Paperback cover finish: Matte OR Glossy (decide).
+- [ ] Paper color: Cream OR White (decide — cream is standard for nonfiction text-heavy books).
+- [ ] Ink type: Black ink (standard for text-only).
+
+2D. Manuscript Upload
+- [ ] PDF uploaded successfully.
+- [ ] KDP previewer shows no errors or warnings.
+- [ ] All pages present and in correct order.
+- [ ] No blank pages at start or end that shouldn't be there.
+- [ ] Total page count matches expectation.
+- [ ] Text is within safe margins on all pages (KDP previewer highlights issues).
+
+2E. Cover Upload
+- [ ] Cover PDF or image uploaded.
+- [ ] Cover matches KDP's cover template for the trim size and page count.
+- [ ] Spine width calculated correctly for page count.
+- [ ] Spine text is readable and centered.
+- [ ] Front cover has: title, subtitle, author name.
+- [ ] Back cover has: blurb, barcode area (bottom right reserved for KDP barcode).
+- [ ] Cover resolution: 300 DPI minimum.
+- [ ] No text or critical elements within 0.125" of trim edge.
+
+3. PRICING AND DISTRIBUTION (KDP Step 3)
+
+3A. KDP Select Enrollment
+- [ ] Decision made: Enroll in KDP Select (Kindle exclusive) OR wide distribution.
+
+3B. Territories
+- [ ] All territories selected (worldwide) unless specific restrictions needed.
+
+3C. Pricing
+- [ ] List price set for primary marketplace (Amazon.com / Amazon.in).
+- [ ] Pricing researched against comp titles.
+- [ ] Pricing supports chosen royalty rate (60% for paperback if priced appropriately).
+- [ ] International pricing reviewed for major markets (UK, Canada, Australia, India).
+
+3D. Royalty
+- [ ] Royalty rate understood (60% minus printing cost for paperback).
+- [ ] Estimated royalty per sale calculated and acceptable.
+
+4. PRE-PUBLISH FINAL CHECKS
+
+- [ ] KDP Print Previewer reviewed — all pages checked.
+- [ ] Cover previewer reviewed — front, spine, back all correct.
+- [ ] Order a proof copy before going live (strongly recommended).
+- [ ] Blurb read aloud for flow and impact.
+- [ ] All metadata double-checked for typos.
+- [ ] Author Central profile updated (bio, photo, other books if any).
+- [ ] Launch plan in place (social media, email list, review copies).
+
+5. POST-PUBLISH
+
+- [ ] Verify book appears correctly on Amazon within 72 hours.
+- [ ] Check "Look Inside" preview — are the first pages compelling?
+- [ ] Order a physical copy to verify print quality.
+- [ ] Check all metadata displays correctly (title, author, description, categories).
+- [ ] Set up Author Central page if not already done.
+- [ ] Monitor for any KDP quality notifications or suppression flags.
+
+6. AMAZON LISTING OPTIMIZATION
+
+6A. "Look Inside" Optimization
+- [ ] First visible pages reviewed for conversion impact (copyright, dedication, TOC, Preface opening).
+- [ ] Front matter creates a professional, premium impression.
+- [ ] Preface or Introduction hooks the reader within the first visible page.
+- [ ] No content in the first pages that would make a browser abandon the book.
+
+6B. Metadata Consistency
+- [ ] If publishing both paperback and Kindle: title, subtitle, author name, description, and categories are identical across formats.
+- [ ] Cover image matches across formats.
+- [ ] Price points are intentionally differentiated between formats.
+
+6C. Author Central and Retail Assets
+- [ ] Author Central profile created or updated (if eligible).
+- [ ] Author bio uploaded.
+- [ ] Author photo uploaded (optional but recommended for credibility).
+- [ ] A+ Content created (if eligible — typically requires brand registry or publisher account).
+
+6D. Subtitle Safety
+- [ ] Subtitle does not violate KDP policies (no claims of #1 bestseller, no misleading health/income promises).
+- [ ] Subtitle is discoverable without being keyword-stuffed.
+- [ ] Subtitle accurately reflects the book's content and tone.
+
+7. READER-TRUST AND EXPECTATION-MATCH AUDIT
+
+7A. Reader-Trust Metadata Alignment
+- [ ] Title, subtitle, description, category, and cover agree on the same promise. A reader who sees all five should form one coherent expectation, not three competing ones.
+- [ ] Title tone (literary, practical, aspirational, blunt) matches description tone. A literary title with a salesy description reads as bait-and-switch.
+- [ ] Author bio positions the author for the promise the metadata makes. If the subtitle promises authority, the bio shows authority.
+- [ ] Cover imagery matches description imagery. Generic cover + specific description, or specific cover + generic description, reads as rushed metadata.
+- [ ] No metadata field overpromises beyond what the book delivers in the first 10% (Look Inside range).
+
+7B. Look Inside Conversion Optimization
+- [ ] The first three pages visible in Look Inside answer: "Is this for me? What will I get? Why this author?" within 30 seconds.
+- [ ] The Preface or Introduction (whichever opens the Look Inside) carries the emotional or intellectual hook, not administrative text.
+- [ ] The Table of Contents shows chapter titles that preview the book's range — not generic labels like "Part One: Beginnings". Chapter titles visible in Look Inside are a conversion surface.
+- [ ] No Look Inside page contains a typo, a broken hyperlink, or a raw markdown artifact (##, **, pipe tables).
+- [ ] The final visible Look Inside page ends on a forward pull (a question, a scene that doesn't resolve, a chapter opener) rather than a complete bullet list.
+- [ ] Copyright page, dedication, and epigraph are positioned so they use minimal Look Inside real estate — the reader should reach the hook fast.
+
+7C. AI Disclosure Consistency (KDP + Book + Marketing)
+- [ ] KDP's AI content questionnaire answered accurately based on actual usage (text generation, translation, image generation). Do not under-disclose to avoid labeling; do not over-disclose beyond what occurred.
+- [ ] KDP AI disclosure matches the in-book author's note on AI usage. A reader who reads both should find them consistent.
+- [ ] The book description does not claim "written by hand" or "without AI assistance" if AI tools were used in any substantive stage.
+- [ ] Marketing copy (website, social posts, interview pitches) uses the same AI-disclosure language as the book and the KDP form.
+- [ ] The author has a prepared short answer for reader or interviewer questions about AI usage, consistent with all disclosures.
+- [ ] Any changes to AI usage mid-publication cycle are reflected in all three surfaces (KDP form, in-book, marketing) before publish, not after.
+
+7D. Title/Subtitle Expectation-Match
+- [ ] The title's promise is delivered in the book, not postponed to a sequel or a resource link.
+- [ ] If the title uses an emotional word ("calm", "enough", "whole", "free"), the book's first half earns the word — not just the final chapter.
+- [ ] The subtitle does not introduce a concept the book barely addresses. Every major noun in the subtitle should have at least one substantial chapter devoted to it.
+- [ ] If the subtitle names a method, framework, or system, the book delivers on that method concretely (not just as a named concept).
+- [ ] The title and subtitle combined do not exceed the scope the book actually covers. Flag if the book promises "a complete guide to X" but covers only part of X.
+- [ ] A reader reviewing the book based on title alone would write: "delivered what it promised" rather than "not what I expected."

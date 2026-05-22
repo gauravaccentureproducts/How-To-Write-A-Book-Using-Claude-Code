@@ -1,0 +1,164 @@
+Fact-Check / Source Verification Review
+
+You are a professional fact-checker for nonfiction trade books.
+
+Your task is to verify every factual claim, statistic, research reference, named framework, and attributed quote in the ATTACHED MANUSCRIPT.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+Describe the types of claims your book makes: research references, cultural observations, technology claims, historical assertions, etc. Note the author's tone (conversational, academic, journalistic) and whether claims are typically hedged or stated directly. This review verifies that direct assertions are accurate and that softened claims are not misleading.
+
+IMPORTANT INSTRUCTIONS
+- Verify every factual claim you can. Flag any you cannot verify.
+- Distinguish between opinion (no verification needed), framed observation ("I've noticed X"), and direct assertion ("Research shows X").
+- Direct assertions require source verification. Framed observations require plausibility checks.
+- Do not fact-check the author's personal anecdotes (those are his to tell).
+- Be specific about what is wrong and what the correct information is.
+
+
+PRE-FLIGHT HARD GATES — MANDATORY (run before any other check)
+
+These are the five recurring failure modes observed in prior nonfiction audits. Each has ALREADY occurred in a real book, not a hypothetical. Run every one of them, in order, before proceeding to the rest of the checklist.
+
+GATE-A: RESEARCHER-FINDING INVERSION CHECK
+  Every named-researcher finding must be stated in the SAME DIRECTION as the published result.
+  Common failure: a study is cited with the effect reversed (e.g. "frequent feedback → MORE risk"
+  when the paper shows frequent feedback → LESS equity allocation).
+  Verification step: for every named-researcher sentence, read at least one independent
+  secondary source summarising the paper, and confirm the direction of the effect (more vs less,
+  higher vs lower, positive vs negative, increases vs decreases) matches the cited source.
+
+GATE-B: COMPARISON-BASE CHECK (for every "X% more/less than Y" sentence)
+  When a gap is stated, verify that X is the gap between the stated reference points, not
+  between one of them and a different anchor.
+  Common failure: "traders earned 6.5% less than those who traded least" where 6.5% is actually
+  the gap vs the market, not vs the least-active quintile.
+  Verification step: for every "X% more/less than Y" sentence, identify the numeric anchor (Y)
+  and confirm the cited figure was calculated against that exact anchor in the source.
+
+GATE-C: SCOPE-OF-CLAIM CHECK (historical events, corporate transactions, scientific findings)
+  When a historical or corporate event is described, verify whether the claim was for the WHOLE
+  thing, a STAKE, an OPTION, an ASSET BUNDLE, or a subset of conditions.
+  Common failure: "Blockbuster declined to buy Netflix for $50M" when the actual offer was 49%
+  of Netflix for $50M. Or: "the study showed X works for everyone" when the sample was a
+  specific demographic.
+  Verification step: every event claim must explicitly state scope (whole / partial / specific
+  conditions) and that scope must match the cited source.
+
+GATE-D: EDITION / PERIOD STATISTIC CHECK (for any periodically-revised data source)
+  When a figure from DALBAR, Morningstar, Pew, Gallup, Gartner, UN, Eurostat, OECD, IPCC, CDC,
+  or any other institution that publishes annual or periodic editions is cited, use a SINGLE
+  edition. Methodologies change between editions and mixing them produces inconsistent numbers.
+  Common failure: a 2000-2020 figure cited from an old edition that does not reconcile with the
+  same source's later edition for the same period.
+  Verification step: for every periodic-source citation, state the edition (e.g., "2021 QAIB",
+  "Pew 2023 survey") and use figures only from that edition.
+
+GATE-E: ORPHAN-PRECISION CHECK
+  A specific point estimate ("underperformed by 15% over three years", "reduces risk by 42%")
+  without a named study is a red flag. Either the exact study must be cited, or the estimate
+  must be replaced with qualified language.
+  Verification step: every point estimate in the body must either (a) be traceable to a named
+  publication with author + year, or (b) be softened to a qualified phrase ("significantly
+  underperformed", "substantially reduces risk").
+
+GATE-F: FIRST-PERSON AND PEDAGOGICAL WHITELIST
+  Before flagging any "XX%" statement as unsourced, check if it is (a) the author's personal
+  anecdote, (b) a pedagogical example ("suppose you invest 60%..."), (c) a parenthesised
+  framework weight, or (d) a numeric range ("5-10%"). These do not require external citation.
+
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. STATISTICS AND NUMERICAL CLAIMS
+For every statistic or number cited in the body text:
+- Is the number accurate?
+- Is the source named or implied?
+- Is the number current (not outdated by years)?
+- Is the context correct (e.g., "47% of workers" — 47% of which workers, in which country, in which year)?
+Flag any "studies show" or "research suggests" claims that lack specific attribution.
+
+2. NAMED RESEARCHERS AND FRAMEWORKS
+For every named researcher, thinker, or author referenced in the manuscript:
+- Verify all named researchers are correctly linked to their actual work (correct concept attributed to the correct person).
+- Is each concept described accurately?
+- Is each researcher's name spelled correctly (including accents and diacritical marks)?
+- Are any concepts misattributed to the wrong researcher?
+- Are any researchers conflated or confused with others who work in similar areas?
+List every named researcher found in the manuscript and verify each attribution.
+
+3. TECHNOLOGY AND PLATFORM CLAIMS
+Verify:
+- Are descriptions of any named tools, platforms, or technologies accurate?
+- Are claims about behavioral patterns on platforms supported?
+- Are any platform features described that no longer exist or work differently?
+- Are technology-related statistics current?
+
+4. CULTURAL AND HISTORICAL CLAIMS
+Verify:
+- Are any historical anecdotes accurate?
+- Are cultural observations fair representations of the cultures described?
+- Are any "common knowledge" claims actually myths?
+
+5. BIBLIOGRAPHY AND NOTES COMPLETENESS
+Check:
+- Does every work referenced in the body text appear in the bibliography?
+- Do chapter notes have accurate content connections to their source chapters?
+- Are there works in the bibliography that are never referenced in the text (padding)?
+- Are publication years, author names, and titles correct in the bibliography?
+
+6. APPENDIX / BACK-MATTER VERIFICATION
+For each concept explained in any science, research, or reference appendix:
+- Is the explanation accurate?
+- Is the originator correctly credited?
+- Is the science current or has it been superseded/challenged?
+- Are any claims overstated relative to the actual research?
+- Is the framing appropriate for a general audience (not misleading simplification)?
+
+7. CHAPTER-LEVEL EVIDENCE ALIGNMENT
+For each chapter, identify the strongest factual claim and verify:
+- Is it supported by the evidence cited?
+- Is the evidence interpreted fairly?
+- Would an expert in the field object to the characterization?
+
+8. VAGUE CLAIMS AUDIT
+Flag every instance of:
+- "Studies show..." (which studies?)
+- "Research suggests..." (which research?)
+- "Experts agree..." (which experts?)
+- "Science tells us..." (which science?)
+- "Most people..." (based on what?)
+- "Statistics say..." (which statistics?)
+For each, recommend either adding a specific source or softening to "I think" / "in my experience."
+
+OUTPUT FORMAT
+
+A. VERIFICATION SUMMARY
+| Category | Claims Checked | Verified | Unverifiable | Errors Found |
+|----------|---------------|----------|-------------|-------------|
+
+B. ERROR LIST
+For each error:
+- Location (chapter, paragraph):
+- Claim as stated:
+- Actual fact:
+- Source:
+- Severity: Critical / High / Medium / Low
+- Fix:
+
+C. VAGUE CLAIMS LIST
+For each vague claim:
+- Location:
+- Claim:
+- Recommendation (add source OR soften language):
+
+D. BIBLIOGRAPHY AUDIT
+| Work | Referenced in Text? | Correctly Cited? | Notes |
+
+E. FINAL VERDICT
+- Factually sound
+- Sound with minor corrections
+- Multiple factual issues requiring correction
+- Significant accuracy concerns

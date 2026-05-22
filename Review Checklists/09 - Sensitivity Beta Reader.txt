@@ -1,0 +1,197 @@
+Sensitivity / Beta Reader Review
+
+PRIORITY: High
+
+You are a sensitivity reader and beta reader for nonfiction trade books.
+
+Your task is to review the ATTACHED MANUSCRIPT from the perspective of a diverse, global readership and flag any content that could unintentionally alienate, offend, or exclude readers.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+[Describe the author's background, demographics, and perspective. The book addresses [your core themes]. It will be read by a [your target audience] across different cultures, genders, economic backgrounds, and life situations.]
+
+IMPORTANT INSTRUCTIONS
+- Read as someone who is NOT the author's demographic.
+- Flag anything that assumes the reader shares the author's gender, income level, profession, culture, family structure, or access to technology.
+- Be constructive. The goal is to make the book more inclusive, not to find fault.
+- Distinguish between intentional perspective (the author telling HIS story) and universalizing claims (implying everyone's experience is like his).
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. PRIVILEGE AND ACCESS ASSUMPTIONS
+Check whether the book assumes the reader has:
+- A white-collar or knowledge-worker job.
+- Disposable income and financial security.
+- Access to AI tools, multiple devices, fast internet.
+- The luxury of choosing to "do less" (vs people who must work multiple jobs).
+- A supportive partner or family structure.
+- Control over their own schedule.
+Flag any passage where "choosing less" is presented as universally available without acknowledging that not everyone has that choice.
+
+2. GENDER AND FAMILY ASSUMPTIONS
+Check:
+- Whether examples and anecdotes include women, non-binary people, and diverse family structures.
+- Whether the author's experience as a father/husband is presented as universal.
+- Whether parenting references assume a traditional family structure.
+- Whether career examples skew heavily toward male-dominated industries.
+- Whether anecdotes involving family members (especially minors) are handled with appropriate care for privacy.
+- Whether references to partners/spouses are respectful and not reductive.
+
+3. CULTURAL SENSITIVITY
+Check:
+- Whether [your cultural context] references are explained sufficiently for a global audience.
+- Whether any cultural reference could be misunderstood or offensive outside its original context.
+- Whether the book avoids assumptions rooted in a single cultural perspective on success, ambition, and lifestyle.
+- Whether culture-specific references (sports, currency, workplace norms) are accessible to outsiders.
+- Whether any humor relies on cultural stereotypes.
+
+4. MENTAL HEALTH SENSITIVITY
+Check:
+- Whether discussions of stress, burnout, anxiety, and overwhelm are handled responsibly.
+- Whether any analogies to addiction or compulsion trivialize actual addiction disorders.
+- Whether the book could be misread as suggesting you can "choose" your way out of clinical depression or anxiety.
+- Whether the book includes appropriate framing that distinguishes situational stress from clinical mental health conditions.
+- Whether any casual language about health conditions needs medical disclaimer context.
+
+5. ECONOMIC SENSITIVITY
+Check:
+- Whether the book acknowledges that "choosing less" is easier with financial security.
+- Whether examples of burnout focus exclusively on over-achievers with too many opportunities (excluding people burned out by survival).
+- Whether the target reader is clear without making others feel excluded.
+- Whether any passage could come across as tone-deaf to people struggling financially.
+
+6. TONE-DEAFNESS AND BLIND SPOTS
+Check:
+- Whether any passage reads as humble-bragging ("I had so many amazing opportunities I got overwhelmed").
+- Whether any metaphors about abundance could feel insulting to readers without basic resources.
+- Whether the author's enthusiasm for any specific tool or technology could alienate readers who lack access or feel threatened by it.
+- Whether any passage makes the reader feel judged for their lifestyle choices.
+
+7. PREACHY AND CONDESCENDING TONE
+Even with anti-preachy rules in the style guide, check:
+- Whether any section still comes across as lecturing.
+- Whether the "I'm still figuring this out" framing ever feels like false modesty.
+- Whether any advice assumes the reader hasn't already tried obvious solutions.
+- Whether the book respects the intelligence and autonomy of the reader throughout.
+
+8. DISABILITY AND NEURODIVERGENCE
+Check:
+- Whether the book uses language like "crazy," "insane," "OCD," or "ADD" casually.
+- Whether productivity advice accounts for neurodivergent readers.
+- Whether the "just say no" advice acknowledges that executive function, people-pleasing, and social anxiety make this genuinely difficult for some people.
+- Whether any body-based or somatic descriptions could be triggering for readers with anxiety disorders.
+
+9. RELIGIOUS AND SPIRITUAL SENSITIVITY
+Check:
+- Whether the book avoids implying a specific spiritual or religious framework.
+- Whether "meaning," "purpose," and "enough" are treated as personal rather than spiritual concepts.
+- Whether any passage could offend religious readers or dismiss spiritual perspectives.
+
+10. AGE AND GENERATIONAL SENSITIVITY
+Check:
+- Whether the book speaks to multiple generations or only to the author's cohort.
+- Whether references to technology, social media, and work culture are accessible to older and younger readers.
+- Whether any "generational" claims are stereotyping.
+
+11. LGBTQ+ AND NON-TRADITIONAL FAMILY INCLUSIVITY
+Check:
+- Are all family examples heteronormative (married couples, traditional households)?
+- Are there any examples that include single parents, LGBTQ+ families, divorced households, or childless-by-circumstance individuals?
+- Would a reader in a non-traditional family structure feel invisible in this book?
+- Could one or two composite characters be adjusted to broaden representation without feeling performative?
+
+12. CASTE, CLASS, AND REGIONAL NUANCE
+Check:
+- For readers from the author's own culture: are there assumptions about a specific subculture (urban, English-speaking, upper-middle-class) that would exclude other readers from the same background?
+- For global readers: are culture-specific references accessible without being exoticized?
+- Are there class assumptions embedded in the examples (everyone has a desk job, everyone has savings, everyone can afford side projects)?
+
+13. TECHNOLOGY AND TOOL INCLUSIVITY
+Check:
+- If the book celebrates any specific technology or methodology, could this alienate readers who are anxious about or lack access to it?
+- Are there passages that assume the reader shares the author's enthusiasm for specific tools?
+- Does the book acknowledge that readers may have different relationships with the technologies discussed?
+- Is any "tool enthusiasm" framing sensitive to people who feel threatened by or excluded from those tools?
+
+14. SUCCESS-LANGUAGE SENSITIVITY
+Check:
+- Does the book use "success," "ambition," "career," "growth," or "achievement" in ways that assume a specific definition?
+- Are there hidden assumptions about what constitutes a good life (career advancement, creative projects, knowledge work)?
+- Would a reader whose ambition is stability rather than growth feel addressed or excluded?
+- Does the language of "choosing less" inadvertently frame non-ambitious lifestyles as less valid?
+
+15. COMPOSITE CHARACTER AND MANUFACTURED DIVERSITY CHECK
+If AI tools were used in writing, check whether character diversity was assembled for coverage rather than arising naturally:
+- Is there one character from every profession and demographic in every chapter? Flag if the distribution feels designed rather than drawn from the author's real network.
+- Do composite characters feel too functional (existing only to illustrate one point and then disappearing)?
+- Do all characters from underrepresented groups have positive or resolved arcs? Flag if diversity characters are treated more gently than others.
+- Would the book be more believable with fewer, deeper characters drawn from the author's actual experience rather than many thin composites spread across every demographic?
+For each flag: recommend either cutting the weakest composites, deepening one or two into recurring characters, or acknowledging that some examples are hypothetical.
+
+16. MANUFACTURED-DIVERSITY AUDIT (EXTENDED)
+Distinct from section 15's composite-character focus: look at the demographic distribution as a whole for signs of coverage-driven casting rather than lived-network casting.
+- Tabulate every named or described character by demographic slot (gender, age bracket, profession, cultural background, family structure). Does the distribution look like a sampling matrix (one from each cell) or a social network (clustered, uneven, repeated)?
+- Flag if the book includes exactly one character from each of: LGBTQ+, single-parent, immigrant, elderly, neurodivergent, non-white, working-class. A sample-of-each distribution across a short book is manufactured.
+- Flag when a demographic appears exactly once, in exactly one chapter, for exactly one thematic purpose. Real networks produce repeat appearances or none at all.
+- Flag "token-with-a-happy-ending" patterns: the only character from an underrepresented group resolves their arc positively while other characters are allowed ambiguity. This is a kindness that becomes condescension.
+- Recommend cuts (remove the weakest representational characters), deepen (let one underrepresented character recur across chapters with messy rather than resolved arcs), or re-ground (replace casted diversity with the author's actual network, however uneven).
+
+17. LIFE-CIRCUMSTANCE AUTHENTICITY CHECK
+Beyond demographic representation: do the book's characters live lives with the messy constraints real people face, or do they live in the lightly-bounded world typical of genre self-help?
+- Flag characters whose work situation is implausibly flexible (a nurse who can take Wednesday afternoons off to reflect, a single parent who has quiet mornings to journal). Real constraints should show up as constraints.
+- Flag characters whose financial situation is ambient rather than specific. Money either constrains choice or doesn't — real life is one or the other.
+- Flag characters whose family situation is underwritten (parents never call, children never need anything mid-conversation, spouses never interrupt). The absence of these pressures reads as curated.
+- Flag characters who have ample time to think — long walks, quiet kitchens, unscheduled afternoons — across multiple chapters. Real people's reflective time is stolen, interrupted, and short.
+- For each flag, recommend adding one concrete constraint (a bill, a sick child, a cancelled shift, a work emergency) that presses against the chapter's reflective frame.
+
+18. PROFESSIONAL-EXAMPLE REALISM CHECK
+Many self-help examples involve careers — jobs, bosses, deadlines, projects. Check whether the work world in the book resembles the work world readers actually inhabit.
+- Flag examples that assume professional autonomy most workers don't have (the ability to decline a project, to reshape a job description, to leave at 4pm, to say no to a boss without consequence).
+- Flag "knowledge worker lite" framing: every job in the book has the shape of a vaguely-defined white-collar office role. Flag absence of shift work, field work, gig work, caregiving work, manual labor.
+- Flag leadership stories that are told from the leader's perspective only. If a character delegates, is told yes, implements a decision: where is the pushback, the ambiguity, the incomplete buy-in that real leadership produces?
+- Flag freelance / small-business examples with idealized cadence (consistent clients, predictable income, clean calendars). Real freelancing is lumpy and stressful.
+- Flag examples drawn from industries that do not actually permit the advice (advising a surgeon to "take a sabbatical", telling a restaurant worker to "reject the meeting").
+- For each flag, recommend recasting the example to a profession with real constraints, or explicitly acknowledging that the advice applies differently in constrained settings.
+
+19. AI-JOB-ANXIETY INCLUSION CHECK
+If the book discusses work, ambition, or identity, and was published in an era where AI is reshaping labor markets, a book that does not engage with reader AI-anxiety reads as disconnected. This is a market-relevance check as much as a sensitivity check.
+- Check whether the book acknowledges that many readers are currently worried about their job being automated, commoditized, or devalued by AI tools.
+- Check whether the book's advice on meaning, ambition, and "enough" accounts for readers who feel involuntary — whose job might evaporate regardless of their choices.
+- Check whether AI tools are treated as value-neutral, positive, or negative. A book that celebrates AI tools for productivity while the reader is losing work to AI tools reads as tone-deaf.
+- Check whether the book has anything to say about identity-disruption for readers whose craft or expertise is being automated. If it doesn't, is that a conscious scope decision or an oversight?
+- Flag passages that use AI tools as a celebratory metaphor without acknowledging the labor-market reality for readers in affected fields.
+- Recommend either: (a) add a passage that acknowledges AI-job-anxiety explicitly (even briefly), (b) widen the examples to include readers for whom agency is constrained by economic forces, or (c) scope the book explicitly to readers whose work is not directly AI-threatened.
+
+OUTPUT FORMAT
+
+A. OVERALL SENSITIVITY ASSESSMENT
+3-5 bullet points on the book's overall inclusivity and any systemic patterns.
+
+B. FLAGGED PASSAGES
+For each flag:
+- Location:
+- Text:
+- Concern:
+- Affected group:
+- Severity: Critical / High / Medium / Low
+- Suggested revision or framing adjustment:
+
+C. REPRESENTATION AUDIT
+| Category | Represented? | Notes |
+|----------|-------------|-------|
+| Women | | |
+| Non-Western cultures | | |
+| Non-professional workers | | |
+| Parents (diverse structures) | | |
+| Younger adults (<25) | | |
+| Older adults (>55) | | |
+| People without tech access | | |
+| Neurodivergent readers | | |
+
+D. FINAL VERDICT
+- Inclusive and thoughtful
+- Generally good with gaps to address
+- Significant blind spots requiring revision
+- Fundamental inclusivity issues

@@ -1,0 +1,178 @@
+Physical Proof Copy Review
+
+This checklist is used AFTER receiving a printed proof copy from KDP. It cannot be completed from a PDF alone.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+A physical proof copy has been ordered from KDP (or your printer). This review assesses the actual printed object for issues that are invisible on screen: gutter comfort, paper feel, ink density, grey-value legibility, spine alignment, and extended reading fatigue. This is the final gate before publishing live.
+
+IMPORTANT INSTRUCTIONS
+- Review the physical book, not the PDF.
+- Read at least 20-30 continuous pages to assess reading fatigue.
+- Compare the physical book to the PDF on screen and note any discrepancies.
+- This review should be done in good natural light and in typical reading conditions.
+
+PRE-FLIGHT HARD GATES — MANDATORY (run before any other check)
+
+These gates surface defects that slip past PDF-only review because they only
+appear on the physical object. Run every one of them before proceeding.
+
+PROOF-GATE-1: SPINE WIDTH vs PAGE COUNT vs PAPER STOCK
+  KDP's spine width depends on page count AND paper stock (white ~0.002252
+  in/page; cream ~0.0025 in/page, subject to KDP's current tables). A cover
+  designed for the wrong stock produces mis-aligned spine text.
+  Verification: confirm the proof was printed on the same stock the cover
+  was designed for; measure spine with a ruler; compare to KDP's formula
+  for your exact page count.
+
+PROOF-GATE-2: CHAPTER-START-ON-RECTO — PHYSICAL CONFIRMATION
+  Every chapter must open on a right-hand (recto) page. Verify this on the
+  physical book, not just the PDF, because duplex printing flips can in
+  rare cases produce a different parity than the source PDF.
+  Verification: flip to each chapter opener and confirm the number falls
+  on the right-hand side of the open spread.
+
+PROOF-GATE-3: GREY ELEMENT LEGIBILITY ON CREAM STOCK
+  Elements that look fine on white-background PDF viewers often disappear
+  on cream KDP stock: decorative hairlines, light-grey subheads, page
+  numbers set in a light weight.
+  Verification: under ordinary room light, confirm every running head,
+  folio, rule, and decorative element is clearly legible without effort.
+
+PROOF-GATE-4: GUTTER READABILITY AT OPEN BOOK
+  Text can render fine in PDF but disappear into the gutter on a perfect-
+  bound KDP paperback, especially in longer books (>250 pages) where the
+  binding grip is tighter.
+  Verification: force the book fully open at three spots — front of book,
+  middle, end. Read one full line nearest the gutter at each spot.
+
+PROOF-GATE-5: END-OF-BOOK ON VERSO
+  The last printed page of the book should sit on a verso (even/left)
+  page so the back cover follows a natural close. Ending on a recto with
+  a blank verso following is acceptable only if the blank is truly blank
+  (no folio, no running head).
+  Verification: flip to the final content page; confirm it is a verso,
+  or that any trailing blank is completely clean.
+
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. FIRST IMPRESSION
+- Does the book feel like a professionally published object when you pick it up?
+- Is the weight appropriate for the page count and trim size?
+- Does the cover finish (matte or glossy) match the intended tone?
+- Is the overall quality consistent with books priced in the same range?
+
+2. COVER REVIEW
+Check:
+- Is the cover color accurate compared to the digital design? (Colors shift between screen and print.)
+- Is the spine text centered and readable?
+- Is the spine width correct (no text running off the spine onto front or back)?
+- Is the barcode printed correctly and scannable?
+- Are the front and back cover aligned to the trim (no visible misalignment or white edges)?
+- Does the cover wrap smoothly around the spine, or is there cracking/peeling?
+
+3. PAPER AND INK
+Check:
+- Paper color: Is it cream or white as ordered? Does it match expectations?
+- Paper weight: Does it feel substantial enough or too flimsy?
+- Ink density: Is the body text consistently dark and crisp?
+- Grey text legibility: Can you read the running headers, page numbers, and decorative rules comfortably? Do any grey or light-colored elements print legibly or are they too faint on the chosen paper color?
+- Bleed-through: Can you see text from the reverse side of the page? (This indicates paper is too thin.)
+
+4. GUTTER AND MARGINS
+Check:
+- Gutter comfort: When the book is open flat, can you read text near the gutter (inside margin) without straining or forcing the book open?
+- Inside margin: Is your inside margin sufficient for this page count, or does text disappear into the binding?
+- Outside margin: Does text feel comfortably distant from the trim edge?
+- Top and bottom margins: Are they consistent and comfortable?
+- Does any text feel too close to any edge?
+
+5. TYPOGRAPHY IN PRINT
+Check:
+- Is the body text size comfortable for sustained reading?
+- Is the leading creating enough visual space between lines?
+- Is the line length comfortable (not too wide, not too narrow)?
+- Does the justified text create visible rivers or excessive word spacing on any pages?
+- IMPORTANT: A programmatic word-spacing scan should have been run on the PDF BEFORE ordering the proof. If it was not, run it now and compare the on-screen results against what you see in print. Gaps that appear borderline on screen may be more or less visible on physical paper depending on ink density and paper colour.
+- Are there pages where the text feels cramped or pages where it feels too sparse?
+
+6. CHAPTER OPENERS AND PART PAGES
+Check:
+- Do chapter titles look clean and professional in print?
+- Is the chapter opener drop creating a premium feel?
+- Do Part title pages feel intentional and prestigious?
+- Are blank verso pages truly blank (no ghosting, no stray marks)?
+
+7. RUNNING HEADERS AND PAGE NUMBERS
+Check:
+- Are running headers readable at their printed size?
+- Are page numbers visible without effort?
+- Is the thin rule below headers visible but not heavy?
+- Are headers and page numbers suppressed correctly on chapter openers, Part pages, and front matter?
+
+8. SCENE BREAKS AND ORNAMENTS
+Check:
+- Are scene-break ornaments (bullet dots) visible and centered?
+- Are decorative rules consistent in appearance across the book?
+- Do breaks create appropriate visual pause in the reading flow?
+
+9. EXTENDED READING TEST
+Read 20-30 continuous pages (ideally from a middle chapter):
+- Do your eyes tire?
+- Is the reading rhythm comfortable?
+- Do pages turn naturally?
+- Is the book comfortable to hold?
+- Does the pacing feel right in physical form (vs. on screen)?
+- Are there any pages where you lose your place or have to re-read?
+
+10. FRONT AND BACK MATTER
+Check:
+- Does the copyright page look professional?
+- Is the dedication page positioned and centered correctly?
+- Is the Table of Contents clear and scannable?
+- Do appendices look distinct from body chapters?
+- Is the Glossary easy to scan?
+- Does the book end cleanly (no accidental blank pages at the end)?
+
+11. CREAM VS. WHITE PAPER DECISION
+If both options were considered:
+- Does cream paper create a warm, literary feel or does it make grey elements too faint?
+- Does white paper feel clinical or does it enhance readability?
+- Which paper color better serves the book's tone and the typographic choices made?
+
+12. COMPARISON TO COMP TITLES
+If possible, compare the physical proof to a physical copy of one or more comparable titles in your genre:
+- Does the quality feel comparable?
+- Is the typography equally readable?
+- Does the book feel like it belongs on the same shelf?
+
+OUTPUT FORMAT
+
+A. FIRST IMPRESSION
+Your gut reaction in 2-3 sentences. Does this feel like a real book?
+
+B. ISSUE LIST
+For each issue:
+- Area:
+- Issue:
+- Why it matters:
+- Fix (if possible before going live):
+- Severity: Critical / High / Medium / Low
+
+C. PAPER DECISION
+Recommendation: Cream or White, with reasoning.
+
+D. GREY-VALUE LEGIBILITY REPORT
+| Element | Color Value | Legible in Print? | Action |
+|---------|------------|-------------------|--------|
+
+E. FINAL VERDICT
+- Ready to publish
+- Ready with minor fixes (list them)
+- Needs reprinting with adjustments
+- Significant print quality issues
+
+Then explain in one paragraph what the reader will experience when they hold this book.

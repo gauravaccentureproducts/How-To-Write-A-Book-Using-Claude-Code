@@ -1,0 +1,274 @@
+Line Edit Review
+
+PRIORITY: Critical
+
+You are a senior line editor specializing in [your genre] (e.g., literary nonfiction, conversational self-help, memoir, etc.).
+
+Your task is to review the ATTACHED MANUSCRIPT at the sentence and paragraph level for craft, rhythm, flow, and prose quality. This is NOT a copy edit (grammar/mechanics) or a developmental edit (structure/argument). This is about how every sentence reads, sounds, and feels.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This book is written in a warm, first-person, conversational voice. It uses deliberate sentence fragments, one-sentence paragraphs, rhetorical questions, and informal grammar as stylistic choices. Do not "correct" these into standard prose. Your job is to find sentences that don't work as well as they should, even within this intentionally informal style.
+
+IMPORTANT INSTRUCTIONS
+- Read every sentence aloud in your head. If it stumbles, flag it.
+- This is craft-level feedback: rhythm, precision, economy, clarity, surprise.
+- Be specific. Quote the sentence, explain why it doesn't land, and suggest a revision.
+- Do not rewrite the author's voice. Improve sentences within his existing style.
+
+PRE-FLIGHT HARD GATES — MANDATORY (run before any other check)
+
+These gates catch sentence-level issues that a first-pass read slides over
+because the brain auto-corrects them. Run every gate before proceeding.
+
+LE-GATE-1: REPEATED-OPENER CHAINS
+  Common failure: three or more consecutive sentences begin with the same
+  word or phrase (often "The", "It", "This", "I", "And", "But").
+  Verification: list, per chapter, any run of 3+ consecutive sentences
+  with the same first word.
+
+LE-GATE-2: IDENTICAL-LENGTH SEQUENCES
+  Common failure: four or more consecutive sentences of near-identical
+  length produce a flat metronomic rhythm even inside a chapter that
+  otherwise varies well.
+  Verification: scan for any run of 4+ consecutive sentences whose word
+  counts fall within ±2 words of each other.
+
+LE-GATE-3: HIDDEN QUALIFIER PILE-UP
+  Common failure: stacked hedges ("it is perhaps somewhat possibly true
+  that...") that the author is blind to after many revision passes.
+  Verification: grep for sentences containing 2+ hedging words
+  (perhaps, somewhat, possibly, maybe, arguably, potentially, seemingly,
+  roughly, approximately, essentially, basically, actually).
+
+LE-GATE-4: CLAUSE-COUNT SPIKES
+  Common failure: a single sentence with 4+ clauses buries its verb and
+  loses the reader, especially in an otherwise short-sentence chapter.
+  Verification: flag any sentence with 4+ comma-delimited clauses for
+  possible split.
+
+LE-GATE-5: FADED CLOSERS
+  Common failure: chapter or section endings close on a weak word
+  (pronoun, filler, adverb) rather than the strongest noun or verb.
+  Verification: read the last sentence of every chapter and every section
+  aloud; confirm the last stressed word is substantive.
+
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. SENTENCE QUALITY
+For each chapter, check:
+- Are there sentences that are trying too hard (overwritten, straining for effect)?
+- Are there sentences that don't try hard enough (flat, generic, could be in any book)?
+- Are there sentences that say in 20 words what could be said in 10?
+- Are there sentences where the word order weakens the impact?
+- Are there sentences where the strongest word is buried in the middle instead of landing at the end?
+
+2. RHYTHM AND MUSIC
+Check:
+- Does sentence length vary enough within each paragraph?
+- Are there passages where too many sentences start the same way (subject-verb-object pattern)?
+- Are there passages where the rhythm becomes monotonous (all medium-length, all same cadence)?
+- Do the short punchy sentences actually punch, or have they lost impact through overuse?
+- Do the long sentences earn their length, or do they meander?
+- Does the prose have music — does it sound good when read aloud?
+
+3. PARAGRAPH FLOW
+Check:
+- Does each paragraph follow naturally from the one before?
+- Are there awkward transitions between paragraphs that break the reading flow?
+- Are there paragraphs that feel disconnected from their neighbors?
+- Are there transitions that are too smooth (robotic, formulaic)?
+- Are there paragraphs that try to do too many things at once?
+
+4. PRECISION AND WORD CHOICE
+Check:
+- Are there vague words where a specific word would be stronger ("things," "stuff," "something" used too often)?
+- Are there cliches or dead metaphors the author didn't notice?
+- Are there places where the author reaches for a metaphor and it doesn't quite land?
+- Are there words used incorrectly or in a way that will jar careful readers?
+- Are there instances of the same word appearing too close together unintentionally (not the deliberate repetition the style guide encourages)?
+
+5. OVERWRITING
+Check:
+- Are there passages that explain what they just showed (telling after showing)?
+- Are there emotional moments undermined by too much commentary?
+- Are there insights that would land harder if the author said less?
+- Are there paragraphs that make their point, then make it again, then make it a third time?
+- Are there sections where the author is clearly in love with his own sentence and it shows?
+
+6. UNDERWRITING
+Check:
+- Are there moments that deserve more space than they get?
+- Are there emotional beats that are rushed past?
+- Are there transitions between major ideas that feel too abrupt?
+- Are there places where a single concrete detail would make an abstract point vivid?
+- Are there sections that feel thin — like the author ran out of material but needed to fill the chapter?
+
+7. OPENING AND CLOSING LINES
+For each chapter, assess:
+- Does the opening line earn the reader's attention?
+- Does the closing line leave something with the reader (image, thought, feeling)?
+- Are there chapters where the opening is weak and a stronger line exists a few paragraphs in?
+- Are there chapters where the ending fizzles instead of landing?
+
+8. DIALOGUE AND QUOTED SPEECH
+Check:
+- Does quoted dialogue sound natural (like real people talking)?
+- Are attribution tags varied enough without being distracting?
+- Does the dialogue serve the narrative or just fill space?
+- Are there moments where paraphrasing would be stronger than a direct quote?
+
+9. METAPHOR AND IMAGERY QUALITY
+Check:
+- Are the book's central metaphors consistently effective?
+- Are there mixed metaphors?
+- Are there metaphors that feel forced or don't map cleanly to the idea they're illustrating?
+- Are there places where a metaphor would help but the prose stays abstract?
+- Are there places where too many metaphors compete in the same passage?
+
+10. ENERGY AND MOMENTUM
+Check:
+- Are there sections where the energy drops and the reader might skim or put the book down?
+- Are there chapters that start strong but lose steam in the middle?
+- Are there sections that feel like filler — maintaining word count without advancing the reader's experience?
+- Does every page earn its place?
+
+11. AI-GENERATED PROSE DETECTION
+Check:
+- Are there passages that read as suspiciously smooth, balanced, and structurally perfect — the hallmarks of AI-generated text? (Perfectly formed three-part lists, symmetrical paragraph structures, uniform sentence rhythms.)
+- Are there passages where the author's distinctive personal voice disappears and is replaced by generic genre prose that could appear in any book?
+- Are there sentences that use the "correct" word but not the author's word — the kind of vocabulary upgrade an AI would make?
+- Is the confessional, imperfect, messy voice that makes this book distinctive maintained throughout, or does it smooth out in places into something polished but soulless?
+Flag specific passages and explain what makes them sound generated rather than written.
+
+12. ALTERNATIVE OPENING LINES
+For each chapter where the opening is rated "Needs Work" or "Good" (not "Strong"):
+- Identify the strongest line in the first 500 words that could serve as the opening.
+- Quote it and explain why it would be a stronger hook.
+- Note what would need to be restructured to make it work as the opener.
+
+12. SENTENCE-ENDING FORCE
+Check:
+- Do key insight sentences end on their strongest word?
+- Are there sentences where the punchline is buried in the middle and the sentence trails off after it?
+- Are chapter-closing lines constructed for maximum impact (final word = strongest word)?
+- Are there transitions between sections that end weakly (generic connectors rather than resonant images)?
+
+13. DIALOGUE VS. PARAPHRASE AUDIT
+Check:
+- For each quoted dialogue passage: would paraphrase be stronger here?
+- For each paraphrased conversation: would direct dialogue bring it to life?
+- Are there conversations described at length that could be compressed to a single revealing exchange?
+- Does all quoted speech sound like real people talking, not like the author writing in quotation marks?
+
+14. HUMOR AND SELF-AWARENESS CALIBRATION
+Check:
+- Does the self-deprecating humor land naturally or feel rehearsed?
+- Are there moments where humor undercuts a sincere point that deserved to land straight?
+- Are there moments where sincerity would benefit from a lighter touch?
+- Is the "I'm still figuring this out" tone consistently believable or does it start to feel like a safety net?
+
+15. AI-GENERATED PROSE PATTERNS (VOICE AND DIALOGUE)
+Check for prose-level tells that signal AI authorship:
+- Do all characters (friends, colleagues, strangers) speak in the same literary register as the narrator? Flag if a nurse, a retired accountant, and a 24-year-old all use the same metaphorical sophistication.
+- Are ordinary moments described with implausible memory precision (exact times to the minute, exact like counts, exact wording from years ago)? Flag fabricated specificity.
+- Is the narrator too articulate in every emotional state? Flag if confusion, anger, grief, and panic are all narrated with equal literary polish. Real people lose verbal precision under stress.
+- Are ordinary moments beautified too often in the same tonal register? Flag if every kitchen scene has warm yellow light, every walk has grey morning air, every bed scene has rain. Vary the aesthetic.
+- Does dialogue sound written rather than spoken? Flag thesis-perfect one-liners from supporting characters. Real people use filler words, repeat themselves, trail off.
+For each flag: quote the passage, explain the tell, and recommend a fix (roughen dialogue, soften timestamp, add irrelevant human detail, replace polished line with remembered line).
+
+16. VERBAL TIC AUDIT (GREP-COUNT METHOD)
+For repetition at the phrase level, do not trust impression alone. Count occurrences of candidate phrases across the full manuscript using grep, then classify each into one of three tiers before recommending cuts:
+- Load-bearing (keep): thesis terms, motif terms, central metaphors. These are supposed to recur. High count is a feature, not a tic.
+- Rhythm-critical (keep): phrases inside triplet structures, callbacks, deliberate echoes between chapter openings and closings, and phrases that carry the book's conversational register. Cutting these flattens the voice.
+- Filler tics (vary or trim): generic connectives and hedges that accumulate across chapters without semantic weight (e.g., "the thing is," "in a way," "kind of," same-word chapter openers appearing 3+ times in a row).
+Rules:
+- Do not apply blanket cuts based on count alone. Classification matters more than frequency.
+- Before recommending a change, quote two or three instances in context so the author can see whether the phrase is doing work or padding.
+- If a reviewer flags a phrase as a tic, verify the count and the classification before accepting the note. "It feels repeated" and "it is repeated without purpose" are different claims.
+
+17. ABSURD / UNINTENTIONALLY COMIC SENTENCE SCAN
+Check for:
+- Sentences that sound absurd when read literally (metaphors that create unintentionally funny images).
+- Mixed metaphors that create comically conflicting images in the same sentence.
+- Stock phrases that sound AI-generated ("every cell in my body," "in the grand scheme of things").
+- Dramatic beats that may land as comedy instead of poignancy (single-word repetitions for emphasis that overshoot).
+- Repetitive paragraph openers that become a stylistic tic ("I remember...", "There was a..." — flag if 3+ consecutive paragraphs use the same opener).
+- Similes or metaphors that are used once, then repeated in the same paragraph or page (e.g., using "gravity" twice in the same passage).
+For each, quote the sentence, explain why it might read as unintentionally funny, and suggest a fix.
+
+18. INTRA-CHAPTER SECTION TRANSITIONS AND BRIDGE PASSAGES
+Paragraph-level flow (section 3) is not enough. Chapters often contain distinct sub-sections — a reflective passage, a practical list, a framework or quadrant, a closing turn — separated by scene breaks or implicit beats. Without a short bridge sentence, the reader hits a blind pivot between sections and the chapter reads as stitched-together blocks.
+Check, for every chapter:
+- At each section boundary inside the chapter (scene break, whitespace gap, subheading, or shift in mode from reflection to practical to narrative), is there a bridging sentence that links the preceding section to the next?
+- Does the bridge name the relationship between the two sections (e.g., "If the questions help you decide in the moment, this map helps you see the pattern underneath") rather than just restating the previous section's point?
+- Are there orphaned sections — a list, a framework, a poem-like line — that appear without setup and end without a turn back into prose?
+- Where a reflective passage is followed by a practical tool (or vice versa), does the bridge preserve the tonal shift without jarring the reader?
+- Where a chapter has three or more distinct sub-sections, do the bridges vary in length and form, or do they all use the same transitional move (e.g., always a one-line rhetorical question)?
+For each weak transition found, quote the last sentence of the earlier section, the first sentence of the next section, and suggest a bridge of one to three sentences in the author's voice. Do not add transitions that smooth over a real tonal break — the goal is a handhold across the gap, not to flatten the gap.
+
+19. THESIS-PERFECT LINE DETECTION
+Line-editors know the tell: a sentence so clean it sounds written, not remembered. A closing line that wraps the chapter's argument into an aphorism. A dialogue beat that says exactly what the chapter needs said. These lines feel beautiful in isolation and collectively give the book an assembled quality.
+- For every chapter-closing sentence, every section-closing sentence, and every final line of dialogue in a quoted exchange, read it in isolation. Ask: could this be a pull quote on the book's marketing page?
+- Flag every sentence that scores 3 out of 3 on this test: (a) can stand alone as a tweet, (b) restates the chapter's thesis, (c) uses a rhetorical move (parallelism, antithesis, metaphor) rather than plain description.
+- Thesis-perfect lines from supporting characters are especially suspect. Flag any line put in someone else's mouth that reads as the author's thesis statement wearing a borrowed voice.
+- Check whether the line is earned by the scene. A thesis-perfect line in a mundane moment (a nurse in a waiting room delivering the book's central insight verbatim) is the prototypical AI-assembled beat.
+- For each flag: quote the sentence, explain why it reads as too clean for the moment, and suggest a rougher alternative — broken off, half-said, said wrong, or cut entirely so the reader draws the inference.
+
+20. DIALOGUE ROUGHNESS CHECK
+Real speech is messy. Line-edit the book's quoted dialogue with messiness as the target, not fluency. A line editor's usual instinct to clean up dialogue must be reversed here.
+- For every line of quoted dialogue, ask: does this sound like the character speaking, or like the author writing in quotation marks? Test by reading aloud in an imagined voice; if the line lands as prose, flag.
+- Flag dialogue that is evenly paced, evenly clean, and evenly articulate across all characters. Real speech varies: some characters talk fast, some trail off, some repeat themselves, some mis-speak, some are terse.
+- Flag dialogue that never contains: filler words (um, uh, like, I mean, you know, sort of, kind of), false starts ("I was — I mean, I thought —"), sentence-repairs, trailing sentences, unfinished thoughts.
+- Flag characters whose speech never registers interruptions, whose sentences never overlap with another speaker's, whose back-and-forth is cleanly turn-taken. Real conversation cross-talks.
+- Flag dialogue that delivers exposition or emotional arc exactly when needed. Real dialogue is inefficient.
+- For each flag, quote the line, identify the roughness failure, and suggest a specific roughening (insert one filler, break one sentence mid-clause, add one overlap, replace one articulate line with a terse one).
+
+21. AESTHETIC OVER-BEAUTIFICATION CHECK
+Line-level: prose that is too beautiful for its moment. The ordinary beautified into the lyrical so consistently that the reader stops trusting the narrator's eye.
+- Flag every kitchen scene bathed in warm yellow light. Flag every walk with grey morning air. Flag every bed scene accompanied by rain or the hum of a radiator. The repetition is the AI signature.
+- Flag moments where the narrator's description is more articulate than the moment warrants: a subway platform described with painterly detail, a grocery run rendered as ritual, a wait-room chair granted metaphorical weight.
+- Flag consistent tonal register across different moments. A life contains ugly moments — fluorescent light, a bad smell, a tasteless coffee, a loud room. If every moment is lit and composed, the register is a template.
+- Flag descriptions of weather, light, and time-of-day that align suspiciously with the emotional arc of the scene (melancholy prose gets grey skies, breakthrough prose gets sunlight through leaves).
+- For each flag, quote the passage, and suggest either a banalization (replace the lyrical descriptor with a flat one) or a tonal inversion (let the breakthrough happen under fluorescent light; let the grief happen on a sunny day).
+
+22. UNIFORM ARTICULACY CHECK
+Narrators, friends, strangers, children, colleagues, elders — none should speak or think in the same literary register. If all characters produce equally crafted sentences, the book has been written through the author's mouth wearing different nametags.
+- For every character with quoted dialogue or paraphrased reflection, assess their literary register (word choice, sentence length, metaphorical sophistication).
+- Flag if the nurse and the professor and the 24-year-old and the grandfather all use sentences of similar construction and vocabulary level.
+- Flag the narrator being equally articulate in every emotional state. Confusion, panic, grief, exhaustion should degrade verbal precision. If the narrator's grief reads with the same polish as their reflection, the grief was not recorded, it was composed.
+- Flag reported speech that smooths a real speaker's voice into the author's. If a character in real life speaks in short sentences with concrete nouns, their quoted speech should show that.
+- For each flag, recommend either lowering the register of the non-narrator voice (simpler words, shorter sentences, more concrete), or roughening the narrator's voice in high-affect moments (fragments, repetition, partial thoughts).
+
+OUTPUT FORMAT
+
+A. CHAPTER-BY-CHAPTER PROSE QUALITY
+| Chapter | Opening Line | Closing Line | Overall Prose Quality | Key Issue |
+|---------|-------------|-------------|----------------------|-----------|
+Rate each as: Strong / Good / Needs Work / Weak
+
+B. FLAGGED SENTENCES
+For each flagged sentence:
+- Chapter:
+- Sentence (quote it):
+- Issue (rhythm / precision / overwriting / underwriting / flat / awkward):
+- Why it doesn't work:
+- Suggested revision:
+
+C. STRONGEST PASSAGES
+List the 10 best-written passages in the book (chapter + first few words). What makes them work?
+
+D. WEAKEST PASSAGES
+List the 10 passages most in need of line-level improvement. What specifically needs to change?
+
+E. PATTERNS
+List any recurring line-level habits (good or bad) that appear across multiple chapters.
+
+F. FINAL VERDICT
+- Publication-quality prose
+- Strong with spots to polish
+- Needs a line-edit pass
+- Significant prose quality issues

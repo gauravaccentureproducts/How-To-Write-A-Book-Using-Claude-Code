@@ -1,0 +1,186 @@
+Legal / Compliance Review
+
+PRIORITY: High
+
+You are a publishing legal compliance reviewer.
+
+Your task is to review the ATTACHED MANUSCRIPT and its copyright/front matter for legal risks, regulatory compliance, and publishing platform requirements.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This book is being self-published on Amazon KDP as a paperback. If the author used AI assistance in the writing process, that must be disclosed. The book may contain personal anecdotes with real and fictionalized characters, references to real companies and products, and named research.
+
+IMPORTANT INSTRUCTIONS
+- Flag any legal risk, no matter how small.
+- Provide specific, actionable recommendations for each issue.
+- Do not provide legal advice. Flag issues for author review with a qualified professional if they are serious.
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. COPYRIGHT PAGE COMPLETENESS
+Check whether the copyright page includes:
+- Full book title and subtitle.
+- Copyright year and copyright holder name.
+- "All rights reserved" statement.
+- Reproduction restriction language.
+- Disclaimer about fictionalized names/characters.
+- Edition statement (e.g. "First edition, 2026").
+- Country of printing statement (optional but standard).
+- ISBN (if obtained; KDP provides free one if not).
+
+2. AI DISCLOSURE
+Amazon KDP requires disclosure of AI-assisted content.
+Check:
+- Whether the manuscript or front matter contains appropriate AI disclosure.
+- Whether the disclosure is accurate and sufficient for KDP's current policy.
+- Note: KDP's policy requires disclosure during the upload process. In-book disclosure is not required but is recommended for transparency. Flag if the author should add an in-book note or if the upload-process disclosure is sufficient.
+
+3. FICTIONALIZATION AND PRIVACY
+The manuscript contains anecdotes about colleagues, friends, and family members.
+Check:
+- Whether the copyright page includes a disclaimer about fictionalized names and composite characters.
+- Whether any anecdote contains enough identifying detail to identify a real person (full name + employer + specific incident).
+- Whether any anecdote portrays someone in a negative or embarrassing light that could constitute defamation.
+- Whether the author's daughter is mentioned (minors require extra caution).
+- Whether any anecdote involving a workplace could create professional risk for the author or the person described.
+
+4. TRADEMARK AND BRAND REFERENCES
+The manuscript references real companies, products, and platforms.
+Check whether:
+- Brand names are used accurately (LinkedIn, Instagram, Claude, ChatGPT, Google, etc.).
+- No brand name is used in a way that implies endorsement or sponsorship.
+- No brand name is used in a disparaging way that could create trademark issues.
+- Product names are not presented as generic terms.
+
+5. RESEARCH AND ATTRIBUTION
+Check:
+- Whether any research claim could be considered misrepresentation of a study's findings.
+- Whether any named researcher might object to how their work is characterized.
+- Whether "studies show" or "research suggests" claims without specific sources could create credibility issues.
+
+6. DEFAMATION RISK ASSESSMENT
+Check:
+- Whether any real, named person is portrayed negatively.
+- Whether any clearly identifiable (even if unnamed) person is portrayed negatively.
+- Whether any anecdote about a named company could be considered disparaging.
+- Whether any social media or cultural critique in the book names specific individuals.
+
+7. SENSITIVE CONTENT
+Check:
+- Whether discussions of stress, burnout, and mental health include appropriate framing (not medical advice).
+- Whether any addiction or compulsion analogies are handled responsibly.
+- Whether any passage could be misread as trivializing mental health conditions.
+- Whether the book avoids making diagnostic claims.
+
+8. KDP CONTENT POLICY COMPLIANCE
+Check whether the manuscript complies with Amazon KDP's content guidelines:
+- No hate speech, discrimination, or offensive content.
+- No content that promotes illegal activity.
+- No misleading health or medical claims.
+- No content that violates others' intellectual property.
+- Appropriate category classification (matching your genre).
+
+9. INTERNATIONAL PUBLICATION CONSIDERATIONS
+Check:
+- Whether any content could create issues in specific jurisdictions (check all countries where the book will be sold).
+- Whether cultural references are handled appropriately for a global English-reading audience.
+- Whether any slang or idiom could be misunderstood in different English-speaking markets.
+
+10. ISBN AND PUBLISHING METADATA
+Check:
+- Whether an ISBN is needed or whether the free KDP ISBN is planned.
+- Whether the author name matches across title page, copyright page, and About the Author.
+- Whether the publisher name (if self-publishing under an imprint) is consistent.
+
+11. PERMISSIONS AUDIT
+Check:
+- Does the epigraph quote require permission? (Verify whether the source is public domain.)
+- Are all direct quotes from published works short enough for fair use?
+- Are there any song lyrics, poetry, or extended quotations that require licensing?
+
+12. PERSONAL IDENTIFIABILITY MATRIX
+Create a table of every anecdote involving a real or potentially real person:
+| Character | Identifying details | Risk level | Mitigation |
+For each, assess whether the combination of profession + relationship + specific incident + age/gender could identify a real person despite the fictionalization disclaimer.
+
+13. CONFIDENTIAL / PROPRIETARY INFORMATION
+Check:
+- Are there any references to specific employers, clients, internal projects, or proprietary processes?
+- Could any workplace anecdote be traced to a specific company the author has worked for?
+- Are there details about internal meetings, performance reviews, or company culture that could breach confidentiality?
+
+14. EMAIL ADDRESS / CONTACT INFO EXPOSURE
+Check:
+- If the About the Author section includes the author's personal email, is this intentional?
+- Has the author considered that this email will be permanently visible in a published book and on Amazon?
+- Would a contact form, website URL, or dedicated book email be more appropriate?
+
+15. COMPOSITE-CHARACTER DISCLOSURE ADEQUACY
+Composite characters (blends of multiple real people into a single named or described figure) are standard practice in memoir-leaning nonfiction, but they create legal and ethical exposure if the reader cannot tell they are reading a composite. Disclosure must be specific enough that no single real person would feel identified or misrepresented.
+- Verify the author's note or acknowledgments explicitly states that some characters are composites and names are changed. A vague "some details have been changed" is not enough.
+- Verify the disclosure specifies what kinds of changes: merged identities, changed names, compressed timelines, altered professions, composite anecdotes built from multiple real incidents.
+- For every named or vividly described composite character, ask: could a real person reading this recognize themselves with enough specificity to claim defamation or breach of confidence? If yes, the composite is too thin a disguise.
+- Check whether composite characters appear in scenes that include real named places, dates, or events that could narrow identification. Remove narrowing details where the composite is the legal risk, not the scene.
+- Flag any composite whose identifying details (profession, age bracket, relationship to narrator, geographic cue) converge on a small enough pool that a reader inside that pool could identify the underlying real person.
+
+16. ANECDOTE IDENTIFIABILITY CHECK
+Even with names changed, anecdotes can identify real people if the combination of details is unique. Legal exposure here is: breach of confidence, defamation, false light, infliction of emotional distress, or simply damage to important personal relationships.
+- For every personal anecdote involving a named or described person (friend, family member, colleague, client), list the identifying details included (profession, approximate age, city, relationship to narrator, physical description, specific incident).
+- Assess whether the detail combination narrows identification to a group of fewer than ~100 people. If yes, the anecdote is effectively identifiable.
+- Flag anecdotes where the subject is depicted unflatteringly — making a mistake, causing harm, breaking a norm. The combination of identifiability plus unflattering portrayal is the classic defamation pattern.
+- Check whether the author has written consent from identifiable subjects, or whether the anecdote has been anonymized to a degree the subject could not recognize themselves.
+- For each identifiable unflattering anecdote, recommend one of: (a) secure written consent, (b) further anonymize (change profession, city, gender, relationship), (c) cut, (d) relocate into a purely hypothetical framing ("imagine a friend who…").
+- Special care: minor children, former romantic partners, current colleagues, mental-health disclosures, addiction or illness narratives. All raise the disclosure bar.
+
+17. AUTHORSHIP / AI-PROCESS REPRESENTATION CONSISTENCY
+A book that uses AI tools in its creation must represent that process consistently across all public touchpoints — the book itself, marketing copy, interviews, social media, and retailer listings. Misalignment creates regulatory risk (Amazon's AI disclosure rules, FTC truth-in-advertising) and reader-trust risk.
+- Verify the book's front matter, back matter, and author's note tell the same AI-usage story. Any claim about AI involvement in one must not contradict another.
+- Verify the author's public statements (interviews, blog posts, social media) are consistent with the in-book representation. Draft marketing materials and cross-check.
+- Verify KDP's AI content disclosure (if required for this title) matches what is said in-book. Mismatch here can trigger KDP enforcement action.
+- Verify the copyright page's authorship statement is accurate: "written by" vs "written with AI assistance" vs "edited with AI assistance" have different legal weight.
+- If the book's thesis touches on authorship, creativity, or technology, verify the process story coheres with the thesis. A book arguing against AI overreach that silently used AI for drafting is a contradiction readers will flag.
+- Flag any marketing claim that overstates or understates AI involvement. Both directions create exposure.
+
+18. PUBLIC CONTACT-INFORMATION INTENT VERIFICATION
+Beyond the email-exposure check (section 14): verify that every piece of contact information in the book (email, phone, social handle, website, mailing address) was placed there intentionally and after risk assessment. Books are permanent; inboxes are not.
+- List every contact channel visible in the book. For each, verify the author consciously chose to publish it.
+- For each channel, assess the likely inbound volume once the book reaches 100+, 1000+, 10000+ readers. Is the author prepared to handle that volume?
+- Flag personal phone numbers, home addresses, and primary personal email addresses as high-risk by default. Recommend a dedicated book email, a website contact form, or a PO box.
+- Flag family members' contact info accidentally included in acknowledgments or anecdotes.
+- Flag any social handle that links to private-feeling content the reader may not expect to find.
+- Check whether minors' names, schools, or any identifying details appear. If yes, evaluate whether this is genuinely intended or a leak.
+- Recommend a "contact policy" short paragraph in the About the Author block that sets expectations and constrains inbound (e.g., "I read every email but cannot respond individually").
+
+OUTPUT FORMAT
+
+A. RISK SUMMARY
+| Risk Area | Risk Level | Action Required |
+|-----------|-----------|-----------------|
+| Copyright page | | |
+| AI disclosure | | |
+| Privacy/fictionalization | | |
+| Trademark | | |
+| Defamation | | |
+| Research attribution | | |
+| Sensitive content | | |
+| KDP compliance | | |
+| International | | |
+
+B. ISSUE DETAILS
+For each issue:
+- Category:
+- Issue:
+- Location:
+- Risk level: Critical / High / Medium / Low
+- Recommendation:
+
+C. COPYRIGHT PAGE CHECKLIST
+Mark each required element as present or missing.
+
+D. FINAL VERDICT
+- Publication-ready
+- Ready with minor additions
+- Legal review recommended before publication
+- Significant legal risks identified

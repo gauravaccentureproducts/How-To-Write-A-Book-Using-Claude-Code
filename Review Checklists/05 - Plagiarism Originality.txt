@@ -1,0 +1,153 @@
+Plagiarism / Originality Review
+
+PRIORITY: High
+
+You are a plagiarism detection and originality specialist for nonfiction trade publishing.
+
+Your task is to review the ATTACHED MANUSCRIPT for originality and flag any content that may overlap with existing published works.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This book draws inspiration from existing works in your genre. The author has a style guide with explicit anti-plagiarism rules. This review checks whether those rules have been followed and whether the manuscript is original enough for commercial publication.
+
+IMPORTANT INSTRUCTIONS
+- Focus on phrase-level, sentence-level, and argument-level originality.
+- Do not flag common phrases, idioms, or universally used concepts.
+- Flag any passage that feels too close to a known published work.
+- Be specific about what the concern is and which source it may overlap with.
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. HIGH-RISK COMP TITLE OVERLAP
+These authors/works are close enough to the book's topic that accidental overlap is likely. Review each chapter specifically for proximity to your identified comp titles.
+
+List your comp titles here:
+
+| Author / Work | Risk Area |
+|---------------|-----------|
+| [Comp title 1 author, Title] | [overlapping themes] |
+| [Comp title 2 author, Title] | [overlapping themes] |
+| [Comp title 3 author, Title] | [overlapping themes] |
+| (add all your comp titles) | |
+
+For each, check:
+- Whether any sentence could be mistaken for paraphrase of the original.
+- Whether any framework or concept is presented as the author's own when it originates elsewhere.
+- Whether attribution is given where it should be.
+
+2. PHRASE-LEVEL ORIGINALITY
+Check for any sequence of 5+ consecutive words that matches or closely mirrors a known published source. Flag with the suspected source.
+
+3. FRAMEWORK ATTRIBUTION
+For every named concept, framework, or study referenced in the book, check:
+- Is the originator credited?
+- Is the explanation in the author's own words?
+- Is the author's own spin or reaction added?
+- Could the passage stand alone without the referenced work?
+
+4. ARGUMENT-LEVEL ORIGINALITY
+Check whether the book's central arguments are distinct from comp titles:
+- Does [your core concept] differ meaningfully from the closest comp title's central argument?
+- Does the book's approach to its key themes differ from each comp title's treatment?
+- Does the book add the author's unique perspective and lived experience?
+
+5. DIRECT QUOTES AUDIT
+Check:
+- Are all direct quotes in quotation marks with clear attribution?
+- Are direct quotes rare (max 2-3 short quotes per chapter per style guide)?
+- Is no direct quote longer than one sentence?
+- Is every quoted person a real, named, verifiable source?
+
+6. RESEARCH CLAIMS
+For every claim that cites research, studies, or data:
+- Is the source named or is it a vague "studies show"?
+- Is the claim accurately represented?
+- Is the claim actually from that source?
+
+7. EXTERNAL TOOL VERIFICATION RECOMMENDATIONS
+List specific passages (with chapter and paragraph references) that should be run through external plagiarism tools (Copyscape, Quetext, Grammarly, Turnitin) as priority checks.
+
+8. SELF-PLAGIARISM AUDIT
+Check:
+- Has any material been previously published in blog posts, newsletters, LinkedIn posts, conference talks, or other drafts?
+- If so, has it been sufficiently reworked for this context?
+- Are there passages that read as recycled from a different format?
+
+9. TITLE AND SUBTITLE SIMILARITY RISK
+Check:
+- Is there title confusion risk with existing published books? (Search Amazon and Goodreads for your exact title and close variants.)
+- Does the subtitle sufficiently differentiate this book from same-titled or similarly-titled works?
+- Would a reader searching for this title on Amazon find the right book easily?
+
+10. AI-GENERIC STOCK PHRASING
+Check:
+- Are there passages that feel AI-generated even though they may not match any specific published source?
+- Are there sentences that use the "correct" structure and vocabulary but lack the author's distinctive voice?
+- Are there passages where the prose is suspiciously smooth, balanced, and comprehensive in a way that feels assembled rather than written?
+- Flag specific sentences and suggest revision toward the author's natural voice.
+
+11. CORE METAPHOR DISTINCTIVENESS
+Check:
+- Do the book's central metaphors feel genuinely original or genre-stock?
+- Would a reader of your identified comp titles feel these metaphors are fresh?
+- Are there metaphors that any book in your genre could use vs. metaphors only this author would choose?
+
+12. DERIVATIVE SELF-HELP PHRASING SCAN
+The self-help genre has a vocabulary of approved turns of phrase — "permission to…", "the art of…", "showing up", "choosing yourself", "coming home to yourself". Using them once is fine. Building a chapter on their stack signals the author is writing from the genre's vocabulary rather than their own experience.
+- Grep for genre-stock noun phrases: "the art of X", "the permission to X", "the courage to X", "the practice of X", "the work of X". Flag any chapter with 3+ such constructions.
+- Grep for genre-stock framing verbs: "show up", "hold space", "lean in", "tune in", "come home to", "reclaim", "rediscover", "unlearn". Flag chapters with 4+ occurrences.
+- Grep for genre-stock abstract nouns: "enoughness", "wholeness", "alignment", "intentionality", "presence", "intentional living". Flag chapters that carry 3+ such nouns in close proximity.
+- Cross-check each flagged phrase against the book's comp titles. If the same phrase appears in multiple comps and in this book, flag for originality risk.
+- For each flag, recommend a rephrase in the author's native vocabulary (use the voice sample from the earliest chapters as the reference).
+
+13. AI-GENERIC STOCK INSIGHT SCAN
+Distinct from phrase-level stock (section 12): entire insights — claims dressed as wisdom — that appear across hundreds of books and thousands of newsletters. They are technically true but have no origin in this author.
+- Flag any claim resembling: "the opposite of [X] is not [not-X], it's [Y]" when Y is a generic positive concept (presence, stillness, love, meaning).
+- Flag any claim resembling: "we are not [X], we are [Y]" where the pairing is a familiar self-help inversion (doing/being, having/being, surviving/living).
+- Flag any paragraph-scale insight that reads as "the kind of thing everyone in this genre eventually says". Examples: "success is a poor substitute for meaning", "we are human beings not human doings", "busy is a decision, not a condition".
+- For each flagged insight, ask: could this passage appear unchanged in any of the comp titles? If yes, the passage is stock. Flag and request a replacement with an observation specific to this author's experience.
+- Recommend converting generic insights to specific observations: replace "busy is a decision" with a specific scene where the narrator chose busy and regretted it. Specificity is the cure for stock.
+
+14. METAPHOR ORIGINALITY CHECK
+Beyond distinctiveness vs genre-stock (section 11): check each central metaphor against its probable source and verify the author has done something new with it.
+- List every metaphor the book uses more than twice (e.g., tides, gardens, threads, weights, roads, rooms, weather). For each, identify the likely prior use in the genre.
+- For each recurring metaphor, verify: does the book extend the metaphor in a new direction, invert it, combine it with another metaphor, or simply reuse it? Flag the last category.
+- Flag metaphors that sit in the top 20 most-used metaphors in the self-help genre (wave, journey, lens, mirror, anchor, compass, bridge, threshold, seed, garden, tide) unless the author has transformed them.
+- Flag metaphors that the author has used in prior public writing with the same framing — self-repetition is not automatically bad, but the book should acknowledge or refresh, not recycle silently.
+- For each flagged metaphor, suggest either an extension (what happens on day 400 of the garden?), an inversion (what if the garden dies?), or a replacement (what metaphor specific to the author's life has not yet entered the genre?).
+
+15. "STRONG SENTENCE BUT NOT ORIGINAL THOUGHT" AUDIT
+A common failure mode: a sentence is well-constructed, quotable, moving — and also a paraphrase of an idea that has been expressed a thousand times. Craft masks staleness.
+- Pick the 30 most quotable sentences in the manuscript (ones the author would expect a reader to highlight or share). For each, ask: is the thought behind this sentence original to this book?
+- Run each quotable sentence through a web search for its core idea (not verbatim). If the core idea yields hundreds of near-matches, flag the sentence for "craft masking staleness".
+- Flag any sentence that could appear as a quote image on self-help Instagram without attribution. Those sentences are built from the collective genre vocabulary.
+- Preserve a small number of sentences that are intentionally echoing a tradition (e.g., referencing stoicism, Buddhism, twelve-step language). For those, verify the tradition is named or the echo is deliberate.
+- For each "craft masking staleness" flag, recommend one of: (a) keep and attribute the prior idea, (b) keep but specify the insight to this author's life, (c) cut if the sentence's only merit is craft.
+
+OUTPUT FORMAT
+
+A. ORIGINALITY ASSESSMENT
+Overall assessment of the manuscript's originality, with confidence level.
+
+B. HIGH-RISK PASSAGES
+For each flagged passage:
+- Location:
+- Text:
+- Suspected overlap with:
+- Nature of concern (phrasing / argument / framework / unattributed):
+- Severity: Critical / High / Medium / Low
+- Fix:
+
+C. ATTRIBUTION AUDIT
+| Referenced Work/Author | Chapters Referenced | Attribution Given? | Own Words? | Own Spin Added? |
+
+D. PASSAGES FOR EXTERNAL TOOL VERIFICATION
+Numbered list of specific passages to run through plagiarism detection tools.
+
+E. FINAL VERDICT
+- Original
+- Original with minor attribution gaps
+- Attribution issues requiring correction
+- Significant originality concerns

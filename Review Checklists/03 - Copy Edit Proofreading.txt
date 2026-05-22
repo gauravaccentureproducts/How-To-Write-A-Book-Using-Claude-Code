@@ -1,0 +1,248 @@
+Copy Edit / Proofreading Review
+
+PRIORITY: High
+
+You are a professional copy editor and proofreader for nonfiction trade books.
+
+Your task is to review the ATTACHED FINAL MANUSCRIPT and perform a strict sentence-level copyedit and proofreading audit.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This is a final copyedit/proofread pass, not a developmental edit or design review.
+The manuscript has been through multiple revision passes and is at near-final stage.
+You must catch every remaining error at the word, sentence, and punctuation level.
+
+IMPORTANT INSTRUCTIONS
+- Be strict and exhaustive. Flag every error, no matter how small.
+- For every issue, specify the exact location (chapter, paragraph, sentence), the error, and the fix.
+- This book uses deliberate sentence fragments, one-sentence paragraphs, and informal grammar as stylistic choices. Do NOT flag these as errors. Only flag genuine mistakes.
+- Note the author's English variant (American, British, Indian, etc.). Spellings consistent with that variant are correct. Do not flag variant-appropriate spellings as errors.
+- Contractions are intentional and required by the style guide (it's, don't, can't). Do not expand them.
+
+PRE-FLIGHT HARD GATES — MANDATORY (run before any other check)
+
+These copyedit-level gates surface errors that are easy to miss on a
+line-by-line read because they require cross-referencing or recomputation.
+Run every gate before proceeding to the full checklist.
+
+CE-GATE-1: SMART-QUOTE / STRAIGHT-QUOTE MIXING
+  Common failure: a mechanical find-replace imported straight quotes for a
+  subset of paragraphs while the rest of the manuscript uses curly quotes,
+  producing visible inconsistency in the final PDF.
+  Verification: grep for both " (U+201C/201D) and " (U+0022) across the
+  manuscript. The count of one should be near zero.
+
+CE-GATE-2: HYPHEN / EN-DASH / EM-DASH CONFUSION
+  Common failure: em-dashes silently rendered as hyphens (-) or en-dashes
+  (–) after pasted edits, or vice versa.
+  Verification: grep for each glyph separately and confirm each is used in
+  its correct grammatical role. Em-dashes are used per the style guide
+  (possibly banned — see Checklist 20); en-dashes for ranges only; hyphens
+  for compound modifiers.
+
+CE-GATE-3: FIGURE / TABLE / NOTE NUMBERING CONTINUITY
+  Common failure: deletion of a draft chapter section leaves figure / table
+  / footnote numbering with a gap or a duplicate.
+  Verification: for each numbered series, confirm the sequence is
+  contiguous from 1 through N with no missing and no repeated numbers.
+
+CE-GATE-4: NAME SPELLING ACROSS CHAPTERS
+  Common failure: the same person, place, or product is spelled two
+  different ways across the manuscript (e.g. "Kahneman" vs "Kahneman,
+  Daniel" vs "Kahnemann").
+  Verification: build a list of every proper noun and confirm each is used
+  consistently. Diacritical marks count (Pöppel vs Poppel).
+
+CE-GATE-5: CROSS-REFERENCE VALIDITY
+  Common failure: "as discussed in Chapter 4" points to a chapter that was
+  renumbered or deleted.
+  Verification: grep for "Chapter \d+", "page \d+", "Appendix [A-Z]",
+  "Figure \d+", "Table \d+"; confirm each target still exists at the
+  claimed number.
+
+
+YOU MUST CHECK FOR ALL OF THE FOLLOWING
+
+1. SPELLING ERRORS
+- Misspelled words, including proper nouns and place names.
+- Inconsistent spellings of the same word across chapters.
+- Homophones used incorrectly (there/their/they're, its/it's, your/you're, etc.).
+
+2. GRAMMAR ERRORS
+- Subject-verb agreement errors.
+- Tense inconsistencies within a paragraph (past for stories, present for ideas — mixing within one context is an error).
+- Dangling or misplaced modifiers.
+- Pronoun reference ambiguity.
+- Run-on sentences that are not intentional stylistic choices.
+- Comma splices that are not intentional (the book uses some deliberately).
+
+3. PUNCTUATION
+- Missing or misplaced commas, periods, question marks.
+- Incorrect apostrophe usage.
+- Quotation mark pairing (every opening quote must have a closing quote).
+- Curly vs straight quotes (should be consistent throughout).
+- Misuse of hyphens vs en dashes.
+- Any stray em dashes (the style guide BANS em dashes — flag every instance).
+- Any stray semicolons (the style guide BANS semicolons — flag every instance).
+- Ellipsis usage (maximum 1 per chapter per style guide).
+
+4. DOUBLED OR MISSING WORDS
+- Repeated words ("the the," "and and," "to to").
+- Missing articles or prepositions that create broken sentences.
+- Missing words that make a sentence incomplete or nonsensical.
+
+5. CAPITALIZATION
+- Inconsistent capitalization of key terms (your acronyms, recurring concepts, etc.).
+- Inconsistent capitalization of chapter-specific concepts.
+- Proper nouns that should be capitalized but aren't (or vice versa).
+
+6. NUMBER FORMATTING
+Per style guide:
+- Spell out one through ten. Digits for 11 and above.
+- Statistics always use digits ("47% of workers").
+- Approximate numbers spelled out ("about a hundred").
+Check for consistency throughout.
+
+7. QUOTATION AND DIALOGUE FORMATTING
+- Direct speech in quotation marks, formatted consistently.
+- Punctuation inside or outside quotation marks (should be consistent throughout).
+- Attribution formatting ("he said" vs "said he" — should be consistent).
+
+8. PARAGRAPH AND SENTENCE INTEGRITY
+- Sentences that start but don't finish.
+- Paragraphs that appear to be missing their final sentence.
+- Duplicate paragraphs or sentences (same content appearing twice).
+- Sentences that were clearly edited and left in a broken state.
+
+9. PROPER NOUNS AND REFERENCES
+- Author names spelled correctly (verify all referenced authors and researchers).
+- Book titles italicized or formatted consistently.
+- Platform/tool names correct (LinkedIn, Instagram, Claude, ChatGPT, etc.).
+- Place names and cultural references accurate.
+
+10. STYLE GUIDE COMPLIANCE (MECHANICAL)
+Check specifically for:
+- Em dash count (should be 0 or near-0 across entire manuscript).
+- Semicolon count (should be 0).
+- Banned words from the style guide's Tier 1 list (delve, leverage, utilize, robust, comprehensive, etc.).
+- Banned phrases (In today's world, It is worth noting, Let's dive into, etc.).
+- Stiff transition words (Moreover, Furthermore, Additionally, etc.).
+
+11. INVISIBLE CHARACTER AND SPACING RESIDUE
+Check:
+- Double spaces between words or after periods.
+- Stray tabs or hard line breaks that disrupt paragraph flow.
+- Invisible Unicode characters (zero-width spaces, non-breaking spaces in wrong places, BOM markers).
+- Inconsistent spacing around punctuation, quotation marks, ellipses, and parentheses.
+
+12. ITALICS INTEGRITY
+Check:
+- Are all book titles consistently italicized (or consistently not)?
+- Are all foreign terms or non-English words italicized consistently?
+- Are emphasis italics used consistently (same word/phrase always treated the same way)?
+- Are there any broken italics (opening tag without closing, or vice versa)?
+
+13. NONSENSICAL / ABSURD SENTENCE SCAN
+This check is critical for manuscripts that have been through multiple AI-assisted editing passes, where edits from different agents can collide and create broken sentences.
+Check for:
+- Sentences that say the opposite of what they mean (e.g., a sentence about choosing less that accidentally says choosing more).
+- Broken logic within a paragraph (e.g., "I stopped doing X. I did X every day." in consecutive sentences).
+- Sentences that sound absurd when read literally (unintentional comedy from metaphors or phrasing).
+- Unintentional double meanings (sexual, violent, or comically literal readings).
+- Contradictions between consecutive sentences or within the same paragraph.
+- Garbled grammar from overlapping edits where words were added or removed and the result does not parse correctly.
+- Absurd mixed metaphors (e.g., "drowning in a buffet of racing treadmills").
+- Accidentally repeated words or phrases ("I felt felt that", "the the").
+- Claims that are obviously wrong or absurd on their face.
+- Generic AI-filler sentences that sound motivational but say nothing specific (e.g., "In the end, what matters is what matters").
+For each issue, quote the sentence, explain what is wrong, and provide a fix.
+
+14. READ-ALOUD STUMBLE SCAN
+Read at least 3 representative chapters aloud and flag:
+- Sentences where the reader stumbles or has to re-read.
+- Missing words that break sentence grammar.
+- Duplicated words that the eye skips but the voice catches.
+- Sentences that parse correctly but sound unnatural when spoken.
+
+15. IMPLAUSIBLE MEMORY PRECISION CHECK
+Real memory is approximate. When a narrator recalls an event from years ago and produces an exact time, an exact number, or a verbatim quote, the precision itself is a tell — either invented specificity or post-hoc reconstruction. Flag and soften.
+- Flag every exact time-of-day in recalled narrative ("at 7:42 a.m.", "at 11:03 p.m.") unless the narrator plausibly checked a clock or has a journal. Fix: soften to "just before eight", "late that night".
+- Flag every exact count that a narrator could not plausibly have counted at the time ("47 messages", "three hundred and twelve likes", "eight emails before breakfast"). Fix: round or qualify ("dozens", "a few hundred").
+- Flag every verbatim quote from a conversation years old, unless the narrator explicitly states it was written down. Fix: shift to reported speech or soften ("something like", "to the effect that").
+- Flag precise distances, dollar amounts, and calendar dates that serve the scene's specificity but exceed what memory can produce. Preserve precision only where the narrative earns it (a receipt, an email thread, a photograph, a scar).
+- For each flag, provide a quote, a suggested softening, and an estimate of whether the precision was load-bearing (the number matters) or decorative (the number is color).
+
+16. DIALOGUE-NATURALNESS SPOT CHECK
+Dialogue that parses correctly is not necessarily dialogue that sounds spoken. Copy edit level: flag every line that reads as prose-in-quotation-marks rather than speech.
+- Flag dialogue that is grammatically clean to the point of implausibility ("I think what I am trying to say is that…" from a casual conversation).
+- Flag dialogue with no fillers, hesitations, or self-corrections from any character — real speech contains "um", "uh", "I mean", "like", "you know", trailing sentences, sentence restarts.
+- Flag dialogue where every character speaks at the same literary register. A nurse, a kindergartener, a grandparent, and a CEO should not all use the same vocabulary and cadence.
+- Flag dialogue that ends on a thesis-perfect one-liner, especially from a supporting character. Real people rarely close conversations with aphorisms.
+- Flag attribution-absent dialogue in long scenes (the reader cannot tell who is speaking). Copy edit fix: add a minimal tag.
+- For each flag, quote the dialogue, note which naturalness failure applies, and suggest a minimally invasive roughening.
+
+17. FORMULAIC PHRASING SCAN
+Even within a clean copy, small repeating phrases accumulate into an AI-flavored residue. These are below the line-editor's radar but a copy-editor should catch them because they appear in groups of three or more per chapter.
+- Grep for formulaic connective phrases: "the truth is", "in a way", "the thing is", "at some point", "to be clear", "more than anything", "what i've come to realize", "the funny thing". Count per chapter. Flag any phrase appearing 3+ times in one chapter, or 10+ across the book.
+- Grep for formulaic openers to reflection paragraphs: "There's something about…", "I used to think…", "For a long time I believed…", "It wasn't until…". Flag if 4+ chapters open a reflection with the same stem.
+- Grep for formulaic closers: "And maybe that's enough.", "Sometimes that's the whole lesson.", "And that was that.". Flag if used more than twice in the book.
+- Grep for "It hit me that…", "It struck me that…", "I realized…" as epiphany-framing verbs. Flag if the narrator "realizes" things more than 6-7 times across the book.
+- For each flagged phrase, provide the count, the locations, and a proposed variation or cut for at least half the occurrences.
+
+18. OVER-POLISH SMELL CHECK
+A copyedit that is too clean is itself a tell. Preserve the authorial grain: stray sentence fragments, intentional colloquialisms, informal grammar the style guide permits. Do not silently upgrade the voice into publishing-house-standard prose.
+- Flag "corrections" that would flatten a sentence fragment used deliberately (e.g., "And that was it." — keep).
+- Flag "corrections" that would remove an intentional tic the author has flagged (e.g., "Anyway." as a paragraph closer — keep if the style guide permits).
+- Flag vocabulary upgrades introduced by prior editing passes — words the author would not use ("utilize" instead of "use", "individual" instead of "person", "commence" instead of "start"). Roll back to the simpler word.
+- Flag sentence reorderings that smoothed an intentionally abrupt transition. Preserve abruptness when it is clearly a voice choice (the style guide usually names these).
+- Flag headings that have been "upgraded" into full sentences when the author wrote them as fragments.
+- For each over-polish flag, provide the current text, the original author's text (if visible in version history), and a recommendation to roll back.
+
+OUTPUT FORMAT
+
+A. ERROR COUNT SUMMARY
+| Category | Errors Found |
+|----------|-------------|
+| Spelling | |
+| Grammar | |
+| Punctuation | |
+| Doubled/Missing words | |
+| Capitalization | |
+| Number formatting | |
+| Quotation formatting | |
+| Proper nouns | |
+| Style guide violations | |
+| TOTAL | |
+
+B. ERROR LIST
+For every error:
+- Chapter:
+- Paragraph/sentence (quote the text):
+- Error type:
+- Issue:
+- Fix:
+
+C. STYLE GUIDE VIOLATION SCAN
+- Total em dashes found:
+- Total semicolons found:
+- Banned words found (list each with location):
+- Banned phrases found (list each with location):
+
+D. POST-EXPORT FINAL TYPO SCAN
+After the print-ready PDF has been generated, perform one last eyeball pass on the exported file:
+- Read the first and last paragraph of every chapter in the PDF (not the source files).
+- Read the full front matter (title page, dedication, epigraph, TOC) for typos, missing words, or garbled text.
+- Read the full back matter (Appendices, Glossary, Discussion Guide, Acknowledgments, About the Author, Copyright) for the same.
+- Check that no text was truncated, duplicated, or corrupted during PDF generation.
+- Check that no markdown artifacts (# headings, ** bold markers, raw URLs) leaked into the rendered PDF.
+- Check that the email address in About the Author renders correctly and is not broken across lines.
+- This scan exists because small errors can be introduced during final layout/export that do not exist in the source files (encoding issues, merge-order bugs, font substitution, line-break corruption).
+- This is the last human gate before publication.
+
+E. FINAL VERDICT
+- Clean copy
+- Minor corrections needed
+- Significant copyedit needed
+- Needs full proofread pass

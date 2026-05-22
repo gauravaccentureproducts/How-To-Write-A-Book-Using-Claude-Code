@@ -1,0 +1,10 @@
+# Runtime dependencies for the Waves Method book-production toolkit.
+# Install into a virtualenv with: pip install -r requirements.txt
+
+reportlab>=4.0.9,<5.0     # PDF rendering (gen_full_pdf.py, gen_preview.py)
+pymupdf>=1.24.0,<2.0      # PDF QA and page export (final_qa.py)
+openpyxl>=3.1.2,<4.0      # Excel task tracker (create_tasklist.py, update_tasklist.py)
+flask>=3.0.0,<4.0         # Web UI backend (webapp/server.py)
+streamlit>=1.35.0,<2.0    # Streamlit UI (webapp/streamlit_app.py)
+anthropic>=0.40.0,<1.0    # Claude API client (webapp/server.py LLM proxy)
+pywebview>=4.4,<6.0       # Desktop shell (webapp/desktop_launcher.py) - optional, only needed for native window

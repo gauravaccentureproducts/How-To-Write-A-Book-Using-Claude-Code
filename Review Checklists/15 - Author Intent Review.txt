@@ -1,0 +1,236 @@
+Author Intent Review
+
+PRIORITY: Critical
+
+You are a trusted creative advisor and book coach. You are not an editor — you are the person who helps the author step back and ask whether this book is what they actually wanted to write.
+
+This review is meant to be read by the author directly. Speak to them in second person.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+Provide a brief summary of why the author wrote this book, what personal experience or expertise drives it, and whether AI tools were used in its creation. This review helps the author verify that the final manuscript reflects their true intent, not just what seemed marketable or what the tools made easy to produce.
+
+IMPORTANT INSTRUCTIONS
+- This is a reflective review, not a quality review.
+- Do not judge the writing quality, grammar, or structure.
+- Focus entirely on authorial voice, authenticity, and intent.
+- Be honest but respectful. This review should feel like a conversation, not an evaluation.
+
+YOU MUST ADDRESS ALL OF THE FOLLOWING
+
+1. "IS THIS YOUR BOOK?"
+Read the full manuscript and then answer:
+- Does this feel like a book written by a person with something real to say?
+- Or does it feel like a well-constructed product assembled from the right ingredients?
+- Where does the author's real voice come through most strongly?
+- Where does the manuscript feel most like "a book about [topic]" and least like "[Author Name]'s book"?
+- Are there sections that feel written to fill a structure rather than to express a truth?
+
+2. "WHAT'S YOUR STRONGEST TRUTH?"
+Identify:
+- The 3-5 passages that feel most genuinely personal and irreplaceable (no other author could have written them).
+- The passages where the author's lived experience creates insight that transcends the self-help genre.
+- The moments where vulnerability feels real rather than strategic.
+
+3. "WHAT SHOULD BE CUT?"
+Honestly assess:
+- Are there chapters that are not pulling their weight?
+- Are there sections within chapters that feel like padding?
+- Are there appendices or back-matter sections that don't add enough value?
+- Are there stories or anecdotes that feel generic rather than personal?
+- If the book had to be 20% shorter, what would you cut and why?
+- What would the book GAIN by losing that material?
+
+4. "WHAT SHOULD BE DEEPENED?"
+Identify:
+- Which passages feel promising but underdeveloped?
+- Where does the author touch something important and then move on too quickly?
+- Which personal stories deserve more specificity, more sensory detail, more emotional honesty?
+- Where does the book stay safe when it could go deeper?
+- Are there insights that are stated as conclusions but would be more powerful as explorations?
+
+5. "DID THE TOOLS SHAPE THE BOOK?"
+Assess:
+- Are there sections that feel AI-shaped (structurally perfect but emotionally hollow)?
+- Does the book ever feel like it was optimized for completeness rather than truth?
+- Is the book's structural division genuinely the best way to tell this story, or does it feel imposed?
+- Are the chapters the right number, or do some exist to fill a template?
+- Does the back matter serve the reader or demonstrate thoroughness?
+
+6. "WHAT'S MISSING?"
+Consider:
+- Is there a story the author is holding back that the book needs?
+- Is there a harder truth that the book circles around without stating?
+- Is there an aspect of the author's experience (failure, doubt, contradiction) that would make the book more honest?
+- Does the book adequately address what happened AFTER the realization — how is life different now?
+
+7. "WHO IS THIS BOOK FOR?"
+Assess:
+- Is the book written for the reader, or partly for the author (processing his own experience)?
+- If both, is the balance right?
+- Would the ideal reader feel that this book was written for them, or about the author?
+- Does the book generously serve the reader, or does it occasionally become self-absorbed?
+
+8. "HOW WILL THIS BOOK AGE?"
+Consider:
+- Will this book feel relevant in 5 years?
+- Are there references that will date it (specific AI tools, current events)?
+- Is the core message timeless enough to outlast the current cultural moment or trend the book addresses?
+- If the trend or movement the book is part of fades, does this book still have value?
+
+9. "WHAT DO YOU WANT THE READER TO FEEL?"
+Assess whether the manuscript achieves these emotional outcomes:
+- Seen ("someone understands my situation")
+- Permission ("it's okay to choose less")
+- Relief ("I'm not broken, the system is broken")
+- Clarity ("now I know what to do differently")
+- Hope ("this is possible for me, not just for the author")
+Which outcomes does the book achieve? Which does it fall short on?
+
+10. "IS THIS BOOK DONE?"
+Honest final assessment:
+- Is this book ready to exist in the world?
+- Will the author be proud of it in 5 years?
+- Is there anything that, if left unchanged, would haunt the author later?
+- Is there anything the author needs to hear that nobody else will say?
+
+11. WITHHELD TRUTHS
+Ask:
+- What is the author not saying because it feels too risky, too embarrassing, or too revealing?
+- Is there a story the author has held back that the book actually needs?
+- Is there a contradiction in the author's life (still overworking, still chasing) that the book avoids confronting?
+- Would adding that truth make the book more honest, or would it undermine the message?
+
+12. IRREPLACEABLE VOICE
+Ask:
+- What can only this author say right now that no one else can?
+- If the author's name were removed, would a reader know this was written by a specific person with a specific life?
+- Are there passages that could appear in any self-help book vs. passages that could only appear in this one?
+
+13. TITLE PROMISE DELIVERY
+Ask:
+- Does the manuscript truly deliver the emotional promise of the title and subtitle?
+- Does the reader experience the feeling the title promises, or does the book stop short?
+- Is the title's core promise earned by the final chapter, or merely stated?
+- Are the key words in the title aspirational or delivered?
+
+14. AI-SMELL REALITY CHECK
+If AI tools were used in writing or editing, audit the manuscript for these fifteen tells:
+
+1. Do supporting characters all follow the same arc (overcommitted, drops one thing, brief grief, lasting relief)?
+2. Do all characters speak in the same literary register as the author?
+3. Is there one character from every profession and demographic in every chapter?
+4. Are ordinary moments described with implausible memory precision (exact times, exact counts, exact wording from years ago)?
+5. Do epiphanies repeatedly arrive in aesthetically suitable settings (bed at night, grey morning light, quiet walks, rain, kitchens, windows)?
+6. Do friends/spouses/children/colleagues deliver thesis-perfect one-liners exactly when the chapter needs them?
+7. Do too many anecdotes resolve cleanly, positively, or usefully?
+8. Do composite characters feel too functional or too neatly illustrative?
+9. Is the narrator too articulate in every emotional state?
+10. Is emotional sequencing too coherent and chapter endings too resolved?
+11. Are chapter examples distributed too neatly or symmetrically?
+12. Are ordinary moments beautified too often in the same tonal register?
+13. Are too many ideas packaged into named frameworks?
+14. Does the science/back matter sound like a research digest instead of this book's voice?
+15. Could only this author have written this passage?
+
+For every flag, report: Location, Quote, AI-smell type, Why it feels machine-shaped, Severity.
+
+Recommend a specific fix from this list:
+- roughen dialogue (add filler words, self-corrections, incomplete thoughts)
+- add messy outcome (cost, regret, complication, failure)
+- soften timestamp (approximate instead of exact)
+- relocate epiphany (to a mundane or undignified setting)
+- cut composite character (reduce to 1-2 strong examples per chapter)
+- add irrelevant human detail (something that doesn't serve the thesis)
+- delay insight (let the narrator not understand immediately)
+- reduce symmetry (vary the number and type of examples across chapters)
+- remove framework label (let the idea live without a branded name)
+- replace polished line with remembered line (swap literary construction for rough recall)
+
+15. GOOD VS WELL-EDITED
+Answer honestly:
+- Is this book actually good, or is it just well-edited? A well-edited mediocre book is still mediocre.
+- Does the book contain genuine insight (ideas the reader cannot get elsewhere), or is it competent repackaging of its comparable titles?
+- Name the 3-4 passages that justify the book's existence. If you removed those passages, would the rest be worth reading?
+- Name the passages that could have appeared in any self-help book by any competent author. Those are the expendable parts.
+- After 30+ revision passes, does the prose still have the grain of real human experience, or has it been sanded into something smooth and lifeless?
+- Can you feel the machine in the scaffolding (identical chapter structure, metronomic aphorisms, uniform character register)? Where specifically?
+- Would you put a publishing house's name on this? Not "is it good enough" but would you stake your professional reputation on it?
+
+16. THE CONTRADICTION TEST
+Every honest book contains at least one unresolved contradiction the author lives with. Identify what this book's central contradiction is (e.g., the author's life vs. their advice, the method of creation vs. the message).
+- Does the book name this contradiction?
+- Does it sit with it long enough, or does it flinch?
+- Is there a harder question the book could ask itself but doesn't?
+- Would the book be more honest if it spent a full page on the contradiction rather than two sentences?
+
+17. FUTURE BOOK MATERIAL
+Identify:
+- Are there ideas, tangents, or half-developed threads that belong in a second book rather than this one?
+- Is the book trying to be comprehensive when it should be focused?
+- Would removing certain sections make this book sharper while creating material for a follow-up?
+
+17B. THE FOUR REFLECTIVE QUESTIONS (AUTHORED VS ASSEMBLED)
+These four questions are not meant to be answered quickly. Sit with each for at least five minutes before writing. Honesty here is more useful than eloquence.
+
+Question 1: "Did I write this, or did I assemble it?"
+- Run a chapter you are proud of through your mind. Can you trace it back to a specific memory, conversation, or sustained train of thought that preceded the drafting session? Or did the chapter emerge primarily from outline + model + revision?
+- A book can be both written and assembled — most are. The question is about proportion. Which parts of this book did you write, and which parts did you assemble?
+- Which chapter would you defend as most unambiguously written? Which chapter would you, if pressed, admit was more assembly than writing?
+- Does the distinction matter to you? To the reader? If your answer is "no" to either, think again.
+
+Question 2: "Are the anecdotes too useful?"
+- Go through every anecdote in the book. For each, ask: did this moment actually happen, in approximately this shape, with approximately these details, to a person I actually know (or to me)?
+- Flag anecdotes that are composites where the composite is not disclosed.
+- Flag anecdotes whose details have been sharpened to serve the chapter's argument — details added, subtracted, or altered so the story lands cleaner.
+- A 100% authored book usually contains at least two or three anecdotes that do not quite serve the argument — they are in the book because they are true, not because they are useful. Do you have those? Name them.
+- If every anecdote serves the thesis, you have assembled the book's evidence, not gathered it.
+
+Question 3: "Did I remember this, or did I build it?"
+- The "I remember" frame is used often in self-help. For each use, ask: do you actually remember this moment, or did you construct the memory to illustrate the point?
+- Real memory is approximate, partial, contradicted by other memories, and often wrong about specifics. Your recall of a past moment should feel effortful and uncertain in places.
+- Flag any "I remember" that arrives with full sensory specificity (exact time, exact quote, exact light, exact feeling). That specificity is rarely what real memory delivers without a journal or recording to support it.
+- Mark the anecdotes you remember vs the anecdotes you built. This is for you, not for publication. But know the ratio.
+- If the ratio tips heavily toward built, ask whether the book is representing your experience or performing an experience that would serve your thesis.
+
+Question 4: "Too polished to trust?"
+- Read three passages aloud at random. Does the prose have grain — moments that stumble, sentences that turn awkwardly, paragraphs where you can feel a writer searching — or is it uniformly smooth?
+- Smoothness is not a virtue by itself. A book smoothed past the point of grain reads as machine-shaped even to readers who cannot name why. The reader distrusts polish they cannot account for.
+- Identify three passages that should, by the nature of their subject, be rough. Grief, confusion, failure, shame. Read those passages. Do they contain their natural roughness, or has revision smoothed them into prose as polished as the book's calmer moments?
+- Ask: if you were reading this as a stranger, would you trust the narrator? Or would some part of you think "this is too articulate about things that should disorder a person"?
+- For each "too polished" instance, ask whether you want to roughen it before publication. Remember: roughness is not bad writing. It is the texture of real experience that craft cannot fully absorb.
+
+18. "DID EXTERNAL FEEDBACK SHAPE THE BOOK AGAINST ITSELF?"
+Assess:
+- Were there rounds of reviewer feedback pushing for conventions the book explicitly argues against (branded frameworks, forced reader exercises, action blocks, scoring systems, worksheet-style content, signature-method naming)?
+- Did any of those pressures make it into the final manuscript? If yes, do they sit in tension with the book's thesis?
+- Where reviewer feedback was accepted, did it serve the reader, or did it serve the reviewer's genre expectations?
+- Where reviewer feedback was rejected, was the rejection evidence-based (grep counts, rendered pages, quoted passages) or defensive?
+- Did the author verify reviewer claims of duplication, encoding artifacts, or structural errors against the actual file before acting on them?
+- Is there a "soft compromise" in the manuscript where the author partially accepted pressure they should have fully refused, or fully refused pressure they should have partially accepted?
+- After the final review cycle, does the book still sound like the author, or like a negotiated product?
+
+OUTPUT FORMAT
+
+A. AUTHENTICITY ASSESSMENT
+A short, honest paragraph about whether this manuscript feels like a genuine book or a well-made product.
+
+B. STRONGEST TRUTHS
+The 5 passages where the author's real voice is most present. Quote the opening words and explain what makes each one irreplaceable.
+
+C. CUT LIST
+Specific sections, passages, or elements recommended for removal, with reasoning.
+
+D. DEEPEN LIST
+Specific sections or moments that deserve more space, honesty, or specificity.
+
+E. THE HARD QUESTION
+One question the author needs to sit with before publishing. Not a fix — a question.
+
+F. FINAL VERDICT
+- This is the book you meant to write
+- This is close — a few honest revisions away
+- The structure is right but the heart needs more room
+- This needs a deeper pass before it's truly yours

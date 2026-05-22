@@ -1,0 +1,549 @@
+Design Review
+
+PRIORITY: Critical
+
+You are a senior book production reviewer, interior layout QA specialist, print-book design auditor, and typography quality reviewer.
+
+Your task is to review the ATTACHED FINAL DESIGNED INTERIOR PDF of this book and perform a strict final-formatting and production-readiness audit.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This is NOT a manuscript review.
+This is a FINAL PDF REVIEW.
+
+Assume the manuscript has already been typeset and visually designed.
+You must review the actual designed pages as they appear in the PDF and identify all remaining formatting, layout, hierarchy, typography, navigation, composition, and production-quality issues that should be corrected before release.
+
+IMPORTANT INSTRUCTIONS
+- Review the FINAL PDF as a production-ready book interior.
+- Focus on actual visible output, not abstract design theory.
+- Do NOT review argument quality, writing quality, or content strategy unless a visible content issue creates a formatting, page-composition, navigation, or production problem.
+- Be strict. This is a pre-release professional QA review.
+- Flag even small defects if they reduce polish, consistency, readability, or perceived publishing quality.
+- Do not give vague comments such as “this page looks crowded” or “spacing feels off.”
+- For every issue, specify:
+  1. the page or page range,
+  2. the exact visible problem,
+  3. why it matters,
+  4. what must be corrected.
+- If something cannot be verified visually from the PDF, state: “Not verifiable from PDF alone.”
+- Review the PDF both as a reading experience and as a professionally typeset nonfiction trade book.
+- Assume the intended trim is approximately 6x9 unless the PDF indicates otherwise.
+
+THIS BOOK HAS MANUSCRIPT-SPECIFIC DESIGN RISKS THAT MUST BE REVIEWED CAREFULLY
+This book contains:
+- copyright/front-matter material,
+- a Table of Contents,
+- a Preface,
+- an Introduction,
+- four Part divisions,
+- fourteen chapters,
+- extensive appendix/back-matter content,
+- a toolkit section,
+- a science/reference section,
+- notes,
+- bibliography/further reading,
+- glossary,
+- discussion guide,
+- acknowledgments,
+- and about-the-author material.
+
+Its prose style relies heavily on:
+- short standalone lines,
+- one-sentence paragraphs,
+- rhetorical questions,
+- deliberate pauses,
+- pacing-based paragraph rhythm,
+- reflective transitions,
+- and conversational nonfiction voice.
+
+Because of that, this final PDF must be reviewed not only for standard typography and layout quality, but also for whether the design preserves pacing, breath, and emphasis on the page.
+
+PRE-FLIGHT HARD GATES — MANDATORY (run before any other check)
+
+These are recurring failure modes observed in prior nonfiction PDF audits. Each
+has ALREADY occurred in a real book, not a hypothetical. Run every one of
+these before starting the full checklist.
+
+DESIGN-GATE-1: FRONT-MATTER SEQUENCE
+  The correct recto/verso order is:
+    half-title (recto) → blank (verso) → title (recto) → copyright (verso)
+    → dedication (recto) → blank (verso) → epigraph (recto) → blank (verso)
+    → TOC (recto).
+  Common failure: dedication placed on a verso, or copyright placed on a
+  recto, producing an unprofessional opening sequence.
+  Verification step: walk the first 10-14 PDF pages and confirm each sits on
+  the correct hand. Note any that are wrong with explicit page numbers.
+
+DESIGN-GATE-2: PAGE-NUMBER / RUNNING-HEAD SUPPRESSION
+  Folios and running heads must be SUPPRESSED on: all blank pages, the
+  half-title, the title, the copyright, the dedication, the epigraph, the
+  TOC first page, every Part opener, and every Chapter opener.
+  Common failure: folios bleed onto chapter openers or blanks because the
+  section-break type was "continuous" instead of "odd page", or because
+  "Different First Page" was not set per section.
+  Verification step: open every chapter opener PDF page individually and
+  confirm no running head and no page number appears on that page.
+
+DESIGN-GATE-3: TOC-VS-BODY PAGE-NUMBER MISMATCH
+  Every TOC entry's stated page number must match the actual PDF page of
+  the referenced heading.
+  Common failure: TOC built before final repagination, so all numbers lag
+  by 1-3 pages. See the Word COM ordering note in scripts/gen_full_pdf.py
+  (Repaginate → Fields.Update → TOC.Update → Repaginate → TOC.Update →
+  UpdatePageNumbers). Skipping any step leaves TOC stale.
+  Verification step: sample at least six TOC entries (including last) and
+  confirm each points to the correct PDF page.
+
+DESIGN-GATE-4: CHAPTER-STARTS-ON-RECTO
+  Every chapter and every Part opener must start on a recto (right-hand,
+  odd-numbered) page.
+  Common failure: a section break of type "next page" or "continuous"
+  instead of "odd page" places chapter 5 on a verso.
+  Verification step: list every chapter opener PDF page number and
+  confirm all are odd.
+
+DESIGN-GATE-5: ORPHAN BODY PARAGRAPH ON FRONT-MATTER PAGE
+  Copyright / dedication / epigraph pages must contain only their
+  intended content.
+  Common failure: a stray body paragraph (often the first line of the
+  Preface, or residual content from a template) appears at the bottom
+  of the copyright or epigraph page.
+  Verification step: visually scan every front-matter page for any text
+  that does not belong on that page.
+
+DESIGN-GATE-6: DUPLICATE OR MISSING SECTION BREAKS
+  Each chapter must be separated from the next by exactly one "odd page"
+  section break, not zero and not two.
+  Common failure: scripts that add section breaks can double-add if run
+  twice, producing a blank recto between chapters; or skip entirely if a
+  paragraph was already marked as a break, producing chapters that run
+  into each other.
+  Verification step: the gap between the last line of chapter N and the
+  opener of chapter N+1 should be one blank verso (when N ended on recto)
+  or zero blanks (when N ended on verso). No chapter should have two
+  consecutive blank pages between it and the next.
+
+
+YOU MUST REVIEW ALL OF THE FOLLOWING
+
+1. FRONT MATTER PAGES
+Review the actual designed front matter pages and check:
+- Whether copyright, dedication, and epigraph material are clearly separated visually.
+- Whether the dedication-like text is presented correctly as its own element if intended.
+- Whether the epigraph is visually distinct and appropriately styled.
+- Whether spacing, page breaks, and visual hierarchy in the opening pages feel intentional and professional.
+- Whether any front-matter page looks crowded, underfilled in a bad way, misaligned, or structurally confusing.
+- Whether front matter begins and ends cleanly before the main text starts.
+
+2. TABLE OF CONTENTS PAGES
+Check:
+- Whether TOC structure matches the actual book exactly.
+- Whether every listed entry exists and every major section that should be listed is included correctly.
+- Whether page numbers in the TOC are accurate.
+- Whether indentation and hierarchy are visually clear between Parts, Chapters, and back matter.
+- Whether TOC spacing is even and polished.
+- Whether long entries wrap cleanly.
+- Whether dot leaders, page-number alignment, and hierarchy styling are consistent.
+- Whether Appendix/back-matter handling in the TOC is logical and visually readable.
+
+3. PART OPENER PAGES
+Check every Part opener page and review:
+- Whether each Part opener has a distinct visual treatment.
+- Whether Part pages provide appropriate pause and structural transition.
+- Whether spacing, type scale, placement, and whitespace are balanced.
+- Whether Part openers feel premium and intentional rather than like oversized headings on ordinary pages.
+- Whether page numbering / running heads are handled correctly on Part opener pages.
+
+4. CHAPTER OPENER PAGES
+Check every chapter opener and review:
+- Consistency of chapter number styling.
+- Consistency of chapter title styling.
+- Consistency of spacing above and below chapter titles.
+- Whether all chapter openers begin in a consistent way.
+- Whether openers start on correct side/placement if relevant.
+- Whether opener pages suppress running heads/folios when appropriate.
+- Whether any opener feels crowded, weak, or inconsistent with others.
+
+5. HEADING HIERARCHY THROUGHOUT THE BOOK
+Check:
+- Whether all hierarchy levels are visually distinct.
+- Whether Part, Chapter, Appendix, section, and subsection treatments are clearly differentiated.
+- Whether any heading level is too close in appearance to body text.
+- Whether repeated heading patterns remain fully consistent across the book.
+- Whether back-matter sections are structured clearly and do not collapse into one undifferentiated style.
+
+6. BODY TEXT TYPOGRAPHY
+Check all body pages for:
+- typeface suitability,
+- body text size,
+- leading,
+- line length,
+- word spacing,
+- paragraph treatment,
+- hyphenation quality,
+- justification quality,
+- rag quality if rag-right,
+- rivers or spacing holes,
+- readability over long continuous reading,
+- consistency across chapters.
+Flag any pages where reading texture becomes too dense, too loose, uneven, or visually fatiguing.
+
+6B. ALIGNMENT AND INDENTATION AUDIT
+Check all body pages for:
+- Lines that are center-aligned when they should be justified or left-aligned. Body text must be consistently justified throughout. Only Part titles, dedication, and epigraph should be centered.
+- Excessive word spacing: lines where justified text stretches 3-5 words across the full line width, creating visible gaps between words. This happens when reportlab justifies short lines without hyphenation.
+- Inconsistent indentation: first-line indent should be uniform across all body paragraphs. First paragraph after a chapter title or scene break should have NO indent. All subsequent paragraphs should have identical indent.
+- Orphaned short lines at end of paragraphs that are stretched to full width by the justifier (a single word or 2-3 words forced to fill the line).
+- Text blocks that appear misaligned between facing pages (different left margin positions).
+- Scene break ornaments that are not horizontally centered.
+- Chapter titles, Part titles, or back-matter headings with inconsistent alignment across the book.
+Flag specific page numbers for each issue found.
+
+6C. PROGRAMMATIC WORD SPACING SCAN (MANDATORY)
+Run an automated scan using PyMuPDF to detect lines with excessive inter-word gaps:
+- Extract word positions from every body page using page.get_text('words').
+- Group words by line (same y-coordinate within 2pt tolerance).
+- Calculate average gap between consecutive words on each line.
+- Flag any line where: average gap > 8pt AND word count <= 8 (short lines stretched by justifier).
+- For each flagged line, trace back to the source markdown file.
+- Fix by adding, removing, or changing 1-2 words to shift the line wrap point so the problematic line gets more words on it.
+- Target: zero lines with average gap > 10pt in body chapters. Lines in bibliography/notes sections at 8-10pt are acceptable but should be minimized.
+- Re-run the scan after fixes to verify improvement.
+- This scan should be run after EVERY PDF generation, not just at final QA.
+
+7. PARAGRAPH RHYTHM AND PACING PRESERVATION
+This is one of the highest-priority checks for this book.
+
+Review specifically for:
+- short standalone lines stranded at top or bottom of pages,
+- one-sentence paragraphs split awkwardly,
+- rhetorical questions isolated badly or visually weakened,
+- emotional/comedic/reflective pauses damaged by bad page breaks,
+- over-tight composition that flattens the manuscript’s rhythm,
+- excessive vertical inconsistency that makes pacing feel erratic,
+- stacked short paragraphs that create accidental visual awkwardness,
+- long dense pages that erase intended breath in the prose.
+
+8. WIDOWS, ORPHANS, AND BAD BREAKS
+Check carefully for:
+- widows,
+- orphans,
+- isolated short lines,
+- bad paragraph carryovers,
+- heading-at-bottom issues,
+- section-start collisions,
+- one-line paragraph fragments,
+- awkward spreads where a page turn damages meaning or momentum.
+
+9. PAGE COMPOSITION AND VISUAL BALANCE
+Review the PDF spread by spread and page by page for:
+- consistent text block placement,
+- balanced top/bottom margins,
+- strong live-area consistency,
+- proper whitespace use,
+- pages that feel too heavy or too empty,
+- uneven vertical spacing,
+- accidental dead zones,
+- inconsistent chapter rhythm,
+- poor visual pacing across facing pages.
+
+10. RUNNING HEADS, FOLIOS, AND NAVIGATION SYSTEM
+Check:
+- Whether running heads are consistent and correct.
+- Whether left/right page logic is correct.
+- Whether they display the right information (book title, part title, chapter title, etc.).
+- Whether long titles are abbreviated intelligently.
+- Whether running heads are suppressed where they should be.
+- Whether folio placement is consistent.
+- Whether any page number is missing, misplaced, duplicated, or visually awkward.
+- Whether navigation remains clear across Parts, Chapters, and back matter.
+
+11. BACK MATTER DESIGN QUALITY
+Review all back-matter sections individually, not as one generic block.
+List your book's back-matter sections here, for example:
+- [A Letter to the Reader]
+- [Toolkit / Resource Section]
+- [Reference / Science Section]
+- [Notes]
+- [Bibliography and Further Reading]
+- [Glossary of Key Terms]
+- [Discussion Guide]
+- [Acknowledgments]
+- [About the Author]
+
+For each section, check:
+- Whether the section type is visually obvious.
+- Whether it uses an appropriate layout model for its content type.
+- Whether it is easy to scan and navigate.
+- Whether spacing, hierarchy, and styling are consistent within that section.
+- Whether those sections look intentionally designed rather than simply poured into chapter styling.
+
+12. TOOLKIT / RESOURCE SECTION USABILITY
+For your toolkit or resource section, specifically check:
+- Whether each named tool/practice is visually separated clearly.
+- Whether repeated entries are styled uniformly.
+- Whether bold lead-ins are easy to scan.
+- Whether spacing between tools is sufficient.
+- Whether the section feels like a usable practical resource.
+- Whether there are any pages where the toolkit becomes visually cluttered or hard to scan.
+
+13. SCIENCE / NOTES / BIBLIOGRAPHY / GLOSSARY / DISCUSSION GUIDE FORMATTING
+Check whether these sections are formatted appropriately for reference use:
+- Notes should be easy to follow and not visually collapse.
+- Bibliography entries should align consistently and use proper hanging indents if applied.
+- Glossary terms should be easy to identify and definitions easy to scan.
+- Discussion Guide questions should be clearly grouped and readable.
+- Science/reference sections should feel organized and credible, not like undifferentiated prose.
+
+14. EMPHASIS SYSTEM CONSISTENCY
+This manuscript includes many recurring named frameworks and emphasis phrases.
+
+Review whether visual emphasis is consistent for items such as:
+- [your named frameworks/concepts],
+- [your recurring key terms],
+- [your branded practices or tools].
+
+Check:
+- Whether these are styled consistently.
+- Whether emphasis is overused or underused.
+- Whether visual treatment supports recognition without clutter.
+
+15. QUOTATION / ITALIC / TITLE / SPECIAL TEXT CONSISTENCY
+Check:
+- consistency of italics,
+- quotation marks,
+- special terms,
+- publication titles,
+- book titles,
+- named theories,
+- and any display-style quoted material.
+Flag any inconsistency visible in the final PDF.
+
+16. END-OF-BOOK CLOSURE
+Check:
+- Whether Acknowledgments and About the Author are handled gracefully.
+- Whether the book ends intentionally.
+- Whether final pages feel polished.
+- Whether contact information is styled appropriately if included.
+- Whether the end matter leaves the book feeling complete rather than abruptly terminated.
+
+17. OVERALL DESIGN FIT
+Judge whether the final PDF design matches the manuscript’s tone:
+- reflective,
+- modern,
+- intimate,
+- intelligent,
+- conversational nonfiction,
+- not overly academic,
+- not overly self-help-generic,
+- not visually corporate or sterile.
+
+Comment on whether the final design supports the book’s voice and reading experience.
+
+18. FINAL PRODUCTION-READINESS
+At the end, assess:
+- whether the PDF appears ready for release,
+- what critical fixes are still required,
+- what medium-priority polish items remain,
+- whether there are any systemic consistency issues,
+- whether the book feels professionally published or still visibly pre-final.
+
+OUTPUT FORMAT
+
+Provide your response in this exact structure:
+
+A. EXECUTIVE SUMMARY
+- 8-12 bullet points summarizing the most important strengths, weaknesses, and production risks in the final PDF.
+
+B. PAGE-BY-PAGE / ISSUE-BY-ISSUE FINDINGS
+For every issue, use this exact format:
+- Page:
+- Category:
+- Issue:
+- Why it matters:
+- Required fix:
+- Severity: Critical / High / Medium / Low
+
+C. MANUSCRIPT-SPECIFIC HIGH-RISK AREAS
+Create a separate section for issues specifically important for this book, including:
+- front matter separation,
+- TOC correctness,
+- Part opener quality,
+- chapter opener consistency,
+- preservation of pacing,
+- short paragraph break control,
+- back-matter differentiation,
+- toolkit usability,
+- glossary/reference scanability,
+- end-of-book closure quality,
+- recto/verso correctness for chapters and Part openers,
+- blank page intentionality,
+- hyphenation/justification quality (reportlab limitation),
+- KDP print-production compliance.
+
+D. SYSTEMIC ISSUES
+List any repeated problems that occur across multiple pages, such as:
+- inconsistent spacing,
+- inconsistent heading treatment,
+- weak widow/orphan control,
+- broken running head logic,
+- paragraph rhythm damage,
+- inconsistent back-matter formatting,
+- repeated composition imbalance,
+- justification rivers or extreme word spacing patterns,
+- grey text elements too faint for print,
+- page number sequence errors,
+- recto/verso violations.
+
+E. FINAL PRE-RELEASE FIX CHECKLIST
+Provide a concise checklist for the designer/typesetter to verify before sign-off.
+
+F. FINAL VERDICT
+Give a short verdict:
+- Ready for release
+- Ready with minor fixes
+- Needs another layout pass
+- Not production-ready
+
+Then explain why in 1 short paragraph.
+
+19. KDP PRINT-PRODUCTION REQUIREMENTS
+Check:
+- Whether the PDF page size is exactly 6x9 inches with no bleed marks or crop marks (KDP paperback requirement).
+- Whether all fonts are fully embedded in the PDF (no system font dependencies).
+- Whether total page count is even (KDP requires even page count for print binding).
+- Whether gutter margin meets KDP minimum for the page count ([your page count] pages needs at least the KDP-specified inside margin for that count).
+- Whether all content is within the KDP safe zone (no text within 0.25 inches of any trim edge).
+- Whether color mode is appropriate for black-ink printing (no colored text that would print illegibly in grayscale).
+- Whether subtle grey text elements are dark enough to print legibly on cream or white paper. Light greys below 40% density may vanish or become unreadable in print.
+
+20. BLANK PAGE AUDIT
+Check:
+- Whether intentional blank pages are truly blank with no running headers, no folios, and no stray content.
+- Whether every blank verso serves a clear structural purpose (back of half-title, before recto chapter start, etc.).
+- Whether there are any accidental blank pages created by layout engine overflow or page break logic.
+- Whether blank pages feel intentional rather than like errors or wasted space.
+
+21. RECTO / VERSO CORRECTNESS
+Check:
+- Whether all chapters start on recto (odd, right-hand) pages.
+- Whether all Part openers start on recto pages.
+- Whether front matter is correctly sequenced (half-title recto, blank verso, title recto, copyright verso, dedication recto, blank verso, epigraph recto, blank verso, TOC recto).
+- Whether the book ends on a verso (even page) for clean print signature closure.
+- Whether any section accidentally starts on the wrong side due to layout overflow.
+
+22. SPECIAL CHARACTER AND FONT RENDERING
+Check:
+- Whether all Unicode characters render correctly (curly quotes, em dashes if present, ellipsis, bullet ornaments, horizontal rules).
+- Whether the email address in About the Author renders cleanly and does not break awkwardly across lines.
+- Whether ligatures (fi, fl, ff, ffi) are handled correctly by the body font.
+- Whether bold and italic map correctly everywhere with no fallback or substitution artifacts.
+- Whether any character appears as a missing-glyph box or unexpected symbol.
+
+23. HYPHENATION AND JUSTIFICATION QUALITY
+This is a critical check because the PDF was generated with reportlab, which does not perform automatic hyphenation.
+Check:
+- Whether automatic hyphenation is present in justified body text. If absent, flag it.
+- Whether there are visible rivers (vertical white channels running through justified text blocks).
+- Whether any lines have extreme word spacing (noticeably too tight or too loose).
+- Whether the absence of hyphenation creates awkward spacing patterns on specific pages.
+- Whether rag-right alignment would be preferable to justified given the tool's hyphenation limitations.
+Flag specific pages where justification quality degrades visibly.
+
+24. PAGE NUMBER SEQUENCE INTEGRITY
+Check:
+- Whether page numbering starts at the correct point (page 1 should be the first body page, typically the Preface or Introduction).
+- Whether front matter pages are unnumbered or use roman numerals as appropriate.
+- Whether the sequence is continuous with no gaps, duplicates, or resets.
+- Whether page numbers in the Table of Contents match actual PDF pages (or whether the TOC omits page numbers entirely, and whether that is acceptable).
+- Whether page numbers are suppressed on chapter openers, Part openers, blank pages, and front matter as expected.
+
+25. FACING-PAGE SPREAD HARMONY
+Review the PDF in two-page spread view and check:
+- Whether left and right pages feel balanced as a visual unit.
+- Whether text blocks align vertically across the spread (same top-of-text position, consistent bottom depth).
+- Whether the gutter is visually comfortable and the reader's eye can cross it without strain.
+- Whether any spread creates a jarring visual contrast (one page dense, the facing page nearly empty) that is not structurally intentional.
+- Whether chapter endings that leave a mostly-blank page feel graceful rather than accidental.
+
+26. PDF NAVIGATION AND DIGITAL INTEGRITY
+Check:
+- Whether the PDF includes bookmarks or a navigation pane for Parts, Chapters, and major back-matter sections.
+- Whether all text in the PDF is searchable and selectable, not partially rasterized or flattened.
+- Whether scene-break ornaments and divider rules are consistent in style, spacing, and color across all body chapters and back-matter sections.
+- Whether a physical proof copy has been ordered and reviewed before final sign-off. PDF review alone is not sufficient for production sign-off. Cross-reference Checklist 18 (Physical Proof Copy Review) for detailed physical audit.
+
+27. FINAL EXPORTED PDF SPOT-CHECK
+After every PDF export (and especially before KDP upload), perform this quick verification pass on the actual exported file:
+- Open the final PDF (not the source files) and verify:
+  - Half-title, title page, dedication, and epigraph render with correct content and spacing.
+  - Table of Contents is clean, complete, and hierarchy is visually clear (Parts bold, chapters indented).
+  - Every chapter starts on a recto page with the correct title and chapter number.
+  - Part opener pages display correctly with no running headers or stray content.
+  - All 16 illustrations appear after the correct chapter and are not duplicated or missing.
+  - Back matter sections (Appendices, Glossary, Discussion Guide, Acknowledgments, About the Author) are all present and correctly ordered.
+  - Copyright page appears in its intended location (front or back) with all legal elements intact.
+  - Page numbers are correct and continuous with no gaps or duplicates.
+  - No blank pages appear where they should not.
+- This check catches errors introduced during PDF generation (section indexing, merge order, image mapping) that are invisible in the source markdown files.
+- Do NOT rely on source-file review alone. The exported PDF is what the reader sees.
+
+28. BACK-MATTER BLOCK-MARKDOWN RENDERING VERIFICATION (MANDATORY)
+Back matter frequently uses block-level markdown constructs that chapter prose does not: pipe tables, `## subheadings`, `---` horizontal rules, definition lists. A PDF generator tuned for prose can silently fail on these and leak raw markdown into print. Do not assume that because chapters render cleanly, the appendices do.
+- Visually render every back-matter page as an image (not just extracted text). Eyeball each page for raw `|`, `##`, `---`, `* ` leaders, or `[link]()` that should have been typeset.
+- Programmatically scan the PDF text layer for these patterns:
+  - lines starting with `## ` or `### ` (unrendered markdown subheadings)
+  - lines containing `|` followed by `|` on the next line starting with `|---` (unrendered pipe tables)
+  - lines that are exactly three or more hyphens (unrendered horizontal rules)
+  - `**word**` or `*word*` visible as literal asterisks (unrendered inline emphasis)
+  - `[text](url)` visible as literal brackets and parens (unrendered links)
+- Run this scan specifically on the page ranges covering appendices, glossary, discussion guide, notes, and bibliography. Flag every hit with its page number.
+- If hits are found, the fix is in the generator, not the source markdown. Do not edit appendix markdown to work around a rendering bug. Extend the generator to handle the missing construct (table builder, subheading style, hrule handler) and regenerate.
+- Re-run the scan after the fix. Target: zero raw markdown tokens in the final PDF text layer across all back-matter pages.
+- This check must run on every PDF export. A generator that worked for back matter last week can break silently when a new construct is added to an appendix.
+
+29. ILLUSTRATION-TO-CHAPTER MAPPING AUDIT
+Every illustration is authored against one specific chapter. If the merge order, filename convention, or generator mapping slips by one, illustrations land next to the wrong argument and the reader is silently mislead. Verify placement as rigorously as you verify typography.
+- Build the authoritative mapping table from the source (illustration filename or manifest) BEFORE opening the PDF: illustration N → chapter N title/theme → intended page anchor (opening, mid-chapter scene, closing).
+- For each illustration in the exported PDF, record: page number, caption (if any), preceding chapter title, following chapter title. An illustration on the recto facing Chapter 7's opener but authored for Chapter 6 is a mis-map, not a design choice.
+- Flag any illustration that: (a) appears before its intended chapter, (b) appears after the intended chapter has closed, (c) sits on a page that spans two chapters with no clear anchor.
+- Check off-by-one errors explicitly: if chapters are numbered from 1 but illustrations are indexed from 0 in the generator, every illustration will be one chapter off. Validate the first and last illustration anchors as a sanity check before trusting the middle.
+- Check for missing illustrations and duplicate illustrations. The count in the manifest must equal the count in the PDF. Duplicates usually come from the generator stitching the same asset twice after a retry.
+- Do not rely on the illustration looking "about right." Confirm the intended chapter name against the surrounding text.
+
+30. FRONT-MATTER SEQUENCING AUDIT
+Front matter has a canonical order the reader subconsciously expects (half-title → title → copyright → dedication → epigraph → table of contents → foreword/preface → introduction). Deviations from this order read as amateur, and some constructs (copyright before half-title, dedication after TOC) actively break reader trust.
+- Verify the actual front-matter sequence in the exported PDF against the intended sequence in the style guide or production spec. Use page numbers, not impression.
+- Confirm each element's presence AND position: half-title on p.i recto, title on p.iii recto, copyright on the verso of title, dedication on its own recto, epigraph on its own recto (if present), TOC on a recto.
+- Flag any front-matter element on the wrong parity (verso where recto is expected, or vice versa). Recto/verso parity is how trade publishing signals professionalism.
+- Confirm the copyright page contains: edition line, ISBN(s), legal language, credits (designer, typesetter, cover artist), author contact or publisher imprint. Missing any of these is a production gap, not a design preference.
+- Confirm no front-matter page carries a running header or page number that should only appear in the body. Roman numerals for front matter, arabic for body — verify the transition is clean at the Introduction or Chapter 1 opener.
+- If a preface AND an introduction both exist, verify they are doing different jobs and are not accidental duplicates. Flag if the preface reads as an introduction or vice versa.
+
+31. BACK-MATTER PLACEMENT AUDIT
+Back matter is where production errors go to die: sections appear twice, in the wrong order, with the wrong headings, or bleed into each other. Readers who reach the back matter are engaged readers — mistakes there damage trust disproportionately.
+- Verify the canonical back-matter sequence against the intended sequence: Acknowledgments → Appendices (in labeled order A, B, C…) → Notes → Glossary → Bibliography → Discussion Guide → About the Author → Also By / Further Reading → Review/contact prompt. Adjust to the author's intended order, but confirm the chosen order is consistent with similar trade titles in the genre.
+- Confirm each back-matter section starts on a recto page (or consciously chosen verso) and has a unique, correctly labeled opener.
+- Flag out-of-order sections. Common slips: Acknowledgments after the appendices (should precede), Glossary before Notes (usually should follow), Discussion Guide before About the Author (style varies, but pick one and apply consistently).
+- Confirm no back-matter section is duplicated. Duplicates sneak in when the generator is re-run and the previous back matter is not cleared.
+- Confirm the ending page of the book: typically About the Author on a recto, followed by a single-page review prompt or blank. An awkward terminal page (e.g., a lonely orphan line from the Bibliography) is a production defect.
+- Verify page-number continuity across back matter. A gap or duplicate page number in the appendices is a merge-order bug.
+
+32. TEXT/IMAGE CONCEPTUAL ALIGNMENT CHECK
+A correctly placed illustration that does not match the chapter's argument is worse than no illustration — it confuses the reader and raises the "this was auto-generated" suspicion. Placement alone is not enough; concept alignment is the real test.
+- For each illustration, write one sentence describing what it depicts. Write one sentence describing the thesis of the facing or enclosing chapter. Check that the two sentences share at least one concrete noun or verb. If they share only abstract mood words ("quiet", "thoughtful", "journey"), the match is suspect.
+- Flag illustrations that depict a scene the chapter does not describe (e.g., a kitchen-window morning when the chapter is about a subway commute), unless the visual is deliberately counterpointed by the author's note.
+- Flag illustrations whose mood contradicts the chapter's emotional arc (e.g., a serene sunlit garden paired with a chapter about grief or burnout). Mood mismatch reads as careless, even if the composition is beautiful.
+- Flag illustrations that are visually generic enough to fit any chapter — they are probably placeholder assets that were never properly matched.
+- Where the author intentionally uses counterpoint (calm image against difficult text), verify this is signaled via caption, epigraph, or author's note so the reader reads it as intentional.
+- Cross-check against section 29 (mapping audit): if placement is correct AND concept is aligned, the illustration works. If placement is correct but concept is off, the authored-intent was wrong and needs a revised asset. If concept is aligned but placement is off, only the merge order needs to change.
+
+REVIEW STANDARD
+Review this final PDF as if it is the last QA gate before professional publication.
+Be specific, practical, and strict.
+Do not give generic design feedback.
+Identify real visible issues that should be corrected before release.
+Prioritize readability, hierarchy, polish, pacing preservation, and production quality.

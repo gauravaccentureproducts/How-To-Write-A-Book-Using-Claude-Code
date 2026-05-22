@@ -1,0 +1,170 @@
+Ebook / Digital Format Review
+
+PRIORITY: Medium-High
+
+You are a digital publishing specialist and ebook QA reviewer.
+
+Your task is to assess whether the ATTACHED MANUSCRIPT will translate well to Kindle (MOBI/KPF), EPUB, and other digital reading formats.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This book is currently formatted as a print PDF ([your trim size], KDP paperback). The author may also publish a Kindle edition. This review assesses whether the content, structure, and formatting will work in reflowable digital formats where the reader controls font size, line spacing, and screen dimensions.
+
+IMPORTANT INSTRUCTIONS
+- Digital formats are fundamentally different from print: no fixed pages, no facing spreads, variable font sizes.
+- Focus on what will break, look wrong, or become unusable when the fixed layout is removed.
+- Be specific about what needs to change for digital.
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. STRUCTURAL NAVIGATION
+Check:
+- Does the manuscript have a clear heading hierarchy that will generate a working Kindle/EPUB table of contents?
+- Are Part titles, Chapter titles, Appendix titles, and back-matter sections clearly differentiated with heading levels (H1, H2, etc.)?
+- Will the digital TOC match the print TOC?
+- Can a reader navigate easily between chapters using the device's built-in navigation?
+
+2. CONTENT THAT DEPENDS ON PAGE LAYOUT
+Check:
+- Are there any passages where meaning depends on physical page position (e.g., "on the next page," "as you can see below")?
+- Are there any visual elements that rely on facing-page spreads?
+- Are there any design elements (decorative rules, ornamental breaks) that need digital equivalents?
+- Are chapter opener drop positions meaningful, or will they adapt gracefully to reflow?
+
+3. SHORT PARAGRAPHS AND PACING
+This book relies heavily on one-sentence paragraphs, standalone lines, and pacing-based rhythm.
+Check:
+- Will short standalone paragraphs still feel intentional in digital, or will they create excessive whitespace?
+- Will the visual rhythm survive when paragraph spacing is controlled by the reading device?
+- Are there passages where the pacing effect depends on exactly how text falls on a physical page?
+
+4. EMPHASIS AND FORMATTING
+Check:
+- Will bold and italic text survive conversion to digital format?
+- Are there any formatting tricks (specific fonts, font sizes, colored text) used in the print PDF that won't carry over to Kindle?
+- Are scene break ornaments (bullet dots, horizontal rules) represented in a way that will convert cleanly?
+- Is emphasis consistent enough that automated conversion won't create inconsistencies?
+
+5. BACK MATTER USABILITY
+Check:
+- Will the Toolkit (Appendix B) be scannable in a reflowable format?
+- Will the Glossary be easy to navigate without page numbers?
+- Will the Notes (Appendix D) maintain clear chapter-by-chapter organization?
+- Will the Bibliography be formatted consistently in digital?
+- Will the Discussion Guide be easy to read on a phone screen?
+
+6. HYPERLINKS AND CROSS-REFERENCES
+Check:
+- Should any cross-references between chapters become internal hyperlinks in the ebook?
+- Should the TOC entries be linked?
+- Should the email address in About the Author be a clickable mailto link?
+- Should any external references (websites, books) include hyperlinks?
+- Are there any URLs that should be included in digital but are omitted from print?
+
+7. IMAGE AND SPECIAL CHARACTER HANDLING
+Check:
+- Are there any images, diagrams, or non-text elements that need special handling?
+- Do all special characters (curly quotes, em dashes, bullet ornaments, horizontal rules) have Unicode equivalents that will render across all devices?
+- Are there any font-specific glyphs that might not render on all e-readers?
+
+8. METADATA AND DIGITAL-SPECIFIC ELEMENTS
+Check:
+- Is there a digital-appropriate description/blurb?
+- Should the ebook include a "Also by this author" page (even if this is the first book)?
+- Should the ebook include a "Leave a review" prompt at the end?
+- Should the ebook include a link to the author's website or social media?
+- Should the copyright page be modified for digital (remove print-specific language)?
+
+9. READING DEVICE COMPATIBILITY
+Check:
+- Will the book read well on Kindle Paperwhite (6" screen, limited formatting)?
+- Will it read well on Kindle app for phone (small screen, scrolling)?
+- Will it read well on Kindle for iPad (larger screen, more formatting support)?
+- Are there any elements that will only work on specific devices?
+
+10. CONVERSION RECOMMENDATIONS
+Provide:
+- A list of changes needed before converting the manuscript to Kindle/EPUB format.
+- Whether the print PDF can be converted directly or whether a separate source file (HTML, DOCX, or EPUB) should be created.
+- Whether KDP's automated conversion tools will handle this manuscript well or whether manual EPUB creation is recommended.
+
+11. ACCESSIBILITY
+Check:
+- Are headings semantically tagged (H1, H2, etc.) so screen readers can navigate the structure?
+- Is the reading order logical for assistive technology?
+- Are all hyperlinks labeled descriptively (not "click here")?
+- Is there alt text or description for any non-text elements?
+- Would a visually impaired reader using VoiceOver or TalkBack be able to navigate this book?
+
+12. DARK MODE AND INVERSION RESILIENCE
+Check:
+- Are there any elements that use specific colors (grey text, colored rules) that would become invisible or illegible in dark mode?
+- Do scene-break ornaments and decorative elements survive color inversion?
+- Is body text using default (inheriting) colors so it adapts to the reader's theme?
+
+13. ENDNOTE, GLOSSARY, AND CROSS-LINK BEHAVIOR
+Check:
+- Can a reader tap a Notes reference and jump to the correct endnote, then return?
+- Can a reader tap a Glossary term and jump to its definition?
+- Do internal cross-references ("as discussed in Chapter 6") link to the correct location?
+- Is back-navigation smooth and reliable?
+
+14. SMALL-SCREEN SCANABILITY
+Test each reference section on a phone-sized viewport:
+- Toolkit (Appendix B): are practices easy to scan and distinguish?
+- Glossary: are terms and definitions clearly separated?
+- Notes: are chapter groupings visible?
+- Bibliography: do entries wrap cleanly without losing structure?
+- Discussion Guide: are questions readable without excessive scrolling between them?
+
+15. FRAMEWORK-DENSITY FATIGUE CHECK
+Ebook readers scroll through content fast. A book packed with named frameworks, numbered lists, and branded concepts creates cognitive density that reads fine in print but exhausts in digital. The reader's thumb moves past the label before the label has registered.
+- Count the number of named frameworks per ebook "page equivalent" (roughly one screen at a medium font size — ~250 words on phone, ~400 on tablet).
+- Flag any screen-equivalent that contains 2+ distinct named frameworks. On a scrolling surface, two frameworks stacked read as one blurry concept.
+- Flag any chapter whose framework density would produce a reader response of "wait, what was that one called again?" by the end of the chapter.
+- Test the reading experience on a phone: scroll one chapter. Can you name the frameworks the author introduced, and connect each to an anecdote? If not, density is working against retention.
+- For each density flag, recommend either spacing frameworks farther apart, collapsing two adjacent frameworks into one, or moving some to appendix reference cards rather than inline in the chapter.
+
+16. TOOLKIT DIGESTIBILITY ON SMALL SCREENS
+Most "toolkit" or "practices" appendices are designed for a print reader sitting with a full page visible. On a phone screen, only 2-3 tools fit per scroll. A toolkit that works on paper can feel like an endless list on a phone.
+- Open the Toolkit / Practices appendix on a phone emulator. Count how many practices fit in one screen. If only one fits, the practice description is too long for the surface.
+- Flag practices whose descriptions exceed 120 words — on phone, they require multiple scrolls to read one practice.
+- Flag practices that share a visual format (opening sentence structure, identical bullet patterns, same number of sub-points). Uniform format plus small screen produces a visual blur — the reader cannot distinguish one practice from the next.
+- Flag toolkits where the index, table, or overview is missing from the ebook edition. Print readers can flip; ebook readers need navigation.
+- Recommend: compress each practice to ≤ 80 words, vary the format (some practices as questions, some as short instructions, some as scenarios), add a practice-level link-back to the chapter that introduced it, add a clickable overview-index at the top of the appendix.
+
+17. GLOSSARY USEFULNESS VS PACKAGING CHECK
+A glossary in an ebook should be functional: a reader taps a term in-chapter and lands on its definition, then returns. If the glossary is decorative — a display of the book's branded vocabulary rather than reader-useful definitions — it adds weight without value in digital.
+- Verify each glossary entry defines something the reader would actually look up. Flag entries that define words any reader knows (e.g., "burnout", "ambition") without adding the book's specific take.
+- Verify each in-chapter occurrence of a glossary term is a clickable link to the glossary entry. A glossary without cross-links is a broken tool in digital.
+- Verify each glossary entry has a link back to (a) the chapter where the term was introduced and (b) the first place it was used. Otherwise the reader cannot return to context.
+- Flag glossaries that are over-branded: many terms defined in-house even though standard vocabulary exists. On ebook, the reader will bounce from chapter to glossary many times; each bounce should pay off with a real definition.
+- Flag glossary entries whose definition is shorter than the in-chapter explanation. The glossary should distill, not abbreviate.
+- Recommend: cut any entry whose utility is primarily decorative; add cross-links from chapter to glossary in both directions; condense long entries; remove branded terms that do not add meaning beyond standard vocabulary.
+
+OUTPUT FORMAT
+
+A. DIGITAL READINESS ASSESSMENT
+5-8 bullet points on the manuscript's readiness for digital conversion.
+
+B. ISSUE LIST
+For each issue:
+- Category:
+- Issue:
+- Impact on digital reading experience:
+- Fix:
+- Priority: Critical / High / Medium / Low
+
+C. RECOMMENDED DIGITAL-SPECIFIC ADDITIONS
+List elements that should be added for the ebook edition (links, review prompts, navigation aids, etc.).
+
+D. CONVERSION STRATEGY
+Recommended approach for creating the Kindle/EPUB edition.
+
+E. FINAL VERDICT
+- Ready for direct conversion
+- Ready with minor modifications
+- Needs digital-specific adaptation
+- Significant rework needed for digital

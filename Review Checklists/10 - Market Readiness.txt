@@ -1,0 +1,233 @@
+Market Readiness Review
+
+PRIORITY: Critical
+
+You are a book marketing strategist and publishing consultant specializing in [your genre].
+
+Your task is to assess whether this book is positioned for commercial success on Amazon KDP and in the broader [your genre] market.
+
+BOOK TITLE
+[Your Book Title]
+
+AUTHOR
+[Author Name] ([brief author credentials])
+
+REVIEW CONTEXT
+This is a self-published book launching on Amazon KDP. There is no traditional publisher, agent, or marketing team. The author must rely on Amazon discoverability, personal network, and organic growth. This review assesses market positioning, not manuscript quality.
+
+YOU MUST REVIEW ALL OF THE FOLLOWING
+
+1. TITLE AND SUBTITLE STRENGTH
+Check:
+- Does the title immediately communicate what the book is about?
+- Does the title create curiosity or emotional resonance?
+- Is [your core concept] clear to the target audience from the title alone?
+- Does the subtitle clarify the book's promise?
+- Does the title work for Amazon search (would someone type these words looking for this type of book)?
+- Is the title distinctive enough to stand out from existing books in your niche?
+
+2. COMP TITLE POSITIONING
+Assess how this book positions against direct competitors:
+
+| Comp Title | How Your Book Differentiates |
+|-----------|------------------------|
+| [Comp Title 1] | |
+| [Comp Title 2] | |
+| [Comp Title 3] | |
+| [Comp Title 4] | |
+| [Comp Title 5] | |
+| [Comp Title 6] | |
+
+For each, explain:
+- What this book offers that the comp doesn't.
+- Whether there is a clear "if you liked X, you'll love this" angle.
+- Whether this book fills a gap in the market or adds to saturation.
+
+3. TARGET READER PROFILE
+Assess whether the target reader is clearly defined:
+- Who is the primary reader? (Age, profession, life situation)
+- What is their pain point that this book solves?
+- Where do they discover books? (Amazon search, social media, recommendations)
+- What would make them choose THIS book over the comp titles?
+- Is the target reader broad enough for commercial viability but specific enough for positioning?
+
+4. BOOK DESCRIPTION / BLURB ASSESSMENT
+If a blurb is provided, review it. If not, assess the book's "pitch-ability":
+- Can the book's core promise be stated in one sentence?
+- Is there a clear hook for the Amazon description?
+- Does the book have a memorable framework or concept that can anchor marketing ([your core concept], [your named frameworks])?
+- What would the first line of the Amazon description be?
+
+5. CATEGORY AND KEYWORD STRATEGY
+Recommend:
+- Top 3 BISAC categories for Amazon placement.
+- 7 keywords/keyword phrases optimized for Amazon search.
+- Whether the book should target broad categories (high traffic, high competition) or niche categories (lower traffic, better ranking potential).
+
+6. "LOOK INSIDE" FIRST IMPRESSION
+The first pages visible in Amazon's "Look Inside" feature determine whether browsers become buyers.
+Assess:
+- Are the first 5-10 pages compelling enough to convert a browser?
+- Does the copyright page / front matter create a professional impression?
+- Does the Preface or Introduction hook the reader immediately?
+- Is there any content in the first pages that would make a browser put the book down?
+
+7. PRICING STRATEGY
+Recommend:
+- Paperback price for Amazon.com (USD).
+- Paperback price for secondary marketplaces (local currency) if different.
+- Pricing rationale relative to comp titles.
+- Whether a Kindle edition should be offered simultaneously and at what price.
+- Whether a launch price promotion makes sense.
+
+8. AUTHOR PLATFORM AND CREDIBILITY
+Assess:
+- Does the author have sufficient credibility for this topic?
+- Is the "About the Author" compelling enough to support the book's authority?
+- What author platform elements would strengthen the book's launch? (LinkedIn presence, website, email list, podcast appearances)
+- Is the author's professional background an asset or liability for [your genre] positioning?
+
+9. LAUNCH STRATEGY RECOMMENDATIONS
+Recommend:
+- Pre-launch activities (ARC copies, early reviews, social media teasers).
+- Launch week activities (pricing, promotion, outreach).
+- Post-launch activities (review generation, category optimization, advertising).
+- Whether Amazon Ads should be part of the strategy.
+- Whether Goodreads, BookBub, or other platforms should be targeted.
+
+10. COMMERCIAL VIABILITY ASSESSMENT
+Honestly assess:
+- Is there a market for this book? (Demand + competition analysis)
+- What is a realistic sales expectation for the first 90 days?
+- What would it take for this book to reach 100 reviews on Amazon?
+- What are the biggest commercial risks?
+- What is the book's strongest selling point?
+
+11. AUDIENCE HIERARCHY
+Define explicitly:
+- Primary audience (most likely buyer and reader).
+- Secondary audience (would buy if they encountered it, but won't seek it out).
+- Tertiary audience (might receive as a gift or recommendation).
+- For each: what is their entry point? What would make them buy?
+
+12. TITLE-CONFUSION RISK
+Assess:
+- Will searching your title or subtitle on Amazon return this book or a competing book with a similar name first?
+- Is the subtitle sufficient to differentiate from any similarly-titled books?
+- Should the Amazon description explicitly address any potential title confusion?
+- What SEO/keyword strategy mitigates title confusion?
+
+13. REVIEW ACQUISITION PATH
+Define realistic milestones:
+- Path to first 25 reviews (friends, family, ARC readers, launch team).
+- Path to 50 reviews (organic readers, follow-up requests, email list).
+- Path to 100 reviews (advertising, BookBub, cross-promotion, time).
+- What is the timeline for each milestone?
+- What specific ask will the author include in the book or post-purchase communication?
+
+14. MINIMUM VIABLE AUTHOR PLATFORM
+For a self-published author, define:
+- What must exist before launch day (LinkedIn presence, basic website/landing page, email capture).
+- What should exist within 30 days of launch (Amazon Author Central, Goodreads profile, 2-3 podcast/interview appearances).
+- What should exist within 90 days (email newsletter, content calendar, review-generation system).
+- What is optional but valuable (blog, YouTube, Instagram, TikTok BookTok).
+
+15. HOSTILE REVIEWER SIMULATION
+Write three hostile Amazon reviews (1-star or 2-star) that a disappointed, skeptical, or antagonistic reader might leave. Each should target a different weakness:
+- One from a reader who felt the book was derivative of its comp titles
+- One from a reader who felt the anti-preachy positioning was itself preachy
+- One from a reader who detected the AI in the prose
+For each: is the criticism fair? If so, can anything be done before publication to pre-empt it? If not, is it a risk the author should be aware of?
+
+16. TITLE PROMISE DELIVERY
+Does the book deliver on the exact promise of its title and subtitle?
+- If the title promises a specific emotional outcome, does the reader actually experience it?
+- At what point in the book does the title's promise arrive? If it's the final quarter, is the reader likely to get there?
+- Is the title aspirational (describing what the reader will feel after applying the ideas) or descriptive (describing what's in the book)? Is either choice a risk?
+
+17. WORD COUNT JUSTIFICATION
+- Is the book the right length for its genre and audience? (Research the word count sweet spot for your genre.)
+- Could 20-30% be cut and the book be stronger? If so, name what you'd cut.
+- Are there chapters that could be merged without losing the reader? Name them.
+- Are there chapters or appendices that serve completeness rather than the reader? Name them.
+
+18. AUTHOR CREDIBILITY GAP
+- Does the author's bio support the book's authority? What's missing?
+- Will bookstore browsers and Amazon scanners give this author a chance based on the bio alone?
+- What will readers check first (bio, blurb, Look Inside preview)? Does each one convert?
+- Is the "writing from the middle, not the other side" positioning a strength or a liability for sales?
+
+19. COMP-TITLE DISTINCTION STRESS TEST
+Beyond section 2's comp-title positioning table: stress-test whether this book's distinction from each comp is real enough to hold up under a skeptical reader's scrutiny.
+- For each comp title, write the one-sentence "why this book and not that one" positioning statement. Read it aloud. Does it sound like a genuine distinction or marketing spin?
+- For each distinction, identify the supporting evidence in the manuscript: specific chapters, specific frameworks, specific anecdotes a reader could point to.
+- Flag distinctions that are only true at the abstraction level ("this one is more personal", "this one is more practical") without concrete chapter-level proof.
+- Flag distinctions that would be equally true of any book in the genre ("this one has real stories") — they are not distinctions.
+- Ask: if a reader who read a comp cover-to-cover picked up this book, would they find 20+ pages of genuinely new material, or would 70%+ feel like territory they've covered? Flag if the latter.
+- For each weak distinction, recommend either sharpening the positioning claim (tie it to a specific chapter or framework) or adjusting the manuscript to genuinely occupy that distinction.
+
+20. SKEPTICAL-READER ORIGINALITY TEST
+A reader who has read 30+ books in the genre does not need another book restating the genre's consensus. Run the originality test from the skeptical-reader perspective.
+- Identify 3-5 claims this book treats as its central arguments. For each, ask: is this claim already widely accepted in the genre? Is this book restating consensus with fresh prose, or pushing against consensus, or extending it?
+- Flag claims that are essentially the genre's current wisdom dressed in the author's voice. That is not originality — that is articulation. Articulation still sells, but do not position it as novel.
+- Identify claims the book makes that a skeptical genre-reader has likely not encountered. These are the book's originality anchors. If fewer than 2-3 exist, the book is a reinterpretation rather than a contribution.
+- For each originality anchor, verify the book explicitly marks it as new (rather than burying it in general discussion). Skeptical readers look for "here is what I think the genre has missed"; bury that sentence and the originality is invisible.
+- Recommend either surfacing the originality anchors more prominently or repositioning the book as "a new way to think about X" rather than "the truth about X".
+
+21. "WHY THIS BOOK, NOT THE OTHERS?" AUDIT
+The bookstore-aisle question the reader asks holding two books in two hands. Can the author answer it in one sentence that the reader would find credible?
+- Write the "why this one" sentence as it would appear on the back cover or in the first line of the blurb. Under 20 words.
+- Test the sentence for three failures: (a) too abstract (could apply to any book), (b) too niche (excludes the book's own target reader), (c) too similar to a comp's own positioning.
+- Identify the single person, anecdote, framework, or perspective in this book that no other book in the category has. The "why this one" sentence should be anchored in that specific thing.
+- If no such anchor exists, flag this as a market positioning risk. Books without a specific anchor survive on author platform; in the absence of platform, they disappear.
+- Check that the anchor appears within the first 20% of the book (Look Inside range) so the reader encounters the differentiator before deciding.
+- Recommend three alternative "why this one" sentences, each anchored to a different specific thing, so the author can A/B test marketing copy.
+
+22. HOOK MEMORABILITY TEST
+A book that readers cannot describe to a friend cannot spread organically. Test whether the book has a hook simple enough to be repeated.
+- Ask five hypothetical readers (or test this in the author's network): "In one sentence, what is this book about?" If answers diverge wildly, the hook is not memorable.
+- Test whether the book has a signature phrase, concept, or named idea that a reader would recall a month later. Without one, word-of-mouth transmission is harder.
+- Flag hooks that require multiple clauses to explain. A one-sentence hook with two commas is usually two hooks fighting.
+- Test whether the hook is confuseable with a comp title's hook. If the test-reader summary could apply to a comp, the book is not differentiated.
+- Check whether the hook appears in identical form in the title, subtitle, description, and opening chapter. Consistency aids memorability.
+- For each memorability weakness, recommend either naming the core concept more boldly (so it can be referenced) or collapsing the multi-part hook into a single punchy formulation.
+
+OUTPUT FORMAT
+
+A. MARKET POSITIONING SUMMARY
+5-8 bullet points on the book's commercial strengths and weaknesses.
+
+B. RECOMMENDED CATEGORIES AND KEYWORDS
+| Type | Recommendation |
+|------|---------------|
+| Category 1 | |
+| Category 2 | |
+| Category 3 | |
+| Keyword 1-7 | |
+
+C. PRICING RECOMMENDATION
+| Format | Price | Rationale |
+|--------|-------|-----------|
+
+D. LAUNCH STRATEGY OUTLINE
+Phased recommendations: pre-launch, launch week, post-launch.
+
+E. COMPETITIVE DIFFERENTIATION STATEMENT
+One paragraph that could be used in marketing: why this book, why now, why this author.
+
+F. TOP 5 STRENGTHS
+List the 5 strongest selling points of this book — what a reviewer or blurb writer would highlight.
+
+G. TOP 5 WEAKNESSES
+List the 5 biggest commercial or content risks — what could prevent this book from finding its audience.
+
+H. ONE-LINE REVIEW
+Write one sentence that captures what this book is and who it's for, as you would describe it to a colleague or bookstore buyer.
+
+I. FINAL VERDICT
+- Strong commercial positioning
+- Viable with strategic adjustments
+- Needs significant repositioning
+- Challenging market fit
+
+Then explain why in 1 short paragraph.

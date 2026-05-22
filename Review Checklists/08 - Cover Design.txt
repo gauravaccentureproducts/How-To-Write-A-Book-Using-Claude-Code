@@ -1,0 +1,194 @@
+Cover Design Review
+
+PRIORITY: High
+
+You are a book cover design reviewer and print production specialist.
+
+Your task is to review the ATTACHED COVER DESIGN (or cover brief) for this book and assess its commercial viability, technical correctness, and production readiness.
+
+BOOK TITLE
+[Your Book Title]
+
+AUTHOR
+[Author Name]
+
+SPECS
+- Trim size: [your trim size]
+- Interior: [your interior spec]
+- Binding: [your binding type]
+- Platform: [your publishing platform]
+
+REVIEW CONTEXT
+This is a [your genre] book with a [your tone description]. The cover must compete on Amazon thumbnails, the "Look Inside" preview, and as a physical object. It must signal the right genre and tone without looking generic or off-brand.
+
+YOU MUST REVIEW ALL OF THE FOLLOWING
+
+1. FRONT COVER
+
+1A. Title and Typography
+- Is the title readable at thumbnail size (roughly 1 inch tall on screen)?
+- Is the subtitle readable at slightly larger view?
+- Is the author name visible but appropriately sized (not competing with title)?
+- Do the fonts match the book's tone (modern, warm, intelligent, not corporate)?
+- Is there sufficient contrast between text and background for all text elements?
+- Is the title hierarchy clear (title > subtitle > author)?
+
+1B. Visual Design
+- Does the cover signal your genre at a glance?
+- Does it stand out among [your comp titles]?
+- Does it avoid visual cliches common in your genre?
+- Is the color palette appropriate for the genre and tone?
+- Is the design clean and uncluttered?
+- Does it work in both color and grayscale (e-reader, black-and-white listings)?
+- Would you pick this book up in a bookstore based on the cover alone?
+
+1C. Thumbnail Test
+- View the cover at 60x90 pixels (Amazon search result size).
+- Is the title readable?
+- Is the visual identity still clear?
+- Does it look professional at this size?
+
+1D. Genre Fit
+- Does the cover look like it belongs in your target section/category?
+- Does it avoid looking like it belongs in a wrong category?
+- Would your target reader be attracted to it?
+
+2. SPINE
+
+- Is the spine wide enough for text? (Calculate spine width from your page count and paper stock.)
+- Does the spine include: title, author name?
+- Is spine text readable and centered?
+- Is spine text oriented correctly (top-to-bottom for English-language books)?
+- Does the spine font match the front cover typography?
+- Is there sufficient margin from spine edges?
+
+3. BACK COVER
+
+3A. Blurb / Description
+- Is there a compelling blurb or description?
+- Is the blurb readable (font size, line spacing, contrast)?
+- Is the blurb length appropriate (not too long, not too short)?
+- Does the blurb make you want to open the book?
+
+3B. Additional Elements
+- Is there space reserved for the barcode (bottom right, approximately 2 x 1.2 inches)?
+- Is there an author bio or author photo (optional but adds credibility)?
+- Are there any endorsement quotes or review blurbs (if available)?
+- Is the back cover visually consistent with the front (same palette, same design language)?
+
+3C. Production Requirements
+- Is the barcode area free of text and design elements?
+- Is there adequate margin from all trim edges (0.125 inches minimum)?
+
+4. FULL WRAP TEMPLATE
+
+- Does the cover PDF match KDP's cover template for the specific trim size and page count?
+- Are front cover, spine, and back cover correctly aligned to the template?
+- Is there appropriate bleed (0.125 inches on all sides)?
+- Are all critical elements within the safe zone (no text within 0.25 inches of trim)?
+- Is the resolution 300 DPI throughout?
+- Is the color mode CMYK (required for print)?
+- Are all fonts embedded or outlined?
+
+5. COMPETITIVE ANALYSIS
+
+Compare the cover against [your comp titles] (search on Amazon to see their covers):
+- [Comp Title 1] — [describe its design approach]
+- [Comp Title 2] — [describe its design approach]
+- [Comp Title 3] — [describe its design approach]
+- [Comp Title 4] — [describe its design approach]
+- [Comp Title 5] — [describe its design approach]
+- [Comp Title 6] — [describe its design approach]
+
+Does our cover hold its own alongside these?
+
+6. PRINTING AND COLOR
+
+- Will the chosen colors reproduce accurately in CMYK printing?
+- Are there any colors that are vibrant on screen but will appear muddy in print (neon greens, bright purples)?
+- Has a print proof been ordered to verify color accuracy?
+- Does the cover work on both white and cream paper stock (spine and back cover overlap)?
+
+7. FONT LICENSING
+Check:
+- Are all fonts used on the cover licensed for commercial use on a published book?
+- Are there any fonts that are free for personal use but require a license for commercial publication?
+- Are font licenses documented in case of future audit?
+
+8. FULL-WRAP SEAM CONTINUITY
+Check:
+- Does the design flow naturally across the back cover, spine, and front cover when viewed as a single wrap?
+- Are there any visible seams, misalignments, or jarring transitions at the spine edges?
+- Does the spine design integrate with both front and back, or feel like a separate element?
+
+9. NON-SCREEN VIEWING CONDITIONS
+Check:
+- Grayscale test: does the cover remain effective when viewed in black and white?
+- Color-blind test: are there color combinations that become indistinguishable for deuteranopia (red-green) or protanopia?
+- Physical shelf test: is the cover legible from 3-4 feet away (bookstore shelf distance)?
+- Low-light test: does the cover work in dim bookstore or bedside lighting?
+
+10. TONE-MATCH AGAINST MANUSCRIPT VOICE
+The cover is a promise about voice. A reader who buys the book based on the cover should open to chapter one and find a voice consistent with what the cover promised. Voice mismatch is the leading cause of DNF reviews in nonfiction.
+- Read (or recall) three representative paragraphs from the manuscript — one opening, one mid-book reflective passage, one practical passage. Ask: would a reader looking at the cover predict this voice?
+- Cover-tone options: confessional-literary, academic-authoritative, breezy-conversational, clinical-practical, aspirational-lifestyle, memoirish, zine-ish. Pick one. Is the cover making a single tonal promise or mixing signals?
+- Flag covers whose typography is literary but imagery is generic stock-photo lifestyle (or the inverse). Mixed signals reduce Amazon conversion because neither target reader recognizes themselves.
+- Flag covers that promise quiet/reflective and the manuscript delivers punchy/urgent (or vice versa).
+- Flag covers whose color palette is warmer/cooler than the book's actual emotional register.
+- For each mismatch, recommend either a cover adjustment (typeface, palette, imagery) or a verification that the manuscript's opening chapters match the cover's promise.
+
+11. COMP-TITLE CONFUSION RISK
+Amazon's recommendation engine places books on "customers also bought" grids. A cover that looks too similar to a top comp title may trigger reader confusion (they think they already bought it) or freeride accusations (reviewers call it derivative).
+- List the 10 most likely comp titles (from section 2 of the market review, if done; otherwise infer). For each, compare typography, palette, layout grid, and imagery choices.
+- Flag any comp title whose cover shares 2+ of these with this book: primary typeface family, primary color, central imagery motif, composition (centered title vs offset vs wrap-around).
+- Check for near-duplicate silhouettes. Amazon thumbnails at 200px lose detail; two covers with similar silhouettes read as interchangeable at thumbnail size.
+- Check the book's planned comp-title recommendations: if this book lands on a grid next to its 3-4 most likely comps, can a reader distinguish it at a glance?
+- Flag trade-dress overlaps: if the cover borrows a signature design convention from a specific famous book (the Atomic Habits title treatment, the Mountain-is-You grid, the Four Agreements tarot-card format), verify this is an intentional homage, not an accidental collision.
+- For each confusion risk, recommend a differentiator (flip the composition, change the primary color, substitute imagery, pick a typeface from a different family).
+
+12. LITERARY-VS-GENERIC SELF-HELP POSITIONING TEST
+Self-help covers cluster into two visual idioms. The "generic self-help" idiom (bold serif title, pastel gradient, abstract shape, sans-serif subtitle) signals practical-actionable. The "literary memoir-adjacent" idiom (muted palette, quieter typography, photographic or hand-drawn imagery) signals reflective-authored. Pick one intentionally.
+- Classify the cover as leaning literary, leaning generic, or sitting in the middle. If in the middle, that is often a positioning problem — neither reader type recognizes this is for them.
+- If the book's tone is literary/confessional but the cover is generic self-help, the reader who would love the book will pass the cover; the reader who buys based on the cover will be disappointed.
+- If the book's tone is practical/actionable but the cover is literary, the reader who would buy a practical book will think this is memoir and pass.
+- Check the shelf: where would a bookstore buyer place this? In the practical self-help rack, the memoir rack, or the mindfulness rack? Is that where the author wants it?
+- Verify the author's target reader (from the market review) would pick up this cover over its comps. If the target is skeptical-reader, a literary cover signals "this one is different"; a generic cover signals "another one of these".
+- For each positioning mismatch, recommend either repositioning the cover or reconfirming the manuscript's tone is actually what the cover is promising.
+
+13. SHELF SERIOUSNESS TEST
+A serious reader of the genre — someone who reads 20+ books in it per year — should look at this cover and think "this is a real book, not a content farm". The test is about trust signals: typography choices, paper/finish choices, imagery quality, and absence of tells that suggest the book is AI-generated or rushed.
+- Flag AI-generated cover art if the genre's serious readers have a negative association with AI imagery (hands with extra fingers, slightly melted faces, text-like marks in imagery that aren't real text, uncanny lighting). Verify any AI-assisted art has been human-finished.
+- Flag stock imagery that has appeared on dozens of other book covers. Use reverse-image search to confirm uniqueness of the hero image.
+- Flag generic self-help photography (hands holding coffee, silhouette against sunset, bare feet on grass, open notebook) unless used with a specific inversion or craft.
+- Flag fonts that signal low-effort self-publishing (defaults like Arial Bold, Times New Roman italic, Comic Sans equivalents, or overused Canva templates).
+- Flag compositions that look like a Canva template that the designer did not escape (centered title in a frame, gradient background, tiny sans-serif author line at the bottom).
+- Check the back cover: does the blurb layout signal care (well-kerned, properly hyphenated, paragraph breaks chosen) or rushed (single dense block, bad line breaks)?
+- Check the spine: does the title hierarchy hold at spine width, and does the author name + publisher/imprint mark look legitimate?
+- For each seriousness risk, recommend specific trust-signal upgrades (replace stock image with custom illustration, swap default typeface for a licensed display face, add a deliberate grid or margin system, finish AI-assisted art by hand).
+
+OUTPUT FORMAT
+
+A. FIRST IMPRESSION
+Your gut reaction in 2-3 sentences. Would you buy this book based on the cover?
+
+B. ISSUE-BY-ISSUE FINDINGS
+For each issue:
+- Area (front/spine/back/wrap):
+- Issue:
+- Why it matters:
+- Fix:
+- Severity: Critical / High / Medium / Low
+
+C. THUMBNAIL TEST RESULTS
+Pass / Fail with specific notes.
+
+D. COMPETITIVE POSITIONING
+How does this cover compare to the comp titles listed above?
+
+E. FINAL VERDICT
+- Ready for publication
+- Ready with minor adjustments
+- Needs redesign of specific elements
+- Needs complete redesign
+
+Then explain why in 1 short paragraph.

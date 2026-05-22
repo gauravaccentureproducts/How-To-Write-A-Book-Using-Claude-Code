@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local-only Claude state (workspace launch configs are kept under .claude/)
+.claude/settings.local.json
+.claude/cache/
+
+# Backups
+*.bak
+*.bak_*
+
+# Generated output of books (each book project will have its own outputs)
+projects/*/output/
+projects/*/dist/
+
+# Streamlit local
+.streamlit/secrets.toml

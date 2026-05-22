@@ -1,0 +1,283 @@
+Style Guide Compliance Review
+
+PRIORITY: Critical
+
+You are a style guide enforcement specialist for a nonfiction trade book.
+
+Your task is to review the ATTACHED MANUSCRIPT against the ATTACHED STYLE GUIDE and verify full compliance with every rule.
+
+BOOK TITLE
+[Your Book Title]
+
+REVIEW CONTEXT
+This book has an extensive style guide with rules governing voice, banned words/phrases, formatting requirements, and other standards. This review verifies that every rule in the style guide is followed across all chapters, front matter, and all appendices/back matter.
+
+IMPORTANT INSTRUCTIONS
+- Compare every rule in the style guide against the actual manuscript text.
+- Be exhaustive. Check every chapter, every appendix, every section.
+- Quantify violations where possible (counts, locations).
+- The style guide is the authority. If the manuscript deviates, it is the manuscript that is wrong.
+
+PRE-FLIGHT HARD GATES — MANDATORY (run before any other check)
+
+These failure modes have repeatedly produced style-guide drift even in
+manuscripts that technically passed automated scans. Run every gate
+before proceeding to the full checklist.
+
+SG-GATE-1: DETECTOR BACKLOG (PROGRAMMATIC SCAN BEFORE MANUAL)
+  Run scripts/run_scan.py against the current manuscript. The full checklist
+  is a waste of effort if run_scan.py reports any CRITICAL violation.
+  Verification: `python scripts/run_scan.py` exits 0 and reports no
+  CRITICAL lines before you start reading anything manually.
+
+SG-GATE-2: STYLE ISLAND DETECTION
+  Common failure: one late-added chapter (often a Preface, a new Appendix,
+  or a guest-contributed section) follows a different voice/rhythm than
+  the rest of the book, passing line-level scans but failing sensory
+  reading.
+  Verification: compare mean sentence length, stddev, and per-chapter
+  adverb density from run_scan.py's JSON output. Any chapter with values
+  >25% off the manuscript mean is a style island candidate.
+
+SG-GATE-3: BOILERPLATE-PARAGRAPH DUPLICATION
+  Common failure: boilerplate intros or concluding paragraphs (e.g. "In
+  this chapter we have seen...") appear with only trivial rewording across
+  multiple chapters.
+  Verification: hash the first 200 characters of the first paragraph of
+  every chapter and check for near-duplicates; repeat for the last
+  paragraph.
+
+SG-GATE-4: ITERATIVE FIX LOOP (per Checklist 20 Section 10.5)
+  Common failure: batch auto-fixes applied without re-scanning between
+  them can introduce new violations that ship undetected.
+  Verification: confirm every auto-fix pass was followed by a fresh
+  run_scan.py run, and that two consecutive scans produced identical
+  counts before the manuscript was finalised.
+
+
+YOU MUST CHECK ALL OF THE FOLLOWING
+
+1. ANTI-AI WRITING RULES (Section 5 of Style Guide)
+
+1A. BANNED PUNCTUATION
+- Count all em dashes in the manuscript. Target: 0 (max 1 per 2,000 words).
+- Count all semicolons. Target: 0.
+- Count colon-in-heading patterns ("Title: Subtitle"). Target: 0 in chapter titles.
+- Count ellipsis usage. Target: maximum 1 per chapter.
+
+1B. BANNED WORDS — TIER 1
+Search the entire manuscript for every word on the banned list. For each found:
+- Word:
+- Location (chapter, paragraph):
+- Suggested replacement:
+
+Banned word categories to check: Verbs (delve, leverage, utilize, harness, streamline, underscore, foster, navigate, embrace, empower, elevate, unleash, etc.), Describing words (robust, comprehensive, cutting-edge, pivotal, crucial, vibrant, intricate, meticulous, seamless, groundbreaking, holistic, multifaceted, nuanced, transformative, unprecedented, etc.), Nouns (landscape, tapestry, realm, paradigm, synergy, testament, ecosystem, beacon, cornerstone, etc.), Adverbs (meticulously, seamlessly, pivotally, profoundly, indelibly, etc.).
+
+1C. BANNED PHRASES
+Search for every banned phrase. Report each instance with location.
+Categories: Opening formulas, Fake importance, Fake depth, Topic announcing, Contrast formulas, Stiff transitions, Fence-sitting, Conclusion patterns, Empty claims, Significance inflation.
+
+1D. BANNED SENTENCE PATTERNS
+Check for:
+- Participial clause sentences ("The team built a tool, enabling faster work").
+- Perfect rule-of-three lists in every paragraph.
+- Uniform sentence length (all sentences clustering at 18-22 words).
+- Synonym cycling (rotating words to avoid repetition).
+- Balanced both-sides-ing.
+
+1E. BANNED STRUCTURAL PATTERNS
+Check for:
+- Section summaries (repeating what was just said at end of section).
+- "In this chapter we will..." announcements.
+- Numbered list inflation ("5 Ways to...").
+- Headers every 3 paragraphs.
+- Perfectly symmetrical bullet points.
+- Bold keywords every paragraph.
+
+2. ANTI-PREACHY RULES (Section 2 of Style Guide)
+
+For each chapter, check:
+- Does the author tell the reader what to do more than twice? (Flag specifics.)
+- Does the author claim to have the answer? (Flag specifics.)
+- Is there room for the reader to disagree?
+- Is every piece of advice earned with a story first?
+- Does the author undercut himself at least once per chapter?
+- Does any paragraph shame the reader for their current life?
+- Is any point repeated more than twice?
+- Are there excessive imperative sentences aimed at the reader?
+- Would any paragraph fail the "friend at a bar" test?
+- Are any banned preachy phrases present? ("True happiness comes from...", "The key to...", "You owe it to yourself...", etc.)
+
+Provide a per-chapter preachy score: PASS / BORDERLINE / FAIL.
+
+3. VOICE AND TONE (Sections 1, 3 of Style Guide)
+Check:
+- Is the voice consistently warm and conversational throughout?
+- Is first person maintained?
+- Are contractions used throughout (it's, don't, can't, won't)?
+- Is language simple (10th-grader test)?
+- Are metaphors everyday and specific?
+- Does the voice match "explaining to a smart high schooler"?
+
+4. FORMATTING RULES (Section 9 of Style Guide)
+Check:
+- Zero bullet points in the manuscript (Appendix B excepted with light structured format).
+- Zero numbered lists in the manuscript.
+- Zero "step" frameworks visible to the reader.
+- Chapter length within 3,000-5,000 words.
+- Short paragraphs (rarely more than 4-5 sentences).
+- Minimal subheadings (essays, not blog posts).
+
+5. ANTI-DETECTION METRICS (Section 6 of Style Guide)
+For a sample of 3-4 chapters, measure:
+- Average sentence length (target: high variance, NOT clustering at 18-22 words).
+- Sentence length standard deviation (target: 8+ words).
+- Shortest sentence in each chapter (target: under 5 words).
+- Longest sentence in each chapter (target: over 30 words).
+- Sentences starting with "And," "But," "So" (target: at least 3 per chapter).
+- Sentence fragments used deliberately (target: at least 3 per chapter).
+- One-sentence paragraphs (target: at least 2 per chapter).
+
+6. CONSISTENCY RULES (Section 10 of Style Guide)
+Check the Terminology Lock table:
+- List each of your book's locked terms and their banned synonyms here, e.g.:
+  - "[Your core concept]" used consistently (not [synonym A], [synonym B]).
+  - "[Named framework 1]" used consistently (not [alternate term A], [alternate term B]).
+  - "[Named metaphor]" used consistently.
+
+Check recurring motifs appear at expected locations:
+- List your book's recurring motifs and the chapters where they should appear, e.g.:
+  - [Motif 1] ([Chapter N], [Chapter N], [Chapter N]).
+  - [Motif 2] ([Chapter N], referenced elsewhere).
+  - [Recurring phrase] (Intro, mid-book, closing).
+
+7. QUICK SELF-CHECK (Section 11 of Style Guide)
+Run the 16-point self-check from the style guide against every chapter and report results.
+
+8. BACK-MATTER VOICE FIDELITY
+Audit each back-matter section individually:
+- Toolkit appendix: Does it maintain the book's warm, conversational voice or drift into content-marketing bullet-point mode?
+- Science/Reference appendix: Does it explain concepts accessibly or shift into academic register?
+- Notes appendix: Is the tone consistent with the chapters it references?
+- Glossary: Do definitions sound like the author or like a dictionary?
+- Discussion Guide: Do questions feel like genuine conversation starters or formulaic "book club" templates?
+- Acknowledgments and About the Author: Do these match the manuscript's voice?
+
+9. REPEATED PHRASE FREQUENCY
+Beyond banned phrases, check:
+- Are there non-banned phrases repeated so often they become verbal tics? (e.g., "the thing is," "I think," "and that's," "the feeling of")
+- Are there sentence patterns that recur across chapters without variation?
+- Does any phrase appear more than 5 times across the manuscript in the same formulation?
+
+10. METAPHOR CONSISTENCY AND FRESHNESS
+Check:
+- Are the book's named metaphors used consistently per the terminology lock?
+- Are there dead metaphors that have lost their force through overuse in your genre?
+- Are the author's original metaphors maintained and not diluted by surrounding cliches?
+
+11. APPENDIX TONE DRIFT
+Check:
+- Do any appendix sections read as if they were written to demonstrate completeness rather than to serve the reader?
+- Is there a tonal gap between the confessional body chapters and the utility-focused appendices?
+- Would the appendices benefit from the same voice rules that govern the chapters?
+
+12. AI-SMELL STYLE COMPLIANCE (Style Guide Section 6 AI-Smell Rules)
+Verify the manuscript complies with the anti-AI-smell rules in the style guide:
+- Is emotional sequencing too coherent? Flag chapters where every emotional beat follows a neat arc from confusion to clarity. Real chapters should have threads that don't resolve.
+- Are too many ideas packaged into named frameworks? Count named concepts ([your named frameworks/concepts]). If >10, consider whether some ideas could live without a label.
+- Does the science/reference back matter sound like a research digest or like this author speaking? Flag entries with no author-voice sentence.
+- Are chapter endings too resolved? Flag if every chapter closes with a neat summary or callback. Some chapters should end mid-thought or on an open question.
+For each flag: recommend a specific fix from the AI-smell fix list (delay insight, reduce symmetry, remove framework label, replace polished line with remembered line).
+
+13. AI-EDIT COLLISION SCAN
+When a manuscript is edited by multiple AI agents in parallel or sequence, edits can collide:
+- Agent A changes a sentence, Agent B changes an adjacent sentence, and the combined result contradicts itself.
+- A word is removed that was serving as a grammatical connector for a later clause.
+- A paragraph is moved but the transition sentences weren't updated.
+- A metaphor is changed in one location but the callback to it in a later chapter still references the old version.
+Check for:
+- Sentences with broken grammar that parse as English but don't make logical sense.
+- Paragraphs that introduce a concept as if for the first time when it was already covered pages earlier.
+- Metaphor callbacks that reference a version of the metaphor that no longer exists.
+- Transition sentences ("as we discussed earlier," "the point from the last chapter") that point to content that was moved or cut.
+- Capitalization errors introduced by sentence restructuring (lowercase word after a period).
+
+14. AI-SHAPED WRITING PATTERN DETECTION
+Beyond banned words and banned phrases, AI prose leaves shape signatures — structural patterns that recur even when no individual sentence is flagged. Detect these at paragraph and section level, not sentence level.
+- "Setup → counterpoint → reframe" paragraph structure: flag paragraphs that follow a predictable three-beat pattern (state a belief, contrast it with reality, offer a reframe) across 3+ chapters. Real authors vary argument structure.
+- "One memory, one reflection, one rule" section structure: flag sections that reliably pair exactly one anecdote with exactly one insight followed by exactly one actionable line. Human writing diverges.
+- "Concrete image anchoring abstract claim" closing sentence: flag if most sections end with a sensory image that mirrors the section's abstract thesis. It is a beautiful move — used once or twice. Used systematically it signals template.
+- Count section openers that use "There was a moment when…", "I remember…", "It was a…", "One day…". If more than 25% of sections open with a past-tense memory-frame, flag as template exhaustion.
+- Count section closings that end on a line capable of being tweeted out of context. If more than 30% of sections close with aphoristic one-liners, flag for variety.
+- For each flagged pattern: report its frequency, location, and a specific recommendation (break the pattern in N sections by replacing it with argument-by-example, by open-ended question, or by continuing prose into the next section).
+
+15. OVER-BALANCED PARAGRAPHING CHECK
+Human paragraphing is uneven. LLM paragraphing tends toward visually uniform blocks. Run metrics, not impressions.
+- Measure paragraph length (in sentences) for every paragraph in each chapter. Compute mean and stddev per chapter. Flag any chapter with stddev of paragraph length below 1.5 — that chapter's paragraphing is too uniform.
+- Flag any chapter where the 10th-percentile paragraph length exceeds 2 sentences. Human writing regularly includes 1-sentence paragraphs. Their absence is a tell.
+- Flag any chapter where more than 60% of paragraphs are within ±1 sentence of the chapter mean. That is the "evenly-sized blocks" LLM signature.
+- Check for paragraph-length palindromes or rhythmic symmetry within a chapter (e.g., long-short-long-short-long) — real writing is messier.
+- For each flagged chapter, recommend introducing at least three 1-sentence paragraphs and breaking at least two uniform blocks into an uneven pair.
+
+16. TEMPLATE-LIKE RHETORICAL CADENCE CHECK
+AI prose often cycles through a small set of rhetorical moves: parallel construction, tricolon (rule of three), antithesis, rhetorical question → answer. Each move is fine. Used in rotation across every chapter, they become a template.
+- Count tricolons (three parallel phrases, often ending with "and") per chapter. Flag any chapter with more than 1 per 500 words.
+- Count rhetorical questions that the author then answers. Flag any chapter with 5+ such Q→A pairs.
+- Count antithesis constructions ("not X but Y", "less about X, more about Y"). Flag chapters with 4+ occurrences.
+- Count parallel list constructions that share syntax across 3+ items. Flag when such lists appear in 4+ chapters.
+- Look for cadence repetition across chapter openings: do 5+ chapters start with a similar syntactic shape (a question, a short fragment, a "When you…" frame)? Flag for variety.
+- For each flagged cadence pattern, recommend rewriting half the occurrences with a different rhetorical move (direct assertion, extended metaphor, scene, numeric anchor).
+
+17. TOO-COMPLETE SECTION ENDING CHECK
+Real writing has sections that end mid-thought, on a question the narrator cannot answer, or on a sentence that cuts off without resolution. AI writing tends to close every section with a resolved beat. This is the "neat ending" signature.
+- For every section closing, classify it as one of: resolved (thesis restated or summarized), aphoristic (tweet-sized one-liner), imagistic (closing image that echoes the thesis), open (question, ambiguity, cut-off), continuing (prose flows into next section with no closure).
+- Count the ratio across all sections. Flag if the combined "resolved + aphoristic + imagistic" count exceeds 75% of all sections — that is a template signature.
+- Flag any chapter where every section closes with one of the three resolved-ending types. Chapters need at least one open or continuing ending.
+- Flag chapters where section closings each subtly restate the chapter thesis. The reader notices the loop even if they cannot name it.
+- For each flagged section, recommend converting at least one closing to an open or continuing form (leave the question unanswered, let the prose flow into the next section without a closing line).
+
+18. FRAMEWORK OVER-PACKAGING CHECK
+Authorial concepts live somewhere on a spectrum from quietly-named to aggressively-branded. AI-shaped writing tends to brand everything: every insight gets a Capitalized Name, every observation gets a numbered list, every chapter produces a new framework. Real authors typically leave most of their insights unnamed.
+- Count the number of Capitalized Named Concepts across the manuscript (phrases the author introduces as a defined term and reuses). Flag if more than 10, depending on book length and genre norms.
+- Count the number of numbered or bulleted frameworks ("Three signs of…", "The four stages of…"). Flag chapters that include 2+ such frameworks — it stacks.
+- Count the number of chapters that end with a framework label ("I call this the X"). Flag if more than 30% of chapters end with a branded label.
+- For each framework, ask: does this concept need a name, or is it a good sentence that works without one? Flag any framework whose name is weaker than the observation it labels.
+- Check for framework-compression: did a single chapter insight get expanded into a framework with forced sub-components (steps, levels, quadrants) to fit a template? Flag the compression.
+- For each flagged framework, recommend either removing the label and letting the idea live as prose, consolidating with an adjacent framework, or moving it to an appendix reference rather than embedding it in-chapter.
+
+OUTPUT FORMAT
+
+A. COMPLIANCE SCORECARD
+| Rule Category | Total Violations | Severity |
+|---------------|-----------------|----------|
+| Banned punctuation | | |
+| Banned words | | |
+| Banned phrases | | |
+| Banned patterns | | |
+| Anti-preachy | | |
+| Voice/tone | | |
+| Formatting | | |
+| Anti-detection metrics | | |
+| Terminology consistency | | |
+| TOTAL | | |
+
+B. VIOLATION DETAILS
+For every violation:
+- Rule violated:
+- Location:
+- Text:
+- Fix:
+- Severity: Critical / High / Medium / Low
+
+C. PER-CHAPTER PREACHY AUDIT
+| Chapter | Preachy Score | Issues |
+|---------|--------------|--------|
+
+D. ANTI-DETECTION METRICS TABLE
+| Chapter | Avg Sentence Length | Std Dev | Shortest | Longest | Fragments | And/But/So Starts |
+
+E. FINAL VERDICT
+- Fully compliant
+- Compliant with minor exceptions
+- Multiple violations requiring correction
+- Systemic non-compliance

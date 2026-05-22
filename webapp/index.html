@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Waves Method Book Toolkit</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="excel-app">
+
+  <!-- Ribbon -->
+  <div class="ribbon">
+    <div class="ribbon-title">Waves Method Book Toolkit</div>
+    <div class="ribbon-project">
+      <label>Project:</label>
+      <select id="project-select"><option value="">(none)</option></select>
+      <button id="refresh-projects" class="btn">Refresh</button>
+    </div>
+    <div class="ribbon-status" id="ribbon-status">Ready</div>
+  </div>
+
+  <!-- Name box + formula bar -->
+  <div class="name-formula">
+    <input class="name-box" id="name-box" readonly value="A1">
+    <div class="formula-bar">
+      <span class="fx">fx</span>
+      <input class="formula-input" id="formula-input" readonly placeholder="Status and last action log">
+    </div>
+  </div>
+
+  <!-- Main workspace -->
+  <div class="workspace">
+
+    <!-- SHEET: Setup -->
+    <section class="sheet active" data-sheet="setup">
+      <h2>Setup — initialise a new book project</h2>
+      <div class="grid-form">
+        <div class="row"><div class="label">Project name</div><div class="cell"><input id="setup-name" placeholder="My_First_Book"></div></div>
+        <div class="row"><div class="label">Genre</div><div class="cell"><select id="setup-genre"><option>self-help</option><option>memoir</option><option>business</option><option>fiction</option><option>how-to</option></select></div></div>
+        <div class="row"><div class="label">Author name</div><div class="cell"><input id="setup-author" placeholder="Jane Doe"></div></div>
+        <div class="row"><div class="label">Subtitle (optional)</div><div class="cell"><input id="setup-subtitle"></div></div>
+      </div>
+      <div class="actions">
+        <button id="btn-init" class="btn primary">Initialise project</button>
+      </div>
+      <div class="output" id="setup-output"></div>
+    </section>
+
+    <!-- SHEET: Interview -->
+    <section class="sheet" data-sheet="interview">
+      <h2>Clarifying Interview — ask Claude to interview the author</h2>
+      <div class="grid-form">
+        <div class="row"><div class="label">Interview focus</div><div class="cell">
+          <select id="interview-mode">
+            <option value="clarify">Full clarifying interview (thesis, audience, voice, stories)</option>
+            <option value="audience">Audience-only deep dive</option>
+            <option value="thesis">Thesis pressure-test</option>
+            <option value="stories">Story inventory elicitation</option>
+          </select>
+        </div></div>
+      </div>
+      <div class="actions">
+        <button id="btn-interview-start" class="btn primary">Start / Continue interview</button>
+        <button id="btn-interview-save" class="btn">Save transcript to author-interview.md</button>
+        <button id="btn-interview-reset" class="btn">Reset conversation</button>
+      </div>
+      <div class="chat" id="interview-chat"></div>
+      <div class="chat-input">
+        <textarea id="interview-message" rows="4" placeholder="Your answer..."></textarea>
+        <button id="btn-interview-send" class="btn primary">Send</button>
+      </div>
+    </section>
+
+    <!-- SHEET: Planning -->
+    <section class="sheet" data-sheet="planning">
+      <h2>Planning — edit the planning documents</h2>
+      <div class="grid-form">
+        <div class="row"><div class="label">File</div><div class="cell">
+          <select id="plan-file">
+            <option value="00-planning/thesis.md">thesis.md</option>
+            <option value="00-planning/audience.md">audience.md</option>
+            <option value="00-planning/style-guide.md">style-guide.md</option>
+            <option value="00-planning/outline.md">outline.md</option>
+            <option value="00-planning/chapter-structures.md">chapter-structures.md</option>
+            <option value="00-planning/author-stories.md">author-stories.md</option>
+            <option value="00-planning/author-interview.md">author-interview.md</option>
+            <option value="00-planning/why-this-time-is-different.md">why-this-time-is-different.md</option>
+            <option value="CLAUDE.md">CLAUDE.md (project rules)</option>
+            <option value="progress.md">progress.md</option>
+            <option value="errata.md">errata.md</option>
+          </select>
+        </div></div>
+      </div>
+      <div class="actions">
+        <button id="btn-plan-load" class="btn">Load</button>
+        <button id="btn-plan-save" class="btn primary">Save</button>
+        <button id="btn-plan-ai-draft" class="btn">Ask Claude to draft this file</button>
+      </div>
+      <textarea id="plan-editor" class="editor" rows="26" placeholder="File content..."></textarea>
+    </section>
+
+    <!-- SHEET: Tasks -->
+    <section class="sheet" data-sheet="tasks">
+      <h2>Tasks — the Excel-backed tracker</h2>
+      <div class="actions">
+        <button id="btn-tasks-create" class="btn">Create Tasks.xlsx</button>
+        <button id="btn-tasks-reload" class="btn">Reload</button>
+        <button id="btn-tasks-summary" class="btn">Summary</button>
+      </div>
+      <div class="scroll">
+        <table class="task-table" id="task-table">
+          <thead><tr>
+            <th>#</th><th>Phase</th><th>Wave</th><th>Task</th><th>Details</th>
+            <th>Status</th><th>Date</th><th>Notes</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="output" id="tasks-output"></div>
+    </section>
+
+    <!-- SHEET: Draft -->
+    <section class="sheet" data-sheet="draft">
+      <h2>Draft — ask Claude to draft a chapter</h2>
+      <div class="grid-form">
+        <div class="row"><div class="label">Chapter file name</div><div class="cell"><input id="draft-filename" placeholder="02-ch01.md"></div></div>
+        <div class="row"><div class="label">Chapter number + title</div><div class="cell"><input id="draft-title" placeholder="1 — The First Test"></div></div>
+        <div class="row"><div class="label">Target word count</div><div class="cell"><input id="draft-wordcount" type="number" value="3000"></div></div>
+        <div class="row"><div class="label">Opening hook</div><div class="cell"><textarea id="draft-hook" rows="2"></textarea></div></div>
+        <div class="row"><div class="label">Core argument</div><div class="cell"><textarea id="draft-argument" rows="2"></textarea></div></div>
+        <div class="row"><div class="label">Key stories / examples</div><div class="cell"><textarea id="draft-stories" rows="3"></textarea></div></div>
+        <div class="row"><div class="label">Takeaway (one sentence)</div><div class="cell"><textarea id="draft-takeaway" rows="2"></textarea></div></div>
+        <div class="row"><div class="label">Closing beat</div><div class="cell"><textarea id="draft-close" rows="2"></textarea></div></div>
+        <div class="row"><div class="label">Additional context</div><div class="cell"><textarea id="draft-context" rows="3" placeholder="Anything Claude should read alongside the blueprint"></textarea></div></div>
+      </div>
+      <div class="actions">
+        <button id="btn-draft-run" class="btn primary">Draft chapter with Claude</button>
+        <button id="btn-draft-save" class="btn">Save to manuscript</button>
+      </div>
+      <textarea id="draft-output" class="editor" rows="20" placeholder="Generated chapter appears here."></textarea>
+    </section>
+
+    <!-- SHEET: Scan -->
+    <section class="sheet" data-sheet="scan">
+      <h2>Scan — run the style guide scanner</h2>
+      <div class="actions">
+        <button id="btn-scan-run" class="btn primary">Run scan</button>
+      </div>
+      <div class="scroll">
+        <table class="scan-table" id="scan-table">
+          <thead><tr>
+            <th>Chapter</th><th>Words</th><th>Sents</th><th>Std</th><th>Frag</th>
+            <th>And/But/So</th><th>1-sent paras</th><th>Em dashes</th><th>Semi</th>
+            <th>Banned words</th><th>Banned phrases</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="output" id="scan-output"></div>
+    </section>
+
+    <!-- SHEET: Reviews -->
+    <section class="sheet" data-sheet="reviews">
+      <h2>Reviews — 19 parallel review checklists</h2>
+      <div class="actions">
+        <button id="btn-reviews-generate" class="btn">Generate 19 checklists</button>
+        <button id="btn-reviews-run-all" class="btn primary">Run all reviews with Claude</button>
+      </div>
+      <div class="scroll">
+        <table class="review-table" id="review-table">
+          <thead><tr>
+            <th>#</th><th>Checklist</th><th>Status</th><th>Findings</th><th>Action</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="output" id="reviews-output"></div>
+    </section>
+
+    <!-- SHEET: Render -->
+    <section class="sheet" data-sheet="render">
+      <h2>Render — produce the PDF</h2>
+      <div class="grid-form">
+        <div class="row"><div class="label">Author name</div><div class="cell"><input id="render-author" placeholder="Jane Doe"></div></div>
+        <div class="row"><div class="label">Subtitle</div><div class="cell"><input id="render-subtitle"></div></div>
+        <div class="row"><div class="label">Preview chapters</div><div class="cell"><input id="render-preview-n" type="number" value="3"></div></div>
+      </div>
+      <div class="actions">
+        <button id="btn-render-preview" class="btn">Render preview PDF</button>
+        <button id="btn-render-full" class="btn primary">Render full PDF</button>
+        <a id="btn-render-download-preview" class="btn" href="#" target="_blank" style="display:none">Download preview</a>
+        <a id="btn-render-download-full" class="btn" href="#" target="_blank" style="display:none">Download full</a>
+      </div>
+      <div class="output" id="render-output"></div>
+    </section>
+
+    <!-- SHEET: QA -->
+    <section class="sheet" data-sheet="qa">
+      <h2>Final QA — widows, orphans, word spacing</h2>
+      <div class="grid-form">
+        <div class="row"><div class="label">Which PDF</div><div class="cell">
+          <select id="qa-kind"><option value="full">Full</option><option value="preview">Preview</option></select>
+        </div></div>
+      </div>
+      <div class="actions">
+        <button id="btn-qa-run" class="btn primary">Run final QA</button>
+      </div>
+      <div class="qa-summary" id="qa-summary"></div>
+      <div class="scroll">
+        <table class="qa-table" id="qa-table">
+          <thead><tr><th>Kind</th><th>Page</th><th>Detail</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SHEET: Settings -->
+    <section class="sheet" data-sheet="settings">
+      <h2>Settings</h2>
+      <div class="grid-form">
+        <div class="row"><div class="label">Anthropic API key</div><div class="cell"><input id="set-key" type="password" placeholder="sk-ant-..."></div></div>
+        <div class="row"><div class="label">Model</div><div class="cell"><input id="set-model" placeholder="claude-opus-4-7"></div></div>
+        <div class="row"><div class="label">API key status</div><div class="cell"><input id="set-status" readonly></div></div>
+        <div class="row"><div class="label">Projects directory</div><div class="cell"><input id="set-projects-dir" readonly></div></div>
+      </div>
+      <div class="actions">
+        <button id="btn-settings-save" class="btn primary">Save settings</button>
+      </div>
+      <p class="note">The API key is stored in <code>webapp/.config.json</code> on this machine. For shared machines, set the environment variable <code>ANTHROPIC_API_KEY</code> instead.</p>
+    </section>
+
+  </div>
+
+  <!-- Sheet tabs (Excel-style) -->
+  <div class="sheet-tabs">
+    <button class="tab active" data-tab="setup">Setup</button>
+    <button class="tab" data-tab="interview">Interview</button>
+    <button class="tab" data-tab="planning">Planning</button>
+    <button class="tab" data-tab="tasks">Tasks</button>
+    <button class="tab" data-tab="draft">Draft</button>
+    <button class="tab" data-tab="scan">Scan</button>
+    <button class="tab" data-tab="reviews">Reviews</button>
+    <button class="tab" data-tab="render">Render</button>
+    <button class="tab" data-tab="qa">QA</button>
+    <button class="tab" data-tab="settings">Settings</button>
+  </div>
+
+  <!-- Status bar -->
+  <div class="status-bar">
+    <span id="status-project">No project</span>
+    <span class="sep">|</span>
+    <span id="status-llm">LLM: unknown</span>
+    <span class="sep">|</span>
+    <span id="status-last">Ready</span>
+  </div>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
